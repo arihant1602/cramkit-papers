@@ -1,0 +1,140 @@
+{
+  "course_code": "BECE307L",
+  "course_title": "Wireless And Mobile Communications",
+  "course_folder": "BECE307L__Wireless_And_Mobile_Communications",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 7531004,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Wireless And Mobile Communications [BECE307L]"
+  ],
+  "years": {
+    "2024-2025": 6
+  },
+  "semesters": {
+    "Fall Semester": 6
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "A1": 3,
+    "A2": 3
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "68958b4d905e10871bf4cc1d",
+      "filename": "2024-2025__Fall__CAT-1__A1__Vellore__1bf4cc1d.pdf",
+      "local_path": "papers/BECE307L__Wireless_And_Mobile_Communications/2024-2025__Fall__CAT-1__A1__Vellore__1bf4cc1d.pdf",
+      "subject_raw": "Wireless And Mobile Communications [BECE307L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 933087,
+      "sha256": "3761f01d340a488c6b469da3e2a21a720a75029a5509324e1254d43a8f0b2acd",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/rzjiovbd8scioakzepws.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/rzjiovbd8scioakzepws.jpg"
+    },
+    {
+      "_id": "68958973905e10871bf4cbf1",
+      "filename": "2024-2025__Fall__CAT-1__A2__Vellore__1bf4cbf1.pdf",
+      "local_path": "papers/BECE307L__Wireless_And_Mobile_Communications/2024-2025__Fall__CAT-1__A2__Vellore__1bf4cbf1.pdf",
+      "subject_raw": "Wireless And Mobile Communications [BECE307L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1061984,
+      "sha256": "21eadeab6fe56743355718cab2799fe901ac17b9151ac22f88dc81a251b61516",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/woyal3pgliflouqqmwtc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/woyal3pgliflouqqmwtc.jpg"
+    },
+    {
+      "_id": "68958b61905e10871bf4cc24",
+      "filename": "2024-2025__Fall__CAT-2__A1__Vellore__1bf4cc24.pdf",
+      "local_path": "papers/BECE307L__Wireless_And_Mobile_Communications/2024-2025__Fall__CAT-2__A1__Vellore__1bf4cc24.pdf",
+      "subject_raw": "Wireless And Mobile Communications [BECE307L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1234344,
+      "sha256": "c69e1f76d47889e369d4ec8bd54b6c5e963d8299a30f41c6da2591f44ed6cd58",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/wlj8rc3kak911dyyuhns.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/wlj8rc3kak911dyyuhns.jpg"
+    },
+    {
+      "_id": "689588dc905e10871bf4cbc1",
+      "filename": "2024-2025__Fall__CAT-2__A2__Vellore__1bf4cbc1.pdf",
+      "local_path": "papers/BECE307L__Wireless_And_Mobile_Communications/2024-2025__Fall__CAT-2__A2__Vellore__1bf4cbc1.pdf",
+      "subject_raw": "Wireless And Mobile Communications [BECE307L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1187388,
+      "sha256": "5577ae7c8aee0586f214b2dfef499dc7d7dd287bbd9a9779c5033e63756d3b3a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ll1mozucgvw8wcnmdcxb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ll1mozucgvw8wcnmdcxb.jpg"
+    },
+    {
+      "_id": "6895889ffe992fd2a761276c",
+      "filename": "2024-2025__Fall__FAT__A1__Vellore__a761276c.pdf",
+      "local_path": "papers/BECE307L__Wireless_And_Mobile_Communications/2024-2025__Fall__FAT__A1__Vellore__a761276c.pdf",
+      "subject_raw": "Wireless And Mobile Communications [BECE307L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1564292,
+      "sha256": "87dc5723c530be2bbe30d7af7fc65bd0ccb3282d97ed3e3d21fe146bd214b49c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/bmbhwbubxmkz4f9kmzje.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/bmbhwbubxmkz4f9kmzje.jpg"
+    },
+    {
+      "_id": "689588fb905e10871bf4cbc8",
+      "filename": "2024-2025__Fall__FAT__A2__Vellore__1bf4cbc8.pdf",
+      "local_path": "papers/BECE307L__Wireless_And_Mobile_Communications/2024-2025__Fall__FAT__A2__Vellore__1bf4cbc8.pdf",
+      "subject_raw": "Wireless And Mobile Communications [BECE307L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1549909,
+      "sha256": "ccc6d54c6fedc3f597d673a3092f022893f68f23edf62c47fe9607b8b5de284b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/otukmhkbqh0ojp40xnlj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/otukmhkbqh0ojp40xnlj.jpg"
+    }
+  ]
+}

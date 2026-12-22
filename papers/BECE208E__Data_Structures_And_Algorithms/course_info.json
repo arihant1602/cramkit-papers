@@ -1,0 +1,68 @@
+{
+  "course_code": "BECE208E",
+  "course_title": "Data Structures And Algorithms",
+  "course_folder": "BECE208E__Data_Structures_And_Algorithms",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 377760,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Data Structures And Algorithms [BECE208E]"
+  ],
+  "years": {
+    "2024-2025": 1,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 2
+  },
+  "slots": {
+    "B1": 1,
+    "E1": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6891d5f8f6766a56a03f5f28",
+      "filename": "2024-2025__Winter__CAT-1__B1__Vellore__a03f5f28.pdf",
+      "local_path": "papers/BECE208E__Data_Structures_And_Algorithms/2024-2025__Winter__CAT-1__B1__Vellore__a03f5f28.pdf",
+      "subject_raw": "Data Structures And Algorithms [BECE208E]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 120680,
+      "sha256": "9aadf5d9aadde918795d7e345020de9bf95b702ac53f1aad269f4b93a9ec5bbf",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/wsgb9zpgtmnawqepftlk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/wsgb9zpgtmnawqepftlk.jpg"
+    },
+    {
+      "_id": "6a7ecd855ef6f438a56c7a6e",
+      "filename": "2026-2027__Fall__CAT-1__E1__Vellore__a56c7a6e.pdf",
+      "local_path": "papers/BECE208E__Data_Structures_And_Algorithms/2026-2027__Fall__CAT-1__E1__Vellore__a56c7a6e.pdf",
+      "subject_raw": "Data Structures And Algorithms [BECE208E]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 257080,
+      "sha256": "d65ffe171a10bd9b07a51cd9e9f8e4a2ded908bff00082b45ecf439486af1f33",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786626033078-8p3gzurj07a.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786626033078-8p3gzurj07a.jpg"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "course_code": "BECE209E",
+  "course_title": "Structured And Object-Oriented Programming",
+  "course_folder": "BECE209E__Structured_And_Object-Oriented_Programming",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 632191,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Structured And Object-Oriented Programming [BECE209E]"
+  ],
+  "years": {
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1
+  },
+  "slots": {
+    "A1": 1,
+    "A2": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6928dacd30352410c7e5beef",
+      "filename": "2025-2026__Fall__CAT-1__A1__Vellore__c7e5beef.pdf",
+      "local_path": "papers/BECE209E__Structured_And_Object-Oriented_Programming/2025-2026__Fall__CAT-1__A1__Vellore__c7e5beef.pdf",
+      "subject_raw": "Structured And Object-Oriented Programming [BECE209E]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 318789,
+      "sha256": "7b18a4bca5aa5d85d6afe10fd3db544d05868abfee78aca377c97f5907e6c3ce",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764266854280-1kdeuhliy98.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764266854280-1kdeuhliy98.jpg"
+    },
+    {
+      "_id": "69292e592344780147c01ec8",
+      "filename": "2025-2026__Fall__CAT-2__A2__Vellore__47c01ec8.pdf",
+      "local_path": "papers/BECE209E__Structured_And_Object-Oriented_Programming/2025-2026__Fall__CAT-2__A2__Vellore__47c01ec8.pdf",
+      "subject_raw": "Structured And Object-Oriented Programming [BECE209E]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 313402,
+      "sha256": "0adc4a3fa464b59328b92f1fe23ed5c7e20f4bb3eca2d98803bb4f8d4cc0bf56",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764266955276-7z1usukdv5j.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764266955276-7z1usukdv5j.jpg"
+    }
+  ]
+}

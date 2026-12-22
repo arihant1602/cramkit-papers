@@ -1,0 +1,108 @@
+{
+  "course_code": "BECE301L",
+  "course_title": "Digital Signal Processing",
+  "course_folder": "BECE301L__Digital_Signal_Processing",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 819504,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Digital Signal Processing [BECE301L]"
+  ],
+  "years": {
+    "2023-2024": 1,
+    "2024-2025": 1,
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C2": 1,
+    "D2": 2,
+    "E1": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6891c3d0f6766a56a03f5c39",
+      "filename": "2023-2024__Winter__CAT-2__C2__Vellore__a03f5c39.pdf",
+      "local_path": "papers/BECE301L__Digital_Signal_Processing/2023-2024__Winter__CAT-2__C2__Vellore__a03f5c39.pdf",
+      "subject_raw": "Digital Signal Processing [BECE301L]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 142017,
+      "sha256": "1cf7e8854ebbb86822fdde87697ebd23d06af21c2de865ead1fffb87894ee73c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ejnokzgglkidea3fidrm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ejnokzgglkidea3fidrm.jpg"
+    },
+    {
+      "_id": "692f6c797f7878e5cf96adad",
+      "filename": "2024-2025__Fall__CAT-1__E1__Vellore__cf96adad.pdf",
+      "local_path": "papers/BECE301L__Digital_Signal_Processing/2024-2025__Fall__CAT-1__E1__Vellore__cf96adad.pdf",
+      "subject_raw": "Digital Signal Processing [BECE301L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 87115,
+      "sha256": "28ac803ec05878b614b64511f43d7c46a2ab0c5f4186538579e185cf231ecb1d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764653193230-wf7ky5on4tg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764653193230-wf7ky5on4tg.jpg"
+    },
+    {
+      "_id": "699bdec7665222fde7ffe4f2",
+      "filename": "2025-2026__Winter__CAT-1__D2__Vellore__e7ffe4f2.pdf",
+      "local_path": "papers/BECE301L__Digital_Signal_Processing/2025-2026__Winter__CAT-1__D2__Vellore__e7ffe4f2.pdf",
+      "subject_raw": "Digital Signal Processing [BECE301L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 263080,
+      "sha256": "4605184d3665ec1348e529146d3cf4b0d29b9e17fd53a1ad0eda028c92a20e93",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769949474229-y92aukbv11.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769949474229-y92aukbv11.jpg"
+    },
+    {
+      "_id": "6a6896bb12775fd6845fb5f5",
+      "filename": "2025-2026__Winter__FAT__D2__Vellore__845fb5f5.pdf",
+      "local_path": "papers/BECE301L__Digital_Signal_Processing/2025-2026__Winter__FAT__D2__Vellore__845fb5f5.pdf",
+      "subject_raw": "Digital Signal Processing [BECE301L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 327292,
+      "sha256": "ef668f889151c71eac4a655205fd8d80bd1bbfc4cd4572c8d39908ea69c56535",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1783189706343-ikx7as0sz1.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1783189706343-ikx7as0sz1.jpg"
+    }
+  ]
+}
