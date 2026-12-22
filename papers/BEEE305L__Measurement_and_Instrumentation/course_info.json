@@ -1,0 +1,104 @@
+{
+  "course_code": "BEEE305L",
+  "course_title": "Measurement and Instrumentation",
+  "course_folder": "BEEE305L__Measurement_and_Instrumentation",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 1220499,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Measurement and Instrumentation [BEEE305L]"
+  ],
+  "years": {
+    "2026-2027": 4
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 3,
+    "D1": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6a782108174ee8f0938ba01d",
+      "filename": "2026-2027__Fall__CAT-1__A1__Vellore__938ba01d.pdf",
+      "local_path": "papers/BEEE305L__Measurement_and_Instrumentation/2026-2027__Fall__CAT-1__A1__Vellore__938ba01d.pdf",
+      "subject_raw": "Measurement and Instrumentation [BEEE305L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 195816,
+      "sha256": "ab8fda21a5dd68f94695d7efd9c41dbc622e1242829c5ff5a23d69e3d19384f3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786253938229-xp4ggjzcm9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786253938229-xp4ggjzcm9.jpg"
+    },
+    {
+      "_id": "6afc6921a44c2b1fd98e4f08",
+      "filename": "2026-2027__Fall__CAT-1__D1__Vellore__d98e4f08.pdf",
+      "local_path": "papers/BEEE305L__Measurement_and_Instrumentation/2026-2027__Fall__CAT-1__D1__Vellore__d98e4f08.pdf",
+      "subject_raw": "Measurement and Instrumentation [BEEE305L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 268022,
+      "sha256": "b15193bd3580cb1d8ea316541ba8b72dcf0d3e2feb9e78c4f0943b178eb9469a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794836243913-6w2r3f5hxyl.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794836243913-6w2r3f5hxyl.jpg"
+    },
+    {
+      "_id": "6abb551422f5fd7c678ae047",
+      "filename": "2026-2027__Fall__CAT-2__A1__Vellore__678ae047.pdf",
+      "local_path": "papers/BEEE305L__Measurement_and_Instrumentation/2026-2027__Fall__CAT-2__A1__Vellore__678ae047.pdf",
+      "subject_raw": "Measurement and Instrumentation [BEEE305L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 330866,
+      "sha256": "ea192d6e0e57e2805a32bc491a1c7f92b8fb5f9c69281f731bb0f9ccbadb16ca",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790504928338-vk1q40dgtb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790504928338-vk1q40dgtb.jpg"
+    },
+    {
+      "_id": "6af57a67ab711d28702bf342",
+      "filename": "2026-2027__Fall__FAT__A1__Vellore__702bf342.pdf",
+      "local_path": "papers/BEEE305L__Measurement_and_Instrumentation/2026-2027__Fall__FAT__A1__Vellore__702bf342.pdf",
+      "subject_raw": "Measurement and Instrumentation [BEEE305L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 425795,
+      "sha256": "08ec082523ec7e77fc87cbe69ff34f3ff939a80769efca7167bbf10cad4c3ac3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794466627455-z7rblmf2gf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794466627455-z7rblmf2gf.jpg"
+    }
+  ]
+}

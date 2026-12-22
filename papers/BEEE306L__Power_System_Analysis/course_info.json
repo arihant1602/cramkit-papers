@@ -1,0 +1,125 @@
+{
+  "course_code": "BEEE306L",
+  "course_title": "Power System Analysis",
+  "course_folder": "BEEE306L__Power_System_Analysis",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 3302884,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Power System Analysis [BEEE306L]"
+  ],
+  "years": {
+    "2023-2024": 1,
+    "2025-2026": 1,
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 4,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 1,
+    "C1": 4
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6afdebde77c67ccd177a47a1",
+      "filename": "2023-2024__Winter__CAT-2__B1__Vellore_AK__177a47a1.pdf",
+      "local_path": "papers/BEEE306L__Power_System_Analysis/2023-2024__Winter__CAT-2__B1__Vellore_AK__177a47a1.pdf",
+      "subject_raw": "Power System Analysis [BEEE306L]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 1138112,
+      "sha256": "43e091870601645c71c0adac9fea0fdf6c50fb8bc941aed9ed537ffcaa3d6945",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794935397852-m8f2qiscjta.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794935397852-m8f2qiscjta.jpg"
+    },
+    {
+      "_id": "68a421c2307df300326e4b1d",
+      "filename": "2025-2026__Fall__CAT-1__C1__Vellore__326e4b1d.pdf",
+      "local_path": "papers/BEEE306L__Power_System_Analysis/2025-2026__Fall__CAT-1__C1__Vellore__326e4b1d.pdf",
+      "subject_raw": "Power System Analysis [BEEE306L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 273633,
+      "sha256": "9f64388f4bb3a5db908d6f172a3f4a49880fc146276a91cb8a53baf763727a74",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/bw6gpx8ozhal739wwz7q.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/bw6gpx8ozhal739wwz7q.jpg"
+    },
+    {
+      "_id": "6a7c1a0dae2b333dfb5dc7ec",
+      "filename": "2026-2027__Fall__CAT-1__C1__Vellore__fb5dc7ec.pdf",
+      "local_path": "papers/BEEE306L__Power_System_Analysis/2026-2027__Fall__CAT-1__C1__Vellore__fb5dc7ec.pdf",
+      "subject_raw": "Power System Analysis [BEEE306L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 438002,
+      "sha256": "23be638da95e54c84caad4c72865b10a862e988000c8ad086579e042004d17a9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786427271426-8ipdmas5oh7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786427271426-8ipdmas5oh7.jpg"
+    },
+    {
+      "_id": "6af3fed50c1755538ca3c664",
+      "filename": "2026-2027__Fall__CAT-2__C1__Vellore__8ca3c664.pdf",
+      "local_path": "papers/BEEE306L__Power_System_Analysis/2026-2027__Fall__CAT-2__C1__Vellore__8ca3c664.pdf",
+      "subject_raw": "Power System Analysis [BEEE306L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 658109,
+      "sha256": "99a0f681100b0a3103085523cdf358cf8b0ddcd920ff36a4e8eb371ab8e6c054",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1793726294992-hq2vy9jn927.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1793726294992-hq2vy9jn927.jpg"
+    },
+    {
+      "_id": "6b03f7a68a0842de9e4d3c45",
+      "filename": "2026-2027__Fall__FAT__C1__Vellore__9e4d3c45.pdf",
+      "local_path": "papers/BEEE306L__Power_System_Analysis/2026-2027__Fall__FAT__C1__Vellore__9e4d3c45.pdf",
+      "subject_raw": "Power System Analysis [BEEE306L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 795028,
+      "sha256": "5a8192dba5c9c376f45dd5d0a9ad0e895b71e66f8f2680c406dcea3d191d6945",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795418186285-ft12hw26eh.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795418186285-ft12hw26eh.jpg"
+    }
+  ]
+}

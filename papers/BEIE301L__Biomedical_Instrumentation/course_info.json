@@ -1,0 +1,66 @@
+{
+  "course_code": "BEIE301L",
+  "course_title": "Biomedical Instrumentation",
+  "course_folder": "BEIE301L__Biomedical_Instrumentation",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 1121469,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Biomedical Instrumentation [BEIE301L]"
+  ],
+  "years": {
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1
+  },
+  "slots": {
+    "G2": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "691d0575886d72a5836bf719",
+      "filename": "2025-2026__Fall__CAT-1__G2__Vellore__836bf719.pdf",
+      "local_path": "papers/BEIE301L__Biomedical_Instrumentation/2025-2026__Fall__CAT-1__G2__Vellore__836bf719.pdf",
+      "subject_raw": "Biomedical Instrumentation [BEIE301L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 565083,
+      "sha256": "397ec5801fb7a87dc2377be4a0c544f4eeec4813232c627ccb3826cf7c37a032",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763490792170-ndbm67hnix.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763490792170-ndbm67hnix.jpg"
+    },
+    {
+      "_id": "691d06598986bd71271168de",
+      "filename": "2025-2026__Fall__CAT-2__G2__Vellore__271168de.pdf",
+      "local_path": "papers/BEIE301L__Biomedical_Instrumentation/2025-2026__Fall__CAT-2__G2__Vellore__271168de.pdf",
+      "subject_raw": "Biomedical Instrumentation [BEIE301L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 556386,
+      "sha256": "c8ce0935ab6e5ef9b13700da3d2b55c97d5e01076e540fa6641e82786ab3c7d5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763509759192-wzz06h9goi.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763509759192-wzz06h9goi.jpg"
+    }
+  ]
+}

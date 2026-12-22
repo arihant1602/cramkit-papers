@@ -1,0 +1,144 @@
+{
+  "course_code": "BEEE303L",
+  "course_title": "Control Systems",
+  "course_folder": "BEEE303L__Control_Systems",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 5961100,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Control Systems [BEEE303L]"
+  ],
+  "years": {
+    "2023-2024": 1,
+    "2025-2026": 5
+  },
+  "semesters": {
+    "Fall Semester": 2,
+    "Winter Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "B1": 3,
+    "B2": 1,
+    "D1": 1,
+    "G2": 1
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "6891c393f6766a56a03f5c2f",
+      "filename": "2023-2024__Fall__CAT-1__G2__Vellore__a03f5c2f.pdf",
+      "local_path": "papers/BEEE303L__Control_Systems/2023-2024__Fall__CAT-1__G2__Vellore__a03f5c2f.pdf",
+      "subject_raw": "Control Systems [BEEE303L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 231153,
+      "sha256": "3a7cc58dd93a252b0e26008b0d845f71f06414dd5e312d553c99b7f110343896",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/iapdmoog80x4qzuhfdcn.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/iapdmoog80x4qzuhfdcn.jpg"
+    },
+    {
+      "_id": "69cebbbec61d091491bf9556",
+      "filename": "2025-2026__Fall__CAT-1__B1__Vellore__91bf9556.pdf",
+      "local_path": "papers/BEEE303L__Control_Systems/2025-2026__Fall__CAT-1__B1__Vellore__91bf9556.pdf",
+      "subject_raw": "Control Systems [BEEE303L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 578338,
+      "sha256": "a7e8da99a89b841aa110a723ef124a26f8fed08633900def180aeaafa6c40af4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774495269820-a166mnr9ar.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774495269820-a166mnr9ar.jpg"
+    },
+    {
+      "_id": "69de884a36ef099d55684cbe",
+      "filename": "2025-2026__Winter__CAT-2__B1__Vellore__55684cbe.pdf",
+      "local_path": "papers/BEEE303L__Control_Systems/2025-2026__Winter__CAT-2__B1__Vellore__55684cbe.pdf",
+      "subject_raw": "Control Systems [BEEE303L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 101726,
+      "sha256": "f665211d81e61286b40c5951b3f89e41bd3c1468b2bc9108145ac13ab9c48c8a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1775534169177-07jmcbtt52g.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1775534169177-07jmcbtt52g.jpg"
+    },
+    {
+      "_id": "69d494240620d604d5105273",
+      "filename": "2025-2026__Winter__CAT-2__D1__Vellore__d5105273.pdf",
+      "local_path": "papers/BEEE303L__Control_Systems/2025-2026__Winter__CAT-2__D1__Vellore__d5105273.pdf",
+      "subject_raw": "Control Systems [BEEE303L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3150735,
+      "sha256": "65ec5b9210e16fd272ebeab60ddfa4da7ea7fdfc9537e9127ca8c050b0c0f9df",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1775533914060-9epvhwfnh2j.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1775533914060-9epvhwfnh2j.jpg"
+    },
+    {
+      "_id": "6a340a4e9e6e0e8d6f15bc64",
+      "filename": "2025-2026__Winter__FAT__B1__Vellore__6f15bc64.pdf",
+      "local_path": "papers/BEEE303L__Control_Systems/2025-2026__Winter__FAT__B1__Vellore__6f15bc64.pdf",
+      "subject_raw": "Control Systems [BEEE303L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 700895,
+      "sha256": "5d5eac9bb66da4292ac9e0df2f390ad24d407cd0875ae40578df84495fd5a307",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778413980843-3shgmt58vus.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778413980843-3shgmt58vus.jpg"
+    },
+    {
+      "_id": "69ef36771838e234e6b4fd1d",
+      "filename": "2025-2026__Winter__FAT__B2__Vellore__e6b4fd1d.pdf",
+      "local_path": "papers/BEEE303L__Control_Systems/2025-2026__Winter__FAT__B2__Vellore__e6b4fd1d.pdf",
+      "subject_raw": "Control Systems [BEEE303L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1198253,
+      "sha256": "99d6dcc0029e64c7a674c967ce598111c5d84233691d982d617f054684a4d24f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777221266194-vaak9z6xgan.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777221266194-vaak9z6xgan.jpg"
+    }
+  ]
+}

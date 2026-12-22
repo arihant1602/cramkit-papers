@@ -1,0 +1,47 @@
+{
+  "course_code": "BEEE425L",
+  "course_title": "Machine vision",
+  "course_folder": "BEEE425L__Machine_vision",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 3734236,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Machine vision [BEEE425L]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "B1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "699f7ce7859afe845316c5b2",
+      "filename": "2025-2026__Winter__CAT-1__B1__Vellore__5316c5b2.pdf",
+      "local_path": "papers/BEEE425L__Machine_vision/2025-2026__Winter__CAT-1__B1__Vellore__5316c5b2.pdf",
+      "subject_raw": "Machine vision [BEEE425L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3734236,
+      "sha256": "94186dabaf51cc5ac3ae093a08bb425f203b63a562c56e1683e111c4dd8e1702",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1771823300659-cgk2z3wnz94.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1771823300659-cgk2z3wnz94.jpg"
+    }
+  ]
+}

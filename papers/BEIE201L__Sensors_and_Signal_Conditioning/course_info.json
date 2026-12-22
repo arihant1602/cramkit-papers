@@ -1,0 +1,122 @@
+{
+  "course_code": "BEIE201L",
+  "course_title": "Sensors and Signal Conditioning",
+  "course_folder": "BEIE201L__Sensors_and_Signal_Conditioning",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 2191140,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Sensors and Signal Conditioning [BEIE201L]"
+  ],
+  "years": {
+    "2025-2026": 5
+  },
+  "semesters": {
+    "Winter Semester": 5
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "D1": 4,
+    "D2": 1
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6a340b1101dfe44667df8d9f",
+      "filename": "2025-2026__Winter__CAT-1__D1__Vellore__67df8d9f.pdf",
+      "local_path": "papers/BEIE201L__Sensors_and_Signal_Conditioning/2025-2026__Winter__CAT-1__D1__Vellore__67df8d9f.pdf",
+      "subject_raw": "Sensors and Signal Conditioning [BEIE201L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 158645,
+      "sha256": "dea43f6ab79d9fecd1360ae0ee49ae7d7743e0fa2c1115bb11c6e08eb41eee41",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778856737405-ma51ylct5ha.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778856737405-ma51ylct5ha.jpg"
+    },
+    {
+      "_id": "6a340afd01dfe44667df8d08",
+      "filename": "2025-2026__Winter__CAT-2__D1__Vellore__67df8d08.pdf",
+      "local_path": "papers/BEIE201L__Sensors_and_Signal_Conditioning/2025-2026__Winter__CAT-2__D1__Vellore__67df8d08.pdf",
+      "subject_raw": "Sensors and Signal Conditioning [BEIE201L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 172158,
+      "sha256": "57df351142ec62ef3337a3e52bac3584a0af43d93ce1ba098c6ad9dadfbbf3f5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778856621366-o2l8gb59f5d.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778856621366-o2l8gb59f5d.jpg"
+    },
+    {
+      "_id": "69c21d4edfd053dd0906655a",
+      "filename": "2025-2026__Winter__CAT-2__D2__Vellore__0906655a.pdf",
+      "local_path": "papers/BEIE201L__Sensors_and_Signal_Conditioning/2025-2026__Winter__CAT-2__D2__Vellore__0906655a.pdf",
+      "subject_raw": "Sensors and Signal Conditioning [BEIE201L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1627421,
+      "sha256": "26d5a97bd65e47da43a270fde69c59ba8cd862f2252b936bfa5171797468532d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773945524586-sqrhha2n7vc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773945524586-sqrhha2n7vc.jpg"
+    },
+    {
+      "_id": "6a340ac101dfe44667df8bd3",
+      "filename": "2025-2026__Winter__FAT__D1__Vellore__67df8bd3.pdf",
+      "local_path": "papers/BEIE201L__Sensors_and_Signal_Conditioning/2025-2026__Winter__FAT__D1__Vellore__67df8bd3.pdf",
+      "subject_raw": "Sensors and Signal Conditioning [BEIE201L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 116458,
+      "sha256": "d8d852a5ffc26c811595cf0f3ddd41fc1e78e77e83c0063772f6defbc46a101d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778856389862-tvu1i1odb5f.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778856389862-tvu1i1odb5f.jpg"
+    },
+    {
+      "_id": "6a340ae801dfe44667df8c60",
+      "filename": "2025-2026__Winter__FAT__D1__Vellore__67df8c60.pdf",
+      "local_path": "papers/BEIE201L__Sensors_and_Signal_Conditioning/2025-2026__Winter__FAT__D1__Vellore__67df8c60.pdf",
+      "subject_raw": "Sensors and Signal Conditioning [BEIE201L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 116458,
+      "sha256": "ca630962d06a2aaf7829253828641bd64578c16d480582e35c7fc12cce91c3ba",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778856468365-ocny4enyr7c.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778856468365-ocny4enyr7c.jpg"
+    }
+  ]
+}

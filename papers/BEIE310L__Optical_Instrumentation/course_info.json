@@ -1,0 +1,66 @@
+{
+  "course_code": "BEIE310L",
+  "course_title": "Optical Instrumentation",
+  "course_folder": "BEIE310L__Optical_Instrumentation",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 321433,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Optical Instrumentation [BEIE310L]"
+  ],
+  "years": {
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6a340abe01dfe44667df8ba4",
+      "filename": "2025-2026__Winter__CAT-1__C1__Vellore__67df8ba4.pdf",
+      "local_path": "papers/BEIE310L__Optical_Instrumentation/2025-2026__Winter__CAT-1__C1__Vellore__67df8ba4.pdf",
+      "subject_raw": "Optical Instrumentation [BEIE310L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 122483,
+      "sha256": "4ce1503d20e8666e08723488d1ab0e642cbb61106933ab2825d2972f55091af0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778856365685-8xyqwn2uw1q.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778856365685-8xyqwn2uw1q.jpg"
+    },
+    {
+      "_id": "6a340ac501dfe44667df8c01",
+      "filename": "2025-2026__Winter__FAT__C1__Vellore__67df8c01.pdf",
+      "local_path": "papers/BEIE310L__Optical_Instrumentation/2025-2026__Winter__FAT__C1__Vellore__67df8c01.pdf",
+      "subject_raw": "Optical Instrumentation [BEIE310L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 198950,
+      "sha256": "b17e5223925a0390ed5f7e45c44aca235111cf089526db6c9684044aa487c9e4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778856440133-3i5cl2wbg46.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778856440133-3i5cl2wbg46.jpg"
+    }
+  ]
+}

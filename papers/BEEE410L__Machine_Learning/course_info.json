@@ -1,0 +1,66 @@
+{
+  "course_code": "BEEE410L",
+  "course_title": "Machine Learning",
+  "course_folder": "BEEE410L__Machine_Learning",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 3656235,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Machine Learning [BEEE410L]"
+  ],
+  "years": {
+    "2026-2027": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1
+  },
+  "slots": {
+    "G1": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6b22bbf78baf5b6a557433ad",
+      "filename": "2026-2027__Fall__CAT-1__G1__Vellore__557433ad.pdf",
+      "local_path": "papers/BEEE410L__Machine_Learning/2026-2027__Fall__CAT-1__G1__Vellore__557433ad.pdf",
+      "subject_raw": "Machine Learning [BEEE410L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 590432,
+      "sha256": "214bb8cebc3cb1e394ad7f52c7c8c8e03fccbc8492fd9ef5e127a5b30f56eca7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795176339425-u5jc7ydzvb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795176339425-u5jc7ydzvb.jpg"
+    },
+    {
+      "_id": "6b22bc2b8baf5b6a55743444",
+      "filename": "2026-2027__Fall__CAT-2__G1__Vellore_AK__55743444.pdf",
+      "local_path": "papers/BEEE410L__Machine_Learning/2026-2027__Fall__CAT-2__G1__Vellore_AK__55743444.pdf",
+      "subject_raw": "Machine Learning [BEEE410L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 3065803,
+      "sha256": "72f77ff6318b80cdc623876ffcf7f6182399a0f3bb57198b348f3c40de24ea0e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795176380582-jhaz4qygep.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795176380582-jhaz4qygep.jpg"
+    }
+  ]
+}

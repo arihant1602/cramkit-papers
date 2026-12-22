@@ -1,0 +1,47 @@
+{
+  "course_code": "BEEZ102L",
+  "course_title": "Analog Electronics",
+  "course_folder": "BEEZ102L__Analog_Electronics",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 3668844,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Analog Electronics [BEEZ102L]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-2": 1
+  },
+  "slots": {
+    "A2": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "69ba43075dfa809ddf18bf96",
+      "filename": "2025-2026__Winter__CAT-2__A2__Vellore__df18bf96.pdf",
+      "local_path": "papers/BEEZ102L__Analog_Electronics/2025-2026__Winter__CAT-2__A2__Vellore__df18bf96.pdf",
+      "subject_raw": "Analog Electronics [BEEZ102L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3668844,
+      "sha256": "3e40a86884286a16bf065b8a05aba2c1697ac3b5e5915981ef4144e62d9d25f4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773578113947-ax5l7kif2g8.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773578113947-ax5l7kif2g8.jpg"
+    }
+  ]
+}

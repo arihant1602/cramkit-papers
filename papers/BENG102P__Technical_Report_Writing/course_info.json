@@ -1,0 +1,47 @@
+{
+  "course_code": "BENG102P",
+  "course_title": "Technical Report Writing",
+  "course_folder": "BENG102P__Technical_Report_Writing",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 318782,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Technical Report Writing [BENG102P]"
+  ],
+  "years": {
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "CAT-2": 1
+  },
+  "slots": {
+    "E2": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "6b0e8bed3a82d1cd19c0c0c0",
+      "filename": "2026-2027__Fall__CAT-2__E2__Vellore__19c0c0c0.pdf",
+      "local_path": "papers/BENG102P__Technical_Report_Writing/2026-2027__Fall__CAT-2__E2__Vellore__19c0c0c0.pdf",
+      "subject_raw": "Technical Report Writing [BENG102P]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 318782,
+      "sha256": "93e1b3898f148e14b38c010ccca89bb180ef29ff48b03afb2f0cf760c4f82b28",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795722918054-rffp5w0sq3g.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795722918054-rffp5w0sq3g.jpg"
+    }
+  ]
+}

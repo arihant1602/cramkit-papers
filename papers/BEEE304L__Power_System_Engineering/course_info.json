@@ -1,0 +1,104 @@
+{
+  "course_code": "BEEE304L",
+  "course_title": "Power System Engineering",
+  "course_folder": "BEEE304L__Power_System_Engineering",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 3437522,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Power System Engineering [BEEE304L]"
+  ],
+  "years": {
+    "2025-2026": 4
+  },
+  "semesters": {
+    "Winter Semester": 4
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "C1": 3,
+    "C2": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "69ceac67888958e38ff08fac",
+      "filename": "2025-2026__Winter__CAT-1__C1__Vellore__8ff08fac.pdf",
+      "local_path": "papers/BEEE304L__Power_System_Engineering/2025-2026__Winter__CAT-1__C1__Vellore__8ff08fac.pdf",
+      "subject_raw": "Power System Engineering [BEEE304L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 635745,
+      "sha256": "ee52ed3400207549b8eaf86423606b58d2c0fd87a4bcba48e0b31f2f02d631d4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774495278983-m682ion3iac.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774495278983-m682ion3iac.jpg"
+    },
+    {
+      "_id": "69ba46cd0aee14e3dc7aa620",
+      "filename": "2025-2026__Winter__CAT-2__C1__Vellore__dc7aa620.pdf",
+      "local_path": "papers/BEEE304L__Power_System_Engineering/2025-2026__Winter__CAT-2__C1__Vellore__dc7aa620.pdf",
+      "subject_raw": "Power System Engineering [BEEE304L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 283270,
+      "sha256": "8c478d1d0814cc12212330767fc9017d91a0ec406d6fe9c5f3b4f132e58ea88c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773774217755-cp7ymg2lpti.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773774217755-cp7ymg2lpti.jpg"
+    },
+    {
+      "_id": "6a340a499e6e0e8d6f15bc1d",
+      "filename": "2025-2026__Winter__FAT__C1__Vellore__6f15bc1d.pdf",
+      "local_path": "papers/BEEE304L__Power_System_Engineering/2025-2026__Winter__FAT__C1__Vellore__6f15bc1d.pdf",
+      "subject_raw": "Power System Engineering [BEEE304L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 988253,
+      "sha256": "c06dd6613e1d1639b076732a96c17fe7421ee986018e56edb564118c92db6023",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778413971084-6hzy4umcnrm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778413971084-6hzy4umcnrm.jpg"
+    },
+    {
+      "_id": "69f8d3672254aa571b8a935e",
+      "filename": "2025-2026__Winter__FAT__C2__Vellore__1b8a935e.pdf",
+      "local_path": "papers/BEEE304L__Power_System_Engineering/2025-2026__Winter__FAT__C2__Vellore__1b8a935e.pdf",
+      "subject_raw": "Power System Engineering [BEEE304L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1530254,
+      "sha256": "9d90769cbcd51664db54c2ec0333c49433bbf6178afa7d96fa8614eb8cefbdcc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777789481498-3djvquzcw9u.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777789481498-3djvquzcw9u.jpg"
+    }
+  ]
+}
