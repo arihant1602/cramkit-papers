@@ -9,7 +9,7 @@ rights in the papers stay with their owners. To have something removed, open an 
 
 ## Layout
 
-- `index.json`: every course, with its paper count
+- `index.json`: every course, with its paper count and a breakdown by exam, year, semester, campus and answer key
 - `courses/<id>.json`: that course's papers, newest first
 - `papers/<id>/<year>__<semester>__<exam>__<slot>__<campus>[_AK]__<short id>.pdf` (`_AK` = answer key included)
 
