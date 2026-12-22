@@ -1,0 +1,109 @@
+{
+  "course_code": "CSI2003",
+  "course_title": "Advanced Algorithms",
+  "course_folder": "CSI2003__Advanced_Algorithms",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 3394162,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Advanced Algorithms [CSI2003]"
+  ],
+  "years": {
+    "2024-2025": 1,
+    "2025-2026": 1,
+    "2026-2027": 2
+  },
+  "semesters": {
+    "Fall Semester": 3,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 1,
+    "D1": 1,
+    "F2": 1,
+    "G1": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6891d322f6766a56a03f5ea7",
+      "filename": "2024-2025__Winter__CAT-2__D1__Vellore__a03f5ea7.pdf",
+      "local_path": "papers/CSI2003__Advanced_Algorithms/2024-2025__Winter__CAT-2__D1__Vellore__a03f5ea7.pdf",
+      "subject_raw": "Advanced Algorithms [CSI2003]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 587133,
+      "sha256": "00168d795e301ae02e8650706faa87f974ac18799c6a38e5cf281d76e614a53a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/pciklswa3von8ejdlaqi.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/pciklswa3von8ejdlaqi.jpg"
+    },
+    {
+      "_id": "68eb5cdf775e5e45be5d7619",
+      "filename": "2025-2026__Fall__CAT-1__F2__Vellore_AK__be5d7619.pdf",
+      "local_path": "papers/CSI2003__Advanced_Algorithms/2025-2026__Fall__CAT-1__F2__Vellore_AK__be5d7619.pdf",
+      "subject_raw": "Advanced Algorithms [CSI2003]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 326532,
+      "sha256": "2f61a4ab08974b2671f821a1135d6c47b0b7b1e2c311b2cbd85f935a44da2067",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760254009139-k5uzitai13d.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760254009139-k5uzitai13d.jpg"
+    },
+    {
+      "_id": "6af372834c698d9f6cc652dc",
+      "filename": "2026-2027__Fall__CAT-1__B1__Vellore__6cc652dc.pdf",
+      "local_path": "papers/CSI2003__Advanced_Algorithms/2026-2027__Fall__CAT-1__B1__Vellore__6cc652dc.pdf",
+      "subject_raw": "Advanced Algorithms [CSI2003]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 567124,
+      "sha256": "9da634e5fac26b73b026e676fdda0f6f575fc72b438f7af6101a12eda627e504",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791238971947-fgicba825hb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791238971947-fgicba825hb.jpg"
+    },
+    {
+      "_id": "6b0f118441432b0b13a834a1",
+      "filename": "2026-2027__Fall__FAT__G1__Vellore__13a834a1.pdf",
+      "local_path": "papers/CSI2003__Advanced_Algorithms/2026-2027__Fall__FAT__G1__Vellore__13a834a1.pdf",
+      "subject_raw": "Advanced Algorithms [CSI2003]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1913373,
+      "sha256": "52256721d64a20c0dbe2e44f4729dcadd00b486ae826ac5d401368d4068a0386",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795795419898-dnl2z759p2t.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795795419898-dnl2z759p2t.jpg"
+    }
+  ]
+}

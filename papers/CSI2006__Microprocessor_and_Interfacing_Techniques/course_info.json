@@ -1,0 +1,142 @@
+{
+  "course_code": "CSI2006",
+  "course_title": "Microprocessor and Interfacing Techniques",
+  "course_folder": "CSI2006__Microprocessor_and_Interfacing_Techniques",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 5136763,
+  "answer_key_count": 2,
+  "raw_subjects": [
+    "Microprocessor and Interfacing Techniques [CSI2006]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 6
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "C1": 2,
+    "C2": 1,
+    "F1": 3
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "6978e291c909b848d14b62d4",
+      "filename": "2024-2025__Winter__CAT-1__F1__Vellore__d14b62d4.pdf",
+      "local_path": "papers/CSI2006__Microprocessor_and_Interfacing_Techniques/2024-2025__Winter__CAT-1__F1__Vellore__d14b62d4.pdf",
+      "subject_raw": "Microprocessor and Interfacing Techniques [CSI2006]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 396982,
+      "sha256": "15ab56c2887310f6968e5e6f123328a8679ba9286437f715170e9fa92a7837fc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769349358498-bl1i0vsjj3j.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769349358498-bl1i0vsjj3j.jpg"
+    },
+    {
+      "_id": "69fb876bdc28f2d3d200a0a6",
+      "filename": "2024-2025__Winter__CAT-2__F1__Vellore__d200a0a6.pdf",
+      "local_path": "papers/CSI2006__Microprocessor_and_Interfacing_Techniques/2024-2025__Winter__CAT-2__F1__Vellore__d200a0a6.pdf",
+      "subject_raw": "Microprocessor and Interfacing Techniques [CSI2006]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 303908,
+      "sha256": "17d4f379e8d39eeea752a2364008fd5cc5cf0ffd20215163a5b64c35c7b60714",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778072291770-0p99476pd0mg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778072291770-0p99476pd0mg.jpg"
+    },
+    {
+      "_id": "69ef376c3420566c733508a5",
+      "filename": "2024-2025__Winter__FAT__F1__Vellore__733508a5.pdf",
+      "local_path": "papers/CSI2006__Microprocessor_and_Interfacing_Techniques/2024-2025__Winter__FAT__F1__Vellore__733508a5.pdf",
+      "subject_raw": "Microprocessor and Interfacing Techniques [CSI2006]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 600243,
+      "sha256": "a45fec3f3f8f41a6cf2f11ef5a9cfb8f2a574917f80f2cf76481f7f78c40ae70",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777253864132-ryfjw7cvwfq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777253864132-ryfjw7cvwfq.jpg"
+    },
+    {
+      "_id": "69e5d401e3ef4eec6b6cf193",
+      "filename": "2025-2026__Winter__CAT-1__C2__Vellore_AK__6b6cf193.pdf",
+      "local_path": "papers/CSI2006__Microprocessor_and_Interfacing_Techniques/2025-2026__Winter__CAT-1__C2__Vellore_AK__6b6cf193.pdf",
+      "subject_raw": "Microprocessor and Interfacing Techniques [CSI2006]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 984775,
+      "sha256": "b745f3f006065a0b065b320cc468e2946efeb0b4c1038e992fc92b7c7719bfe5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776669697172-dqf8clifvfd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776669697172-dqf8clifvfd.jpg"
+    },
+    {
+      "_id": "69f4a927c76f0e4da26d851e",
+      "filename": "2025-2026__Winter__CAT-2__C1__Vellore_AK__a26d851e.pdf",
+      "local_path": "papers/CSI2006__Microprocessor_and_Interfacing_Techniques/2025-2026__Winter__CAT-2__C1__Vellore_AK__a26d851e.pdf",
+      "subject_raw": "Microprocessor and Interfacing Techniques [CSI2006]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 1309536,
+      "sha256": "9d1290494d4eff89f3eb6a60ddd118d6ca411cc281c660d2d252ee7175084264",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777253849104-y88mjgu91k.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777253849104-y88mjgu91k.jpg"
+    },
+    {
+      "_id": "69ef37b43420566c73350918",
+      "filename": "2025-2026__Winter__FAT__C1__Vellore__73350918.pdf",
+      "local_path": "papers/CSI2006__Microprocessor_and_Interfacing_Techniques/2025-2026__Winter__FAT__C1__Vellore__73350918.pdf",
+      "subject_raw": "Microprocessor and Interfacing Techniques [CSI2006]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1541319,
+      "sha256": "01d97963ad98552379dfe338aecd5e00852f9ce737ed991b0f20c3a189c7d8fb",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777276176681-3hoz0u2ihq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777276176681-3hoz0u2ihq.jpg"
+    }
+  ]
+}

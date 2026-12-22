@@ -1,0 +1,140 @@
+{
+  "course_code": "CSI2008",
+  "course_title": "Programming In Java",
+  "course_folder": "CSI2008__Programming_In_Java",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 3045484,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Programming In Java [CSI2008]"
+  ],
+  "years": {
+    "2025-2026": 6
+  },
+  "semesters": {
+    "Fall Semester": 6
+  },
+  "exams": {
+    "CAT-1": 4,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "D1": 4,
+    "D2": 2
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "68a56c3e427cf705c4ce599c",
+      "filename": "2025-2026__Fall__CAT-1__D1__Vellore__c4ce599c.pdf",
+      "local_path": "papers/CSI2008__Programming_In_Java/2025-2026__Fall__CAT-1__D1__Vellore__c4ce599c.pdf",
+      "subject_raw": "Programming In Java [CSI2008]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 184881,
+      "sha256": "dabcb9ea0c7d7a60f0d2ee8630d73ee8a161622fe048adfcf5e28858a315c2b4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/epleonnweu17mxc2eqvt.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/epleonnweu17mxc2eqvt.jpg"
+    },
+    {
+      "_id": "68a5b0b4045def1a41a4bb91",
+      "filename": "2025-2026__Fall__CAT-1__D1__Vellore__41a4bb91.pdf",
+      "local_path": "papers/CSI2008__Programming_In_Java/2025-2026__Fall__CAT-1__D1__Vellore__41a4bb91.pdf",
+      "subject_raw": "Programming In Java [CSI2008]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 184882,
+      "sha256": "4626522bfd51b1a9f3bcbf5a67d0a61455f2c79e3498f5e83130684ffe326f90",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/jpak2mvj0ypg3tydxfdj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/jpak2mvj0ypg3tydxfdj.jpg"
+    },
+    {
+      "_id": "68a71f5bbdefee371c336efc",
+      "filename": "2025-2026__Fall__CAT-1__D2__Vellore__1c336efc.pdf",
+      "local_path": "papers/CSI2008__Programming_In_Java/2025-2026__Fall__CAT-1__D2__Vellore__1c336efc.pdf",
+      "subject_raw": "Programming In Java [CSI2008]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 354841,
+      "sha256": "18e9d39f8745b3a61d7485fbc854b82be2ad550a421d7661141a1ea0adef659b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/bziovnl2v4uis9xtiuph.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/bziovnl2v4uis9xtiuph.jpg"
+    },
+    {
+      "_id": "68e10923bdce50df69bb9a96",
+      "filename": "2025-2026__Fall__CAT-1__D2__Vellore_AK__69bb9a96.pdf",
+      "local_path": "papers/CSI2008__Programming_In_Java/2025-2026__Fall__CAT-1__D2__Vellore_AK__69bb9a96.pdf",
+      "subject_raw": "Programming In Java [CSI2008]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 363850,
+      "sha256": "b2473b5af48ccb9e3544b0b516b35c4bad6017cb5ad8afa20991915ee007e841",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/a9tmnyjmlziuql9cfk6j.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/a9tmnyjmlziuql9cfk6j.jpg"
+    },
+    {
+      "_id": "68e665ef5a8af2617c62ccb4",
+      "filename": "2025-2026__Fall__CAT-2__D1__Vellore__7c62ccb4.pdf",
+      "local_path": "papers/CSI2008__Programming_In_Java/2025-2026__Fall__CAT-2__D1__Vellore__7c62ccb4.pdf",
+      "subject_raw": "Programming In Java [CSI2008]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 764399,
+      "sha256": "67c41272754563e859c862c03cfefec1200be1dc9c42eac97c5d24a692d8ab14",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759928677757-dhx8o8i8ob.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759928677757-dhx8o8i8ob.jpg"
+    },
+    {
+      "_id": "6925c10e6c03edbebcdad04c",
+      "filename": "2025-2026__Fall__FAT__D1__Vellore__bcdad04c.pdf",
+      "local_path": "papers/CSI2008__Programming_In_Java/2025-2026__Fall__FAT__D1__Vellore__bcdad04c.pdf",
+      "subject_raw": "Programming In Java [CSI2008]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1192631,
+      "sha256": "82e9fb7da4a8dfed6cd780b5df72b5cc9348ba0e5eb10dd33175f245305e1b54",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764073721381-naz78ua6m2.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764073721381-naz78ua6m2.jpg"
+    }
+  ]
+}

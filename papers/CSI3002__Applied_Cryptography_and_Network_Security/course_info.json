@@ -1,0 +1,47 @@
+{
+  "course_code": "CSI3002",
+  "course_title": "Applied Cryptography and Network Security",
+  "course_folder": "CSI3002__Applied_Cryptography_and_Network_Security",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 1900555,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Applied Cryptography and Network Security [CSI3002]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "G2": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "69f8d2f62254aa571b8a920b",
+      "filename": "2025-2026__Fall__CAT-1__G2__Vellore__1b8a920b.pdf",
+      "local_path": "papers/CSI3002__Applied_Cryptography_and_Network_Security/2025-2026__Fall__CAT-1__G2__Vellore__1b8a920b.pdf",
+      "subject_raw": "Applied Cryptography and Network Security [CSI3002]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1900555,
+      "sha256": "5a3aded3176f35c8f98ac34f7e9205cf8598a3def83fe7f6680c80e6893f0a20",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777887319039-llr7p2un6nb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777887319039-llr7p2un6nb.jpg"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "course_code": "CSI3015",
+  "course_title": "Software Project Management",
+  "course_folder": "CSI3015__Software_Project_Management",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 2121851,
+  "answer_key_count": 4,
+  "raw_subjects": [
+    "Software Project Management [CSI3015]"
+  ],
+  "years": {
+    "2025-2026": 5
+  },
+  "semesters": {
+    "Winter Semester": 5
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "G1": 3,
+    "G2": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6a038aabaa30984228a70d14",
+      "filename": "2025-2026__Winter__CAT-1__G1__Vellore_AK__28a70d14.pdf",
+      "local_path": "papers/CSI3015__Software_Project_Management/2025-2026__Winter__CAT-1__G1__Vellore_AK__28a70d14.pdf",
+      "subject_raw": "Software Project Management [CSI3015]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 390186,
+      "sha256": "cab13225da076fe0e171703d2bf11a12a8c9e799759649c7798131177d84e7a9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778247532673-h0ng051b5if.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778247532673-h0ng051b5if.jpg"
+    },
+    {
+      "_id": "6a038a3caa30984228a70a29",
+      "filename": "2025-2026__Winter__CAT-1__G2__Vellore_AK__28a70a29.pdf",
+      "local_path": "papers/CSI3015__Software_Project_Management/2025-2026__Winter__CAT-1__G2__Vellore_AK__28a70a29.pdf",
+      "subject_raw": "Software Project Management [CSI3015]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 408342,
+      "sha256": "f0fa9f5076eaa3e5f920cbeb72eab5ae7d1cbcd3e21c4124a96214131d9167b3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778247513122-cjek39402jp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778247513122-cjek39402jp.jpg"
+    },
+    {
+      "_id": "6a038ad7aa30984228a70ff8",
+      "filename": "2025-2026__Winter__CAT-2__G1__Vellore_AK__28a70ff8.pdf",
+      "local_path": "papers/CSI3015__Software_Project_Management/2025-2026__Winter__CAT-2__G1__Vellore_AK__28a70ff8.pdf",
+      "subject_raw": "Software Project Management [CSI3015]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 309704,
+      "sha256": "80262f5057854a27ae3c8fd44a2e012307334fe7bebf478da8989fdafb1de8fa",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778247523787-wjys0uhlkk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778247523787-wjys0uhlkk.jpg"
+    },
+    {
+      "_id": "6a038b0baa30984228a712d5",
+      "filename": "2025-2026__Winter__CAT-2__G2__Vellore_AK__28a712d5.pdf",
+      "local_path": "papers/CSI3015__Software_Project_Management/2025-2026__Winter__CAT-2__G2__Vellore_AK__28a712d5.pdf",
+      "subject_raw": "Software Project Management [CSI3015]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 549298,
+      "sha256": "631d603e17a821505960bceb527e4bba58c4872d76f25d76b94202f0f245eec1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778247542328-utousuicmc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778247542328-utousuicmc.jpg"
+    },
+    {
+      "_id": "6a038b36aa30984228a71476",
+      "filename": "2025-2026__Winter__FAT__G1__Vellore__28a71476.pdf",
+      "local_path": "papers/CSI3015__Software_Project_Management/2025-2026__Winter__FAT__G1__Vellore__28a71476.pdf",
+      "subject_raw": "Software Project Management [CSI3015]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 464321,
+      "sha256": "ac2d195169a565b2442ee0000edbd8ccbdc4ef9872546ff3463fed7a02b98ea3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778228708555-zoe5fyquzi8.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778228708555-zoe5fyquzi8.jpg"
+    }
+  ]
+}

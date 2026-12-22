@@ -1,0 +1,106 @@
+{
+  "course_code": "ESP1001",
+  "course_title": "Espanol Fundamental",
+  "course_folder": "ESP1001__Espanol_Fundamental",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 4608965,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Espanol Fundamental [ESP1001]"
+  ],
+  "years": {
+    "2023-2024": 1,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2
+  },
+  "slots": {
+    "C1": 1,
+    "D1": 2,
+    "G1": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "68a8d70ae3225e58c23a67a9",
+      "filename": "2023-2024__Fall__CAT-1__G1__Vellore__c23a67a9.pdf",
+      "local_path": "papers/ESP1001__Espanol_Fundamental/2023-2024__Fall__CAT-1__G1__Vellore__c23a67a9.pdf",
+      "subject_raw": "Espanol Fundamental [ESP1001]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 297118,
+      "sha256": "25d870977cb1381ebf831e745b277d1e613582c81055016cd03c87755bc570bd",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/tutd0xzq9ofmdrjk6lhv.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/tutd0xzq9ofmdrjk6lhv.jpg"
+    },
+    {
+      "_id": "699bd9e78f21813ebec10376",
+      "filename": "2025-2026__Winter__CAT-1__D1__Vellore__bec10376.pdf",
+      "local_path": "papers/ESP1001__Espanol_Fundamental/2025-2026__Winter__CAT-1__D1__Vellore__bec10376.pdf",
+      "subject_raw": "Espanol Fundamental [ESP1001]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 735922,
+      "sha256": "eef0ba0b626a5e1b79771fbb3cda965b1fbe923a1f321805310c5449f8a35f43",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769853345486-lj5nps2t2e.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769853345486-lj5nps2t2e.jpg"
+    },
+    {
+      "_id": "6a340a899e6e0e8d6f15bfc8",
+      "filename": "2025-2026__Winter__CAT-2__C1__Vellore__6f15bfc8.pdf",
+      "local_path": "papers/ESP1001__Espanol_Fundamental/2025-2026__Winter__CAT-2__C1__Vellore__6f15bfc8.pdf",
+      "subject_raw": "Espanol Fundamental [ESP1001]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2612250,
+      "sha256": "b0e9c71b4bad6e38f2f9e543253790b1cc50d72a09468e925f778544f6c5a8ab",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778772589145-tbfnnhb5lm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778772589145-tbfnnhb5lm.jpg"
+    },
+    {
+      "_id": "69bb0484a2526674649cdb6b",
+      "filename": "2025-2026__Winter__CAT-2__D1__Vellore__649cdb6b.pdf",
+      "local_path": "papers/ESP1001__Espanol_Fundamental/2025-2026__Winter__CAT-2__D1__Vellore__649cdb6b.pdf",
+      "subject_raw": "Espanol Fundamental [ESP1001]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 963675,
+      "sha256": "4ce2c0a82c77333766488aac8b11c0c864efa89c394066a3b63e3c4dbe2a4d90",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773840928583-2gt09qhjk6n.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773840928583-2gt09qhjk6n.jpg"
+    }
+  ]
+}

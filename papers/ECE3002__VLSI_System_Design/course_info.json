@@ -1,0 +1,66 @@
+{
+  "course_code": "ECE3002",
+  "course_title": "VLSI System Design",
+  "course_folder": "ECE3002__VLSI_System_Design",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 661432,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "VLSI System Design [ECE3002]"
+  ],
+  "years": {
+    "2019-2020": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "FAT": 2
+  },
+  "slots": {
+    "B1": 1,
+    "B2": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6891c28ef6766a56a03f5c04",
+      "filename": "2019-2020__Fall__FAT__B1__Vellore__a03f5c04.pdf",
+      "local_path": "papers/ECE3002__VLSI_System_Design/2019-2020__Fall__FAT__B1__Vellore__a03f5c04.pdf",
+      "subject_raw": "VLSI System Design [ECE3002]",
+      "year": "2019-2020",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 368193,
+      "sha256": "a34ce5feeaa39dc89a0c3ed75856c360ed3f8705e8062a2ed0f289496e138608",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/t6eqhjm7hlbigy8f0tpb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/t6eqhjm7hlbigy8f0tpb.jpg"
+    },
+    {
+      "_id": "6891bff1f6766a56a03f5b90",
+      "filename": "2019-2020__Fall__FAT__B2__Vellore__a03f5b90.pdf",
+      "local_path": "papers/ECE3002__VLSI_System_Design/2019-2020__Fall__FAT__B2__Vellore__a03f5b90.pdf",
+      "subject_raw": "VLSI System Design [ECE3002]",
+      "year": "2019-2020",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 293239,
+      "sha256": "fdc7e71d4b3da2680011ff349991f453073bc77092efcbd0064b83e519ca7e9a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/qmgirtkhqbahbuqrq30d.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/qmgirtkhqbahbuqrq30d.jpg"
+    }
+  ]
+}

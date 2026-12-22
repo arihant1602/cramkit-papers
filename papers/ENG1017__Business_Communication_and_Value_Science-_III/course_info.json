@@ -1,0 +1,66 @@
+{
+  "course_code": "ENG1017",
+  "course_title": "Business Communication and Value Science- III",
+  "course_folder": "ENG1017__Business_Communication_and_Value_Science-_III",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 7568683,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Business Communication and Value Science- III [ENG1017 ]"
+  ],
+  "years": {
+    "2024-2025": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "692897075d78e2271a2bf4c1",
+      "filename": "2024-2025__Fall__CAT-2__A1__Vellore__1a2bf4c1.pdf",
+      "local_path": "papers/ENG1017__Business_Communication_and_Value_Science-_III/2024-2025__Fall__CAT-2__A1__Vellore__1a2bf4c1.pdf",
+      "subject_raw": "Business Communication and Value Science- III [ENG1017 ]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3537330,
+      "sha256": "b1ba61b43fd9d371eb8117798540c01408b8cb80129b18151b0f304607fc7cd4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764264710727-gu0biu6ignm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764264710727-gu0biu6ignm.jpg"
+    },
+    {
+      "_id": "692932586740d43d6802df71",
+      "filename": "2024-2025__Fall__FAT__A1__Vellore__6802df71.pdf",
+      "local_path": "papers/ENG1017__Business_Communication_and_Value_Science-_III/2024-2025__Fall__FAT__A1__Vellore__6802df71.pdf",
+      "subject_raw": "Business Communication and Value Science- III [ENG1017 ]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4031353,
+      "sha256": "d34ff263b11a01a6fb7884b989d60b6009938f1bfda336b0321ae3a41c044ebb",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764265548959-21mm142165p.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764265548959-21mm142165p.jpg"
+    }
+  ]
+}

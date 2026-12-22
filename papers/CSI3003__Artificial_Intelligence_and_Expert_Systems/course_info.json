@@ -1,0 +1,47 @@
+{
+  "course_code": "CSI3003",
+  "course_title": "Artificial Intelligence and Expert Systems",
+  "course_folder": "CSI3003__Artificial_Intelligence_and_Expert_Systems",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 575110,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Artificial Intelligence and Expert Systems [CSI3003]"
+  ],
+  "years": {
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "CAT-2": 1
+  },
+  "slots": {
+    "E1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "6aef69119763f23bcd90b44e",
+      "filename": "2026-2027__Fall__CAT-2__E1__Vellore_AK__cd90b44e.pdf",
+      "local_path": "papers/CSI3003__Artificial_Intelligence_and_Expert_Systems/2026-2027__Fall__CAT-2__E1__Vellore_AK__cd90b44e.pdf",
+      "subject_raw": "Artificial Intelligence and Expert Systems [CSI3003]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 575110,
+      "sha256": "059915cd3091ba72746f652da94b8933376f3c0d4ded3749067126fe6bde9a49",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794074897458-uft7ltg82j.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794074897458-uft7ltg82j.jpg"
+    }
+  ]
+}

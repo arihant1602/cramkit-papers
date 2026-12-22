@@ -1,0 +1,66 @@
+{
+  "course_code": "CSI4005",
+  "course_title": "Augmented Reality and Virtual Reality",
+  "course_folder": "CSI4005__Augmented_Reality_and_Virtual_Reality",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 765279,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Augmented Reality and Virtual Reality [CSI4005]"
+  ],
+  "years": {
+    "2026-2027": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1
+  },
+  "slots": {
+    "G1": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6af3908fb95052b71368ac03",
+      "filename": "2026-2027__Fall__CAT-1__G1__Vellore__1368ac03.pdf",
+      "local_path": "papers/CSI4005__Augmented_Reality_and_Virtual_Reality/2026-2027__Fall__CAT-1__G1__Vellore__1368ac03.pdf",
+      "subject_raw": "Augmented Reality and Virtual Reality [CSI4005]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 333542,
+      "sha256": "b285d5977c1cdbaf9123544ba9edd9ed86ff34e26425788742c62270bfb4329a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791239090814-9qp1x1ffoc4.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791239090814-9qp1x1ffoc4.jpg"
+    },
+    {
+      "_id": "6af2a7a0abfc1d362f347fec",
+      "filename": "2026-2027__Fall__CAT-2__G1__Vellore__2f347fec.pdf",
+      "local_path": "papers/CSI4005__Augmented_Reality_and_Virtual_Reality/2026-2027__Fall__CAT-2__G1__Vellore__2f347fec.pdf",
+      "subject_raw": "Augmented Reality and Virtual Reality [CSI4005]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 431737,
+      "sha256": "9393af784541a8636fddd8b6401a59c3465c5e481339f532e8aaf518ab0d3656",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791239208171-2a9d46pq907.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791239208171-2a9d46pq907.jpg"
+    }
+  ]
+}

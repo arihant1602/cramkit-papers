@@ -1,0 +1,69 @@
+{
+  "course_code": "EEE1001",
+  "course_title": "Basic Electrical And Electronics Engineering",
+  "course_folder": "EEE1001__Basic_Electrical_And_Electronics_Engineering",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 574323,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Basic Electrical And Electronics Engineering [EEE1001]"
+  ],
+  "years": {
+    "2019-2020": 1,
+    "2021-2022": 1
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A2": 1,
+    "G2": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6891c317f6766a56a03f5c1a",
+      "filename": "2019-2020__Winter__FAT__G2__Vellore__a03f5c1a.pdf",
+      "local_path": "papers/EEE1001__Basic_Electrical_And_Electronics_Engineering/2019-2020__Winter__FAT__G2__Vellore__a03f5c1a.pdf",
+      "subject_raw": "Basic Electrical And Electronics Engineering [EEE1001]",
+      "year": "2019-2020",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 268301,
+      "sha256": "40374f579f67681331aba158861b8756296ac305d79c98189f023b164d8b6c8d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/o6s9b2toezwt0sat9c9u.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/o6s9b2toezwt0sat9c9u.jpg"
+    },
+    {
+      "_id": "6891c1c4f6766a56a03f5be0",
+      "filename": "2021-2022__Fall__CAT-2__A2__Vellore__a03f5be0.pdf",
+      "local_path": "papers/EEE1001__Basic_Electrical_And_Electronics_Engineering/2021-2022__Fall__CAT-2__A2__Vellore__a03f5be0.pdf",
+      "subject_raw": "Basic Electrical And Electronics Engineering [EEE1001]",
+      "year": "2021-2022",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 306022,
+      "sha256": "1604fe78005dd4a531d11a7aacdc8abf0a4073442280fa66d6e4b8d380307595",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/gredxrcasm16lobqsv83.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/gredxrcasm16lobqsv83.jpg"
+    }
+  ]
+}

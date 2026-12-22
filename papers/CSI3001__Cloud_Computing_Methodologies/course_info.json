@@ -1,0 +1,85 @@
+{
+  "course_code": "CSI3001",
+  "course_title": "Cloud Computing Methodologies",
+  "course_folder": "CSI3001__Cloud_Computing_Methodologies",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1303582,
+  "answer_key_count": 2,
+  "raw_subjects": [
+    "Cloud Computing Methodologies [CSI3001]"
+  ],
+  "years": {
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2
+  },
+  "slots": {
+    "B1": 2,
+    "B2": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6ab3c2e8b9f21dd91ea2fd05",
+      "filename": "2026-2027__Fall__CAT-1__B1__Vellore_AK__1ea2fd05.pdf",
+      "local_path": "papers/CSI3001__Cloud_Computing_Methodologies/2026-2027__Fall__CAT-1__B1__Vellore_AK__1ea2fd05.pdf",
+      "subject_raw": "Cloud Computing Methodologies [CSI3001]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 271352,
+      "sha256": "e2e330b0ca0a00b94f6a59c76b9639e66252dc419c529e4bc4c2803213c3add5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790165735484-0hv4vyerxjtl.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790165735484-0hv4vyerxjtl.jpg"
+    },
+    {
+      "_id": "6af16b9a47d0992b33a1a3a3",
+      "filename": "2026-2027__Fall__CAT-2__B1__Vellore_AK__33a1a3a3.pdf",
+      "local_path": "papers/CSI3001__Cloud_Computing_Methodologies/2026-2027__Fall__CAT-2__B1__Vellore_AK__33a1a3a3.pdf",
+      "subject_raw": "Cloud Computing Methodologies [CSI3001]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 802935,
+      "sha256": "f64af29c965ccfe1df8a50420d7be5f9149d9c9b7e823e3e23f61acf17a1f603",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794206617978-eosss3meqqf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794206617978-eosss3meqqf.jpg"
+    },
+    {
+      "_id": "6abcc0d29df5d0ca35112476",
+      "filename": "2026-2027__Fall__CAT-2__B2__Vellore__35112476.pdf",
+      "local_path": "papers/CSI3001__Cloud_Computing_Methodologies/2026-2027__Fall__CAT-2__B2__Vellore__35112476.pdf",
+      "subject_raw": "Cloud Computing Methodologies [CSI3001]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 229295,
+      "sha256": "1ce9ddc1790755078f6f3606d9af44062771b65f6b06f3e91afbd79f63c019bc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790755025777-r11toa3956i.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790755025777-r11toa3956i.jpg"
+    }
+  ]
+}

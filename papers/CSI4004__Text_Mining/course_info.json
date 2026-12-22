@@ -1,0 +1,87 @@
+{
+  "course_code": "CSI4004",
+  "course_title": "Text Mining",
+  "course_folder": "CSI4004__Text_Mining",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1862633,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Text Mining [CSI4004]"
+  ],
+  "years": {
+    "2025-2026": 1,
+    "2026-2027": 2
+  },
+  "semesters": {
+    "Fall Semester": 2,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1
+  },
+  "slots": {
+    "A1": 2,
+    "F1": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "699bdd428f21813ebec10474",
+      "filename": "2025-2026__Winter__CAT-1__F1__Vellore__bec10474.pdf",
+      "local_path": "papers/CSI4004__Text_Mining/2025-2026__Winter__CAT-1__F1__Vellore__bec10474.pdf",
+      "subject_raw": "Text Mining [CSI4004]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1013297,
+      "sha256": "cfd8a485e15748549e9860d99a71d3e327694e5a21744826199c6ff74d0913cf",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769925760065-9u4fumaq2d.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769925760065-9u4fumaq2d.jpg"
+    },
+    {
+      "_id": "6af2a7b0abfc1d362f347ff5",
+      "filename": "2026-2027__Fall__CAT-1__A1__Vellore__2f347ff5.pdf",
+      "local_path": "papers/CSI4004__Text_Mining/2026-2027__Fall__CAT-1__A1__Vellore__2f347ff5.pdf",
+      "subject_raw": "Text Mining [CSI4004]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 410971,
+      "sha256": "c7be66da3496913d585a316288d4c22aa7c9c789730fa200c080128660ceb41b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791239283304-tx95n7v68g.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791239283304-tx95n7v68g.jpg"
+    },
+    {
+      "_id": "6af372a44c698d9f6cc65307",
+      "filename": "2026-2027__Fall__CAT-2__A1__Vellore__6cc65307.pdf",
+      "local_path": "papers/CSI4004__Text_Mining/2026-2027__Fall__CAT-2__A1__Vellore__6cc65307.pdf",
+      "subject_raw": "Text Mining [CSI4004]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 438365,
+      "sha256": "99f8eeb5d94079164981b246201c3ff036cf2dcada94493ff47193f96109c2f5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791239133629-p9uv2q5ggp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791239133629-p9uv2q5ggp.jpg"
+    }
+  ]
+}

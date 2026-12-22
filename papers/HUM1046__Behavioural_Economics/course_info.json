@@ -1,0 +1,107 @@
+{
+  "course_code": "HUM1046",
+  "course_title": "Behavioural Economics",
+  "course_folder": "HUM1046__Behavioural_Economics",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 5364040,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Behavioral Economics [HUM1046]",
+    "Behavioural Economics [HUM1046]"
+  ],
+  "years": {
+    "2024-2025": 1,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "B2": 3,
+    "F1": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "69c21dc7f2cc9a549e7ab4a2",
+      "filename": "2025-2026__Winter__CAT-2__B2__Vellore__9e7ab4a2.pdf",
+      "local_path": "papers/HUM1046__Behavioural_Economics/2025-2026__Winter__CAT-2__B2__Vellore__9e7ab4a2.pdf",
+      "subject_raw": "Behavioral Economics [HUM1046]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1705487,
+      "sha256": "e26cd29a977d18697c2eec26797c48c0e9733100a6009a3acd55824fec3f3a53",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773986651781-dnok72oioru.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773986651781-dnok72oioru.jpg"
+    },
+    {
+      "_id": "69ede5f918d82063eca2b877",
+      "filename": "2025-2026__Winter__FAT__B2__Vellore__eca2b877.pdf",
+      "local_path": "papers/HUM1046__Behavioural_Economics/2025-2026__Winter__FAT__B2__Vellore__eca2b877.pdf",
+      "subject_raw": "Behavioral Economics [HUM1046]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2149519,
+      "sha256": "8b3bd89788f482c7058b30d7ad64623c1bb29f3c311239b2daa6a018e0af8e49",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777192467972-pailnop849.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777192467972-pailnop849.jpg"
+    },
+    {
+      "_id": "6891cc2ef6766a56a03f5d81",
+      "filename": "2024-2025__Fall__CAT-2__F1__Vellore__a03f5d81.pdf",
+      "local_path": "papers/HUM1046__Behavioural_Economics/2024-2025__Fall__CAT-2__F1__Vellore__a03f5d81.pdf",
+      "subject_raw": "Behavioural Economics [HUM1046]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 170289,
+      "sha256": "57587c4c62477422d7d4e3bfa3af84d0c35ef4005b2b792183edaf845a24cf03",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/s3p1ekjuan3bg2sdn2q3.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/s3p1ekjuan3bg2sdn2q3.jpg"
+    },
+    {
+      "_id": "699f8082c49e171d7bf06115",
+      "filename": "2025-2026__Winter__CAT-1__B2__Vellore__7bf06115.pdf",
+      "local_path": "papers/HUM1046__Behavioural_Economics/2025-2026__Winter__CAT-1__B2__Vellore__7bf06115.pdf",
+      "subject_raw": "Behavioural Economics [HUM1046]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1338745,
+      "sha256": "dbbf14187be4def4e81694cb56c5de908256dc680b31da5b5c6c4497402fadff",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1770573158478-dwkrb915ex.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1770573158478-dwkrb915ex.jpg"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "course_code": "CSI3022",
+  "course_title": "Cyber Security and Application",
+  "course_folder": "CSI3022__Cyber_Security_and_Application",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 1350195,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    " Cyber Security and Application [CSI3022]"
+  ],
+  "years": {
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-2": 2
+  },
+  "slots": {
+    "C1": 1,
+    "C2": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "68e51a35cea9ec4ce0a149d3",
+      "filename": "2025-2026__Fall__CAT-2__C1__Vellore__e0a149d3.pdf",
+      "local_path": "papers/CSI3022__Cyber_Security_and_Application/2025-2026__Fall__CAT-2__C1__Vellore__e0a149d3.pdf",
+      "subject_raw": " Cyber Security and Application [CSI3022]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1117587,
+      "sha256": "d0d5c0e6c50b0b7b930bd88a70b713271284d9759b047c88633e20ca60dc6715",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759844449592-utautzzq5m.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759844449592-utautzzq5m.jpg"
+    },
+    {
+      "_id": "68e51a51cea9ec4ce0a149d8",
+      "filename": "2025-2026__Fall__CAT-2__C2__Vellore__e0a149d8.pdf",
+      "local_path": "papers/CSI3022__Cyber_Security_and_Application/2025-2026__Fall__CAT-2__C2__Vellore__e0a149d8.pdf",
+      "subject_raw": " Cyber Security and Application [CSI3022]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 232608,
+      "sha256": "b3a6abdf8f9030d196e15ef9b61d0f949cab40a3785805667f7d1f0ac3494810",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759844558579-shk3oeqk48.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759844558579-shk3oeqk48.jpg"
+    }
+  ]
+}

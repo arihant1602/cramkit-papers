@@ -1,0 +1,142 @@
+{
+  "course_code": "CSI2004",
+  "course_title": "Advanced Database Management Systems",
+  "course_folder": "CSI2004__Advanced_Database_Management_Systems",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 7677958,
+  "answer_key_count": 3,
+  "raw_subjects": [
+    "Advanced Database Management Systems [CSI2004]"
+  ],
+  "years": {
+    "2024-2025": 1,
+    "2025-2026": 5
+  },
+  "semesters": {
+    "Winter Semester": 6
+  },
+  "exams": {
+    "CAT-1": 3,
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "A1": 4,
+    "A2": 1,
+    "C1": 1
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "699b4ef36ab160d4d028e84a",
+      "filename": "2024-2025__Winter__CAT-1__C1__Vellore_AK__d028e84a.pdf",
+      "local_path": "papers/CSI2004__Advanced_Database_Management_Systems/2024-2025__Winter__CAT-1__C1__Vellore_AK__d028e84a.pdf",
+      "subject_raw": "Advanced Database Management Systems [CSI2004]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 431807,
+      "sha256": "ad7292d4defc91b2928eacb7feb4e0008153f820e94adaf8d5e1d54026015a79",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1768791505470-a7rohnkb2qo.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1768791505470-a7rohnkb2qo.jpg"
+    },
+    {
+      "_id": "6978df802f5b60c19692ee70",
+      "filename": "2025-2026__Winter__CAT-1__A1__Vellore__9692ee70.pdf",
+      "local_path": "papers/CSI2004__Advanced_Database_Management_Systems/2025-2026__Winter__CAT-1__A1__Vellore__9692ee70.pdf",
+      "subject_raw": "Advanced Database Management Systems [CSI2004]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 877082,
+      "sha256": "d907fec6eb5561add652de42e84ac92df7ad26a2965765bc4c5bc5484f521048",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769522307386-ynnzvd537b.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769522307386-ynnzvd537b.jpg"
+    },
+    {
+      "_id": "699d869ff2d4e5a6f5ff2528",
+      "filename": "2025-2026__Winter__CAT-1__A1__Vellore_AK__f5ff2528.pdf",
+      "local_path": "papers/CSI2004__Advanced_Database_Management_Systems/2025-2026__Winter__CAT-1__A1__Vellore_AK__f5ff2528.pdf",
+      "subject_raw": "Advanced Database Management Systems [CSI2004]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 839822,
+      "sha256": "454f0419ee8b30d9c3eddf40d81884c14317554fec59b7390b24731c2cb97a29",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1768791496150-qosbz5vivti.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1768791496150-qosbz5vivti.jpg"
+    },
+    {
+      "_id": "69ba4491dbbfa1f5525e7278",
+      "filename": "2025-2026__Winter__CAT-2__A1__Vellore_AK__525e7278.pdf",
+      "local_path": "papers/CSI2004__Advanced_Database_Management_Systems/2025-2026__Winter__CAT-2__A1__Vellore_AK__525e7278.pdf",
+      "subject_raw": "Advanced Database Management Systems [CSI2004]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 528446,
+      "sha256": "9a1d3ad4b649b3e502ed58a8a0cc2c15f6e20b7ed1198a06d572685103e36c5e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776669389403-m2dpkqk3y5p.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776669389403-m2dpkqk3y5p.jpg"
+    },
+    {
+      "_id": "69e7b2857196f6cb2d47e0e1",
+      "filename": "2025-2026__Winter__FAT__A1__Vellore__2d47e0e1.pdf",
+      "local_path": "papers/CSI2004__Advanced_Database_Management_Systems/2025-2026__Winter__FAT__A1__Vellore__2d47e0e1.pdf",
+      "subject_raw": "Advanced Database Management Systems [CSI2004]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4214298,
+      "sha256": "6ccb51bfbfb2b62e5525570319b53010a6a2f03335e98f3bfc053c9dc31bc9ee",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776758508996-6rm2rttlqgp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776758508996-6rm2rttlqgp.jpg"
+    },
+    {
+      "_id": "69ef35939695bd5c6fcb828b",
+      "filename": "2025-2026__Winter__FAT__A2__Vellore__6fcb828b.pdf",
+      "local_path": "papers/CSI2004__Advanced_Database_Management_Systems/2025-2026__Winter__FAT__A2__Vellore__6fcb828b.pdf",
+      "subject_raw": "Advanced Database Management Systems [CSI2004]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 786503,
+      "sha256": "05d68eb8bdc2b1006a62b74b6a51c857997f9fb502208e50fdf6d6d0e3672875",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777205200679-8oeb06x78f.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777205200679-8oeb06x78f.jpg"
+    }
+  ]
+}

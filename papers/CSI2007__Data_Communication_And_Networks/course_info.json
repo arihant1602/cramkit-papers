@@ -1,0 +1,161 @@
+{
+  "course_code": "CSI2007",
+  "course_title": "Data Communication And Networks",
+  "course_folder": "CSI2007__Data_Communication_And_Networks",
+  "paper_count": 7,
+  "downloaded_count": 7,
+  "total_size_bytes": 10035421,
+  "answer_key_count": 3,
+  "raw_subjects": [
+    "Data Communication And Networks [CSI2007]"
+  ],
+  "years": {
+    "2023-2024": 1,
+    "2024-2025": 3,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 7
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 4,
+    "FAT": 2
+  },
+  "slots": {
+    "E1": 4,
+    "E2": 2,
+    "G2": 1
+  },
+  "campuses": {
+    "Vellore": 7
+  },
+  "papers": [
+    {
+      "_id": "69f4a7c6495551df38064e37",
+      "filename": "2023-2024__Winter__CAT-1__G2__Vellore_AK__38064e37.pdf",
+      "local_path": "papers/CSI2007__Data_Communication_And_Networks/2023-2024__Winter__CAT-1__G2__Vellore_AK__38064e37.pdf",
+      "subject_raw": "Data Communication And Networks [CSI2007]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 2519477,
+      "sha256": "1da123e14a3c22228148eaf29220bc311ee9c048cf5a137b3d01b7e95fab70e6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777641413948-ywj3bo1xkrs.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777641413948-ywj3bo1xkrs.jpg"
+    },
+    {
+      "_id": "6891d366f6766a56a03f5eb2",
+      "filename": "2024-2025__Winter__CAT-2__E1__Vellore__a03f5eb2.pdf",
+      "local_path": "papers/CSI2007__Data_Communication_And_Networks/2024-2025__Winter__CAT-2__E1__Vellore__a03f5eb2.pdf",
+      "subject_raw": "Data Communication And Networks [CSI2007]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1350527,
+      "sha256": "17cd3d75c583cca428cb654c1bfef64c9d2be1b182f32b5031d83fbf2765e4ff",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/lgogdg00fcqbsdge8hfr.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/lgogdg00fcqbsdge8hfr.jpg"
+    },
+    {
+      "_id": "6891d31bf6766a56a03f5ea6",
+      "filename": "2024-2025__Winter__CAT-2__E2__Vellore__a03f5ea6.pdf",
+      "local_path": "papers/CSI2007__Data_Communication_And_Networks/2024-2025__Winter__CAT-2__E2__Vellore__a03f5ea6.pdf",
+      "subject_raw": "Data Communication And Networks [CSI2007]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 252678,
+      "sha256": "f29aff51f81d4c67c6a2baeef9de7b71cd841adbfdea8b637ef208f714cb2576",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/pkcpkzgcve5kqxhb4ioi.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/pkcpkzgcve5kqxhb4ioi.jpg"
+    },
+    {
+      "_id": "69fb875cdc28f2d3d200a097",
+      "filename": "2024-2025__Winter__FAT__E1__Vellore__d200a097.pdf",
+      "local_path": "papers/CSI2007__Data_Communication_And_Networks/2024-2025__Winter__FAT__E1__Vellore__d200a097.pdf",
+      "subject_raw": "Data Communication And Networks [CSI2007]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 467089,
+      "sha256": "bb18d98698a249d8d7fc5b23ba379bbbb0c50ad1d4ae58a2856772fce87266c5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778072266155-bieo2fk3usu.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778072266155-bieo2fk3usu.jpg"
+    },
+    {
+      "_id": "69ecd8db5136475124fe59f2",
+      "filename": "2025-2026__Winter__CAT-2__E1__Vellore_AK__24fe59f2.pdf",
+      "local_path": "papers/CSI2007__Data_Communication_And_Networks/2025-2026__Winter__CAT-2__E1__Vellore_AK__24fe59f2.pdf",
+      "subject_raw": "Data Communication And Networks [CSI2007]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 260429,
+      "sha256": "55b4bf78b0820a1efd08e29cd69b104eefbb49b9c47bb23d8522b2bf1136ec77",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777790734750-lh26sblf94p.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777790734750-lh26sblf94p.jpg"
+    },
+    {
+      "_id": "69e5d3c0e3ef4eec6b6cf171",
+      "filename": "2025-2026__Winter__CAT-2__E2__Vellore_AK__6b6cf171.pdf",
+      "local_path": "papers/CSI2007__Data_Communication_And_Networks/2025-2026__Winter__CAT-2__E2__Vellore_AK__6b6cf171.pdf",
+      "subject_raw": "Data Communication And Networks [CSI2007]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 962569,
+      "sha256": "6e261acce9f3c37c7cf897004ce37835c6f46ead9b9d277d3963a985bc62b8b1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776669632130-0o1akyb4v0e.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776669632130-0o1akyb4v0e.jpg"
+    },
+    {
+      "_id": "69f8d111fa33b843b8a150ed",
+      "filename": "2025-2026__Winter__FAT__E1__Vellore__b8a150ed.pdf",
+      "local_path": "papers/CSI2007__Data_Communication_And_Networks/2025-2026__Winter__FAT__E1__Vellore__b8a150ed.pdf",
+      "subject_raw": "Data Communication And Networks [CSI2007]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4222652,
+      "sha256": "3becb6623c66308c7da8acd8c3488cfec77dd97d2d060df9d77171b727247d92",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777903480336-de1zltf51ff.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777903480336-de1zltf51ff.jpg"
+    }
+  ]
+}

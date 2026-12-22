@@ -1,0 +1,86 @@
+{
+  "course_code": "CSI3005",
+  "course_title": "Advanced Data Visualization",
+  "course_folder": "CSI3005__Advanced_Data_Visualization",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2847345,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Advanced Data Visualization [CSI3005]"
+  ],
+  "years": {
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "E1": 2,
+    "E2": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6a7d6ef2b30187a1b128510d",
+      "filename": "2026-2027__Fall__CAT-1__E1__Vellore__b128510d.pdf",
+      "local_path": "papers/CSI3005__Advanced_Data_Visualization/2026-2027__Fall__CAT-1__E1__Vellore__b128510d.pdf",
+      "subject_raw": "Advanced Data Visualization [CSI3005]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1311120,
+      "sha256": "a6f203949a64a4ca5aee180e88c6d969bfabcb2ebc597c40a24df0f05e0a7ff5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786600791808-gh63n7bpyy8.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786600791808-gh63n7bpyy8.jpg"
+    },
+    {
+      "_id": "6abfdeb11c580e4446b36346",
+      "filename": "2026-2027__Fall__CAT-2__E1__Vellore__46b36346.pdf",
+      "local_path": "papers/CSI3005__Advanced_Data_Visualization/2026-2027__Fall__CAT-2__E1__Vellore__46b36346.pdf",
+      "subject_raw": "Advanced Data Visualization [CSI3005]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1335414,
+      "sha256": "47bea5ff1ed124bb0e8f68bcd5e3a31588eccfad3b47359c16d29d32bf2b457f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790866244062-mqe1jcyaipo.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790866244062-mqe1jcyaipo.jpg"
+    },
+    {
+      "_id": "6b0e888cc69a0008f49e6d70",
+      "filename": "2026-2027__Fall__FAT__E2__Vellore__f49e6d70.pdf",
+      "local_path": "papers/CSI3005__Advanced_Data_Visualization/2026-2027__Fall__FAT__E2__Vellore__f49e6d70.pdf",
+      "subject_raw": "Advanced Data Visualization [CSI3005]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 200811,
+      "sha256": "8d1e6d7dfaa2cb1daa5c129f82cf4dd200dc0c74be8a53d3de64ff9217a77842",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795701084504-kpz0ijtpvl.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795701084504-kpz0ijtpvl.jpg"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "course_code": "CSI2002",
+  "course_title": "Data Structures And Algorithm Analysis",
+  "course_folder": "CSI2002__Data_Structures_And_Algorithm_Analysis",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 1181572,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Data Structures And Algorithm Analysis [CSI2002]"
+  ],
+  "years": {
+    "2023-2024": 3,
+    "2024-2025": 3
+  },
+  "semesters": {
+    "Summer Semester": 1,
+    "Winter Semester": 5
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 3,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 4,
+    "B1": 1,
+    "B2": 1
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "6891d653f6766a56a03f5f38",
+      "filename": "2023-2024__Winter__CAT-1__A1__Vellore__a03f5f38.pdf",
+      "local_path": "papers/CSI2002__Data_Structures_And_Algorithm_Analysis/2023-2024__Winter__CAT-1__A1__Vellore__a03f5f38.pdf",
+      "subject_raw": "Data Structures And Algorithm Analysis [CSI2002]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 117044,
+      "sha256": "5539eec8fbad6a7cb2137a901bf5a242e8812a14bd5b4dc091080c2749e57f2f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/origtzo4dyyz9tgbrfzy.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/origtzo4dyyz9tgbrfzy.jpg"
+    },
+    {
+      "_id": "6891d4c7f6766a56a03f5ef5",
+      "filename": "2023-2024__Winter__CAT-2__A1__Vellore__a03f5ef5.pdf",
+      "local_path": "papers/CSI2002__Data_Structures_And_Algorithm_Analysis/2023-2024__Winter__CAT-2__A1__Vellore__a03f5ef5.pdf",
+      "subject_raw": "Data Structures And Algorithm Analysis [CSI2002]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 129732,
+      "sha256": "5c7fc80c2d85f928bc63e7c435e3e720cf59cddb2c7418f233a11efeebcb5ac1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/jjsfscefbkgxugjlkgqx.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/jjsfscefbkgxugjlkgqx.jpg"
+    },
+    {
+      "_id": "6891d6bef6766a56a03f5f49",
+      "filename": "2023-2024__Winter__CAT-2__A1__Vellore__a03f5f49.pdf",
+      "local_path": "papers/CSI2002__Data_Structures_And_Algorithm_Analysis/2023-2024__Winter__CAT-2__A1__Vellore__a03f5f49.pdf",
+      "subject_raw": "Data Structures And Algorithm Analysis [CSI2002]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 129732,
+      "sha256": "60dc8d7fdf344e20960ea9e700c62ad138833c76fdbeeff1d1eb44163bf58c49",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/wdno3b0vj981rzil1kfi.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/wdno3b0vj981rzil1kfi.jpg"
+    },
+    {
+      "_id": "699bdf0b665222fde7ffe507",
+      "filename": "2024-2025__Winter__CAT-1__B2__Vellore__e7ffe507.pdf",
+      "local_path": "papers/CSI2002__Data_Structures_And_Algorithm_Analysis/2024-2025__Winter__CAT-1__B2__Vellore__e7ffe507.pdf",
+      "subject_raw": "Data Structures And Algorithm Analysis [CSI2002]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 86912,
+      "sha256": "94e793405e89b78a5075bb13de8858ea67cdacfa1773c6651a7ed606e7701186",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769958240956-4wrxgqj0cuf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769958240956-4wrxgqj0cuf.jpg"
+    },
+    {
+      "_id": "6891d3def6766a56a03f5ec7",
+      "filename": "2024-2025__Winter__CAT-2__B1__Vellore__a03f5ec7.pdf",
+      "local_path": "papers/CSI2002__Data_Structures_And_Algorithm_Analysis/2024-2025__Winter__CAT-2__B1__Vellore__a03f5ec7.pdf",
+      "subject_raw": "Data Structures And Algorithm Analysis [CSI2002]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 562817,
+      "sha256": "3926919858b6c4ce0561368bb73fa979c8deb2548ece86b4222939fa78670e40",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/dhranrkfycq3zuinmi9k.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/dhranrkfycq3zuinmi9k.jpg"
+    },
+    {
+      "_id": "6891d499f6766a56a03f5eeb",
+      "filename": "2024-2025__Summer__FAT__A1__Vellore__a03f5eeb.pdf",
+      "local_path": "papers/CSI2002__Data_Structures_And_Algorithm_Analysis/2024-2025__Summer__FAT__A1__Vellore__a03f5eeb.pdf",
+      "subject_raw": "Data Structures And Algorithm Analysis [CSI2002]",
+      "year": "2024-2025",
+      "semester": "Summer Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 155335,
+      "sha256": "ad3f4daf5bf4ffa7999ad1df85640dca7fa0ce02e04128a1e70e74a2d72a48f0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/cphhdbjg1reseowayg0b.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/cphhdbjg1reseowayg0b.jpg"
+    }
+  ]
+}
