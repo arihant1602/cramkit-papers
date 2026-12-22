@@ -1,0 +1,89 @@
+{
+  "course_code": "ISWE201L",
+  "course_title": "Digital Logic And Microprocessor",
+  "course_folder": "ISWE201L__Digital_Logic_And_Microprocessor",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 9691906,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Digital Logic And Microprocessor [ISWE201L]"
+  ],
+  "years": {
+    "2023-2024": 1,
+    "2024-2025": 2
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A2": 1,
+    "C1": 1,
+    "C2": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891cd85f6766a56a03f5db8",
+      "filename": "2023-2024__Winter__CAT-1__A2__Vellore__a03f5db8.pdf",
+      "local_path": "papers/ISWE201L__Digital_Logic_And_Microprocessor/2023-2024__Winter__CAT-1__A2__Vellore__a03f5db8.pdf",
+      "subject_raw": "Digital Logic And Microprocessor [ISWE201L]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 917079,
+      "sha256": "07241ecd693f7d7b3d86a2a66244d76b7b3dc204ed0e22437de5d6543a2c90e2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/pln5natabbfml2xj1emy.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/pln5natabbfml2xj1emy.jpg"
+    },
+    {
+      "_id": "6891d68cf6766a56a03f5f41",
+      "filename": "2024-2025__Winter__CAT-2__C2__Vellore__a03f5f41.pdf",
+      "local_path": "papers/ISWE201L__Digital_Logic_And_Microprocessor/2024-2025__Winter__CAT-2__C2__Vellore__a03f5f41.pdf",
+      "subject_raw": "Digital Logic And Microprocessor [ISWE201L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4390963,
+      "sha256": "552364392dce3c08ebbf48a1e34e0c341272499827459ed23a91bc7584e135ab",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/wc1lxz1yzcgezehnnhlf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/wc1lxz1yzcgezehnnhlf.jpg"
+    },
+    {
+      "_id": "6891d6baf6766a56a03f5f48",
+      "filename": "2024-2025__Fall__FAT__C1__Vellore__a03f5f48.pdf",
+      "local_path": "papers/ISWE201L__Digital_Logic_And_Microprocessor/2024-2025__Fall__FAT__C1__Vellore__a03f5f48.pdf",
+      "subject_raw": "Digital Logic And Microprocessor [ISWE201L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4383864,
+      "sha256": "e2fbcd5fb14e17a19bd93130db214b551f15c55c6739aa51913978bffe044b0b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/g00bvpinql7qbj0lkrfn.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/g00bvpinql7qbj0lkrfn.jpg"
+    }
+  ]
+}

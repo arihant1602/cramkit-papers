@@ -1,0 +1,86 @@
+{
+  "course_code": "ISWE101L",
+  "course_title": "Software Engineering",
+  "course_folder": "ISWE101L__Software_Engineering",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 8128483,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Software Engineering [ISWE101L]"
+  ],
+  "years": {
+    "2023-2024": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 1,
+    "D2": 2
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891c8f6f6766a56a03f5d01",
+      "filename": "2023-2024__Fall__CAT-1__D2__Vellore__a03f5d01.pdf",
+      "local_path": "papers/ISWE101L__Software_Engineering/2023-2024__Fall__CAT-1__D2__Vellore__a03f5d01.pdf",
+      "subject_raw": "Software Engineering [ISWE101L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1641817,
+      "sha256": "0e97537a404c29c489997a1c1f2a381b98554e0c8e9e24f3d35c387a5f1d7430",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/fpni9nhpruhbbnsc0wnf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/fpni9nhpruhbbnsc0wnf.jpg"
+    },
+    {
+      "_id": "6891c967f6766a56a03f5d12",
+      "filename": "2023-2024__Fall__CAT-2__D2__Vellore__a03f5d12.pdf",
+      "local_path": "papers/ISWE101L__Software_Engineering/2023-2024__Fall__CAT-2__D2__Vellore__a03f5d12.pdf",
+      "subject_raw": "Software Engineering [ISWE101L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4095096,
+      "sha256": "d6aa43971635027a3ed1a6d02a6581ccf92bb4b00c21fde71306b3a4d23552f4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/vniao6p7llky20mi77sc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/vniao6p7llky20mi77sc.jpg"
+    },
+    {
+      "_id": "6891d13cf6766a56a03f5e4a",
+      "filename": "2023-2024__Fall__FAT__A1__Vellore__a03f5e4a.pdf",
+      "local_path": "papers/ISWE101L__Software_Engineering/2023-2024__Fall__FAT__A1__Vellore__a03f5e4a.pdf",
+      "subject_raw": "Software Engineering [ISWE101L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2391570,
+      "sha256": "3984bafe5941fc0d976ae31af1a2a92ef3ee4ec86b9423a94596b9821f7499c0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/wpfsf2vzluszggt72lou.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/wpfsf2vzluszggt72lou.jpg"
+    }
+  ]
+}

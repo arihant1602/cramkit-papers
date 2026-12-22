@@ -1,0 +1,125 @@
+{
+  "course_code": "ISWE102L",
+  "course_title": "Data Structures And Algorithms",
+  "course_folder": "ISWE102L__Data_Structures_And_Algorithms",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 5318190,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Data Structures And Algorithms [ISWE102L]"
+  ],
+  "years": {
+    "2023-2024": 2,
+    "2024-2025": 2,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "B1": 2,
+    "G2": 3
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6891c784f6766a56a03f5cc8",
+      "filename": "2023-2024__Winter__CAT-1__G2__Vellore__a03f5cc8.pdf",
+      "local_path": "papers/ISWE102L__Data_Structures_And_Algorithms/2023-2024__Winter__CAT-1__G2__Vellore__a03f5cc8.pdf",
+      "subject_raw": "Data Structures And Algorithms [ISWE102L]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 862500,
+      "sha256": "feffc569ab67e4e81cfc153312342a7e400927ffb69bc9a5dce39bb2f2aaca67",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/sl4yapbssfwl31k2n5wo.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/sl4yapbssfwl31k2n5wo.jpg"
+    },
+    {
+      "_id": "6891cfd4f6766a56a03f5e12",
+      "filename": "2023-2024__Winter__CAT-2__G2__Vellore__a03f5e12.pdf",
+      "local_path": "papers/ISWE102L__Data_Structures_And_Algorithms/2023-2024__Winter__CAT-2__G2__Vellore__a03f5e12.pdf",
+      "subject_raw": "Data Structures And Algorithms [ISWE102L]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1562689,
+      "sha256": "2efd75bb16ded6e3c3b43e6d5afa6414bf8e465bf6515abd080a3114cc08e34a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/edby4rvbik8loe38j3lg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/edby4rvbik8loe38j3lg.jpg"
+    },
+    {
+      "_id": "6891d6eaf6766a56a03f5f52",
+      "filename": "2024-2025__Winter__FAT__B1__Vellore__a03f5f52.pdf",
+      "local_path": "papers/ISWE102L__Data_Structures_And_Algorithms/2024-2025__Winter__FAT__B1__Vellore__a03f5f52.pdf",
+      "subject_raw": "Data Structures And Algorithms [ISWE102L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 484801,
+      "sha256": "cb1babc9bf2ec58c203a1a4cf836f30d767f1d800c85838af0ee63dcb7962593",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/fflo1enem9lkmoveaups.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/fflo1enem9lkmoveaups.jpg"
+    },
+    {
+      "_id": "6891c824f6766a56a03f5ce0",
+      "filename": "2024-2025__Winter__FAT__G2__Vellore__a03f5ce0.pdf",
+      "local_path": "papers/ISWE102L__Data_Structures_And_Algorithms/2024-2025__Winter__FAT__G2__Vellore__a03f5ce0.pdf",
+      "subject_raw": "Data Structures And Algorithms [ISWE102L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1617516,
+      "sha256": "849ee5601784c3fcf45b3f4fde5d0c7a5d00a83a9ae7d462c77a5b457f2c8ad9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/kapim74xrjcimsshvkq0.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/kapim74xrjcimsshvkq0.jpg"
+    },
+    {
+      "_id": "68a37d89c490ccf62dda707c",
+      "filename": "2025-2026__Fall__CAT-1__B1__Vellore__2dda707c.pdf",
+      "local_path": "papers/ISWE102L__Data_Structures_And_Algorithms/2025-2026__Fall__CAT-1__B1__Vellore__2dda707c.pdf",
+      "subject_raw": "Data Structures And Algorithms [ISWE102L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 790684,
+      "sha256": "918b9904c9d61778d1a927824c69f8ac0b43da7145c2f6c354508f214b3b30fb",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/siuyvhpg6jhhci7tbhcf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/siuyvhpg6jhhci7tbhcf.jpg"
+    }
+  ]
+}

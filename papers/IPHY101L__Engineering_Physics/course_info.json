@@ -1,0 +1,105 @@
+{
+  "course_code": "IPHY101L",
+  "course_title": "Engineering Physics",
+  "course_folder": "IPHY101L__Engineering_Physics",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 10341952,
+  "answer_key_count": 2,
+  "raw_subjects": [
+    "Engineering Physics [IPHY101L]"
+  ],
+  "years": {
+    "2023-2024": 4
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 1,
+    "E1": 1,
+    "E2": 2
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6891cd6ef6766a56a03f5db4",
+      "filename": "2023-2024__Fall__CAT-1__E2__Vellore_AK__a03f5db4.pdf",
+      "local_path": "papers/IPHY101L__Engineering_Physics/2023-2024__Fall__CAT-1__E2__Vellore_AK__a03f5db4.pdf",
+      "subject_raw": "Engineering Physics [IPHY101L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 3424021,
+      "sha256": "750b4714e19029c26a81ecff7fa6ad1b7f1b7f8c4f92a6172aacd97dd26b1f5f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/yeqzr8cqfwrlqsutioq3.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/yeqzr8cqfwrlqsutioq3.jpg"
+    },
+    {
+      "_id": "6891cf15f6766a56a03f5df6",
+      "filename": "2023-2024__Fall__CAT-2__E1__Vellore_AK__a03f5df6.pdf",
+      "local_path": "papers/IPHY101L__Engineering_Physics/2023-2024__Fall__CAT-2__E1__Vellore_AK__a03f5df6.pdf",
+      "subject_raw": "Engineering Physics [IPHY101L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 1011479,
+      "sha256": "d68f7d8cfc5e7835bd5c65618195a90737fc9c6bbb5f10f3b71a9452f279bdad",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/qpxcmourhbr3zdmnrqw8.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/qpxcmourhbr3zdmnrqw8.jpg"
+    },
+    {
+      "_id": "6891ced4f6766a56a03f5deb",
+      "filename": "2023-2024__Fall__CAT-2__E2__Vellore__a03f5deb.pdf",
+      "local_path": "papers/IPHY101L__Engineering_Physics/2023-2024__Fall__CAT-2__E2__Vellore__a03f5deb.pdf",
+      "subject_raw": "Engineering Physics [IPHY101L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4213596,
+      "sha256": "4f1db80285a754270b1a6b7a7bd1b1cb9b90bd101af8c2bc500cbe6994c27397",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/wrci1dbg6gmhel4tnaar.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/wrci1dbg6gmhel4tnaar.jpg"
+    },
+    {
+      "_id": "6891d06ff6766a56a03f5e28",
+      "filename": "2023-2024__Fall__FAT__A1__Vellore__a03f5e28.pdf",
+      "local_path": "papers/IPHY101L__Engineering_Physics/2023-2024__Fall__FAT__A1__Vellore__a03f5e28.pdf",
+      "subject_raw": "Engineering Physics [IPHY101L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1692856,
+      "sha256": "f292c156d933d8970f209420b400aa32b61ec9aab1075531c0330205028bd23e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/oigsprhmd71dkx5im9aq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/oigsprhmd71dkx5im9aq.jpg"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "course_code": "IMAT201L",
+  "course_title": "Complex Variables And Linear Algebra",
+  "course_folder": "IMAT201L__Complex_Variables_And_Linear_Algebra",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 4955307,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Complex Variables And Linear Algebra [IMAT201L]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 6
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 3,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 2,
+    "A2": 1,
+    "C1": 3
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "6891c736f6766a56a03f5cbc",
+      "filename": "2024-2025__Fall__CAT-1__C1__Vellore__a03f5cbc.pdf",
+      "local_path": "papers/IMAT201L__Complex_Variables_And_Linear_Algebra/2024-2025__Fall__CAT-1__C1__Vellore__a03f5cbc.pdf",
+      "subject_raw": "Complex Variables And Linear Algebra [IMAT201L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 948880,
+      "sha256": "9f07056c0df7fee2fb4e879f74eeeab5692c10fac5a2afb54f0ae26e748608bc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/r0wrrvrqsptqdenbbzrv.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/r0wrrvrqsptqdenbbzrv.jpg"
+    },
+    {
+      "_id": "6891cdadf6766a56a03f5dbf",
+      "filename": "2024-2025__Fall__CAT-2__C1__Vellore__a03f5dbf.pdf",
+      "local_path": "papers/IMAT201L__Complex_Variables_And_Linear_Algebra/2024-2025__Fall__CAT-2__C1__Vellore__a03f5dbf.pdf",
+      "subject_raw": "Complex Variables And Linear Algebra [IMAT201L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 868529,
+      "sha256": "1f0752b27b24f4e8f0edc75e106d7892271a9e6cf61e3d339156cde0b921981e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/g52em2iagykgwlhr1vzs.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/g52em2iagykgwlhr1vzs.jpg"
+    },
+    {
+      "_id": "6891c85bf6766a56a03f5ce9",
+      "filename": "2024-2025__Fall__FAT__C1__Vellore__a03f5ce9.pdf",
+      "local_path": "papers/IMAT201L__Complex_Variables_And_Linear_Algebra/2024-2025__Fall__FAT__C1__Vellore__a03f5ce9.pdf",
+      "subject_raw": "Complex Variables And Linear Algebra [IMAT201L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1648763,
+      "sha256": "ea41b6c1d1ffc4b9c8bc2a0830dc90e558796a44de1c76f65cdd182cd2da2a01",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ejpj1xodoj7iel7oo5fj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ejpj1xodoj7iel7oo5fj.jpg"
+    },
+    {
+      "_id": "68a37ca5c490ccf62dda7031",
+      "filename": "2025-2026__Fall__CAT-1__A1__Vellore__2dda7031.pdf",
+      "local_path": "papers/IMAT201L__Complex_Variables_And_Linear_Algebra/2025-2026__Fall__CAT-1__A1__Vellore__2dda7031.pdf",
+      "subject_raw": "Complex Variables And Linear Algebra [IMAT201L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 598812,
+      "sha256": "a1ab9ca12d02e933270a978e776c69545c7a41b347f70fdaddabed0110549ddc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/fu3ougpdfobl5pixowsz.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/fu3ougpdfobl5pixowsz.jpg"
+    },
+    {
+      "_id": "68e29a40150069f362373ded",
+      "filename": "2025-2026__Fall__CAT-2__A1__Vellore__62373ded.pdf",
+      "local_path": "papers/IMAT201L__Complex_Variables_And_Linear_Algebra/2025-2026__Fall__CAT-2__A1__Vellore__62373ded.pdf",
+      "subject_raw": "Complex Variables And Linear Algebra [IMAT201L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 493957,
+      "sha256": "d3360b3dcc5c4ddf7d0d045833c448fb4176a770e6c4dc026f510c56578ff5c5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759668287659-9i61p3rfash.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759668287659-9i61p3rfash.jpg"
+    },
+    {
+      "_id": "68e29f491e35634f75364c47",
+      "filename": "2025-2026__Fall__CAT-2__A2__Vellore__75364c47.pdf",
+      "local_path": "papers/IMAT201L__Complex_Variables_And_Linear_Algebra/2025-2026__Fall__CAT-2__A2__Vellore__75364c47.pdf",
+      "subject_raw": "Complex Variables And Linear Algebra [IMAT201L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 396366,
+      "sha256": "86042479825f1438716a6fda1b2a25cb096200c3c7649efcc2205d154bb54726",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759668298480-gyj31tnu8yh.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759668298480-gyj31tnu8yh.jpg"
+    }
+  ]
+}

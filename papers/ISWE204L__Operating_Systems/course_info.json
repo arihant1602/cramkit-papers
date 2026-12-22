@@ -1,0 +1,85 @@
+{
+  "course_code": "ISWE204L",
+  "course_title": "Operating Systems",
+  "course_folder": "ISWE204L__Operating_Systems",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 6179336,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Operating Systems [ISWE204L]"
+  ],
+  "years": {
+    "2024-2025": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "G1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891c980f6766a56a03f5d16",
+      "filename": "2024-2025__Fall__CAT-1__G1__Vellore__a03f5d16.pdf",
+      "local_path": "papers/ISWE204L__Operating_Systems/2024-2025__Fall__CAT-1__G1__Vellore__a03f5d16.pdf",
+      "subject_raw": "Operating Systems [ISWE204L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1644259,
+      "sha256": "b560b3344c8634084eacdd73e28d5bbff883b61822cdaca65ae80d297f2e9c6d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ddps85cy6anpdcmedpax.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ddps85cy6anpdcmedpax.jpg"
+    },
+    {
+      "_id": "6891caa8f6766a56a03f5d3d",
+      "filename": "2024-2025__Fall__CAT-2__G1__Vellore__a03f5d3d.pdf",
+      "local_path": "papers/ISWE204L__Operating_Systems/2024-2025__Fall__CAT-2__G1__Vellore__a03f5d3d.pdf",
+      "subject_raw": "Operating Systems [ISWE204L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1855649,
+      "sha256": "7c56121f0d04bccd9a102764165aa4e42be095b45c24a2411d49f41192610e93",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/wcwfnoy6rjpnttiewo1x.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/wcwfnoy6rjpnttiewo1x.jpg"
+    },
+    {
+      "_id": "6891d068f6766a56a03f5e27",
+      "filename": "2024-2025__Fall__FAT__G1__Vellore__a03f5e27.pdf",
+      "local_path": "papers/ISWE204L__Operating_Systems/2024-2025__Fall__FAT__G1__Vellore__a03f5e27.pdf",
+      "subject_raw": "Operating Systems [ISWE204L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2679428,
+      "sha256": "13634c112caab500dfbf35d1475d2dd50530c123d1351dcb3aa76fb30be78306",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/g9hq0ziuydouasdtaivt.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/g9hq0ziuydouasdtaivt.jpg"
+    }
+  ]
+}

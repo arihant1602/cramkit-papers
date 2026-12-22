@@ -1,0 +1,68 @@
+{
+  "course_code": "IENG101L",
+  "course_title": "Technical English Communication",
+  "course_folder": "IENG101L__Technical_English_Communication",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 5317619,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Technical English Communication [IENG101L]"
+  ],
+  "years": {
+    "2023-2024": 1,
+    "2024-2025": 1
+  },
+  "semesters": {
+    "Summer Semester": 1,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "E2": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6891cdeef6766a56a03f5dca",
+      "filename": "2023-2024__Winter__CAT-1__E2__Vellore__a03f5dca.pdf",
+      "local_path": "papers/IENG101L__Technical_English_Communication/2023-2024__Winter__CAT-1__E2__Vellore__a03f5dca.pdf",
+      "subject_raw": "Technical English Communication [IENG101L]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1702590,
+      "sha256": "08dcad62fbdfbbdd54a27b59f84c4d6546ff27f3d1514da0dc8015e31c733dfa",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/hyemuxryffrmast15kt9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/hyemuxryffrmast15kt9.jpg"
+    },
+    {
+      "_id": "6891c891f6766a56a03f5cf1",
+      "filename": "2024-2025__Summer__FAT__E2__Vellore__a03f5cf1.pdf",
+      "local_path": "papers/IENG101L__Technical_English_Communication/2024-2025__Summer__FAT__E2__Vellore__a03f5cf1.pdf",
+      "subject_raw": "Technical English Communication [IENG101L]",
+      "year": "2024-2025",
+      "semester": "Summer Semester",
+      "exam": "FAT",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3615029,
+      "sha256": "b05707e1cd60a123421b703af9e27aaad29424218a87f9b48a362d1fad17f9ce",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/iyafqgqmcjqnoyr6zaxf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/iyafqgqmcjqnoyr6zaxf.jpg"
+    }
+  ]
+}

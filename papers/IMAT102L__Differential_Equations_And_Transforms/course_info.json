@@ -1,0 +1,125 @@
+{
+  "course_code": "IMAT102L",
+  "course_title": "Differential Equations And Transforms",
+  "course_folder": "IMAT102L__Differential_Equations_And_Transforms",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 9138636,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Differential Equations And Transforms [IMAT102L]"
+  ],
+  "years": {
+    "2023-2024": 2,
+    "2024-2025": 1,
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Winter Semester": 5
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 3
+  },
+  "slots": {
+    "A1": 2,
+    "A2": 1,
+    "C2": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6891cfbbf6766a56a03f5e0f",
+      "filename": "2023-2024__Winter__CAT-1__C2__Vellore__a03f5e0f.pdf",
+      "local_path": "papers/IMAT102L__Differential_Equations_And_Transforms/2023-2024__Winter__CAT-1__C2__Vellore__a03f5e0f.pdf",
+      "subject_raw": "Differential Equations And Transforms [IMAT102L]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 888164,
+      "sha256": "de78e458850a0a5609d60636797997038513d0f33d8d6a75db50ba932af95b9b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/zljfpv5pfwvpxk832bvg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/zljfpv5pfwvpxk832bvg.jpg"
+    },
+    {
+      "_id": "6891c8d7f6766a56a03f5cfc",
+      "filename": "2023-2024__Winter__CAT-2__C2__Vellore__a03f5cfc.pdf",
+      "local_path": "papers/IMAT102L__Differential_Equations_And_Transforms/2023-2024__Winter__CAT-2__C2__Vellore__a03f5cfc.pdf",
+      "subject_raw": "Differential Equations And Transforms [IMAT102L]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3651609,
+      "sha256": "e12f9b8b9340b6a13140383026ef0f453d7883ad5f058d1f047fe3ad43652e03",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/e2pankukfcdtopgrvs8z.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/e2pankukfcdtopgrvs8z.jpg"
+    },
+    {
+      "_id": "69f8cdfd0ce01bb3971b2e6d",
+      "filename": "2024-2025__Winter__FAT__A1__Vellore__971b2e6d.pdf",
+      "local_path": "papers/IMAT102L__Differential_Equations_And_Transforms/2024-2025__Winter__FAT__A1__Vellore__971b2e6d.pdf",
+      "subject_raw": "Differential Equations And Transforms [IMAT102L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 110175,
+      "sha256": "59bbafc2b3a9e4cd5febf506b8938741655d57ee01723b1ae92405653b81dd91",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777913341455-8g2pav2fq26.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777913341455-8g2pav2fq26.jpg"
+    },
+    {
+      "_id": "6891d57ef6766a56a03f5f14",
+      "filename": "2025-2026__Winter__FAT__A1__Vellore__a03f5f14.pdf",
+      "local_path": "papers/IMAT102L__Differential_Equations_And_Transforms/2025-2026__Winter__FAT__A1__Vellore__a03f5f14.pdf",
+      "subject_raw": "Differential Equations And Transforms [IMAT102L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4274387,
+      "sha256": "a376092ca4f6c6862e2ee2b0aeabbc565ac385505fec8788296be2779b664ace",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/abbe4w2sk4yzlhqkvsbx.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/abbe4w2sk4yzlhqkvsbx.jpg"
+    },
+    {
+      "_id": "6891d4d6f6766a56a03f5ef8",
+      "filename": "2025-2026__Winter__FAT__A2__Vellore__a03f5ef8.pdf",
+      "local_path": "papers/IMAT102L__Differential_Equations_And_Transforms/2025-2026__Winter__FAT__A2__Vellore__a03f5ef8.pdf",
+      "subject_raw": "Differential Equations And Transforms [IMAT102L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 214301,
+      "sha256": "adf71efca5efb1edd74a5d7df1d1a51970d947c62267a016d293ad99155ae360",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/gzjc4b0t82ih5rdoysmq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/gzjc4b0t82ih5rdoysmq.jpg"
+    }
+  ]
+}
