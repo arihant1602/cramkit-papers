@@ -1,0 +1,85 @@
+{
+  "course_code": "BAMEE205",
+  "course_title": "Engineering Innovation and Modelling",
+  "course_folder": "BAMEE205__Engineering_Innovation_and_Modelling",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2845224,
+  "answer_key_count": 2,
+  "raw_subjects": [
+    " Engineering Innovation and Modelling [BAMEE205]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1
+  },
+  "slots": {
+    "A1": 2,
+    "D1": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69f23731ed9671517b9686b0",
+      "filename": "2025-2026__Winter__CAT-1__A1__Vellore_AK__7b9686b0.pdf",
+      "local_path": "papers/BAMEE205__Engineering_Innovation_and_Modelling/2025-2026__Winter__CAT-1__A1__Vellore_AK__7b9686b0.pdf",
+      "subject_raw": " Engineering Innovation and Modelling [BAMEE205]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 1240996,
+      "sha256": "00092324ae1822e71c9faaa029e85dc1f536b7e045fdee1c5f6f98a777484ec2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777400982521-1u9kvo7kfxn.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777400982521-1u9kvo7kfxn.jpg"
+    },
+    {
+      "_id": "699d8c58d9c2642e1160d0b4",
+      "filename": "2025-2026__Winter__CAT-1__D1__Vellore__1160d0b4.pdf",
+      "local_path": "papers/BAMEE205__Engineering_Innovation_and_Modelling/2025-2026__Winter__CAT-1__D1__Vellore__1160d0b4.pdf",
+      "subject_raw": " Engineering Innovation and Modelling [BAMEE205]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 238915,
+      "sha256": "a35a61c8a0f1aa1c39e1e79f678f986679e4a59eaf6d4a1f0e14ecdd720dbe14",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1770634983878-9rrabbwr9ui.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1770634983878-9rrabbwr9ui.jpg"
+    },
+    {
+      "_id": "69f23710ed9671517b968667",
+      "filename": "2025-2026__Winter__CAT-2__A1__Vellore_AK__7b968667.pdf",
+      "local_path": "papers/BAMEE205__Engineering_Innovation_and_Modelling/2025-2026__Winter__CAT-2__A1__Vellore_AK__7b968667.pdf",
+      "subject_raw": " Engineering Innovation and Modelling [BAMEE205]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 1365313,
+      "sha256": "18a3cb294efc0b84df24627fc0caac2b2fa19182c5fe550ea27e18e2854a7482",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777400916489-vdgbyx0n8k.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777400916489-vdgbyx0n8k.jpg"
+    }
+  ]
+}

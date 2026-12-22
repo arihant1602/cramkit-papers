@@ -1,0 +1,104 @@
+{
+  "course_code": "BBMD101L",
+  "course_title": "Anatomy And Physiology",
+  "course_folder": "BBMD101L__Anatomy_And_Physiology",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 574437,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Anatomy And Physiology [BBMD101L]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 4
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6891c081f6766a56a03f5ba7",
+      "filename": "2024-2025__Fall__CAT-1__A1__Vellore__a03f5ba7.pdf",
+      "local_path": "papers/BBMD101L__Anatomy_And_Physiology/2024-2025__Fall__CAT-1__A1__Vellore__a03f5ba7.pdf",
+      "subject_raw": "Anatomy And Physiology [BBMD101L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 172599,
+      "sha256": "0cae28b9179fbb1558ba662f00ef1a16f3d7aed686278ed726f1ceeac9077f84",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/y4zu72nsu9hqnyv6tihv.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/y4zu72nsu9hqnyv6tihv.jpg"
+    },
+    {
+      "_id": "6891c1eff6766a56a03f5be8",
+      "filename": "2024-2025__Fall__CAT-2__A1__Vellore__a03f5be8.pdf",
+      "local_path": "papers/BBMD101L__Anatomy_And_Physiology/2024-2025__Fall__CAT-2__A1__Vellore__a03f5be8.pdf",
+      "subject_raw": "Anatomy And Physiology [BBMD101L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 140889,
+      "sha256": "49b1f280078616307e145ea92e762683237d706c56d5268ab6bac4201f3d0a44",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/owp2ccwgubwehbhrqpej.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/owp2ccwgubwehbhrqpej.jpg"
+    },
+    {
+      "_id": "6891c2fcf6766a56a03f5c15",
+      "filename": "2024-2025__Fall__FAT__A1__Vellore__a03f5c15.pdf",
+      "local_path": "papers/BBMD101L__Anatomy_And_Physiology/2024-2025__Fall__FAT__A1__Vellore__a03f5c15.pdf",
+      "subject_raw": "Anatomy And Physiology [BBMD101L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 153802,
+      "sha256": "cabcd07938f0eed6c16792cea5381ee19dea6faf4e4255bfe938990aa56dceb4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/gdcnwouilaghjy0wyehq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/gdcnwouilaghjy0wyehq.jpg"
+    },
+    {
+      "_id": "68a373acf1bbfd887c99d5c8",
+      "filename": "2025-2026__Fall__CAT-1__A1__Vellore__7c99d5c8.pdf",
+      "local_path": "papers/BBMD101L__Anatomy_And_Physiology/2025-2026__Fall__CAT-1__A1__Vellore__7c99d5c8.pdf",
+      "subject_raw": "Anatomy And Physiology [BBMD101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 107147,
+      "sha256": "a2e4732962f3567959136bdf6deca7dc9696a7f0e2f19923cc4b994a84b63a02",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/pppdqqafn7lbtf5vnoh1.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/pppdqqafn7lbtf5vnoh1.jpg"
+    }
+  ]
+}

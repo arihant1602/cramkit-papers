@@ -1,0 +1,86 @@
+{
+  "course_code": "BAEEE102",
+  "course_title": "Circuit Theory",
+  "course_folder": "BAEEE102__Circuit_Theory",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1698833,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Circuit Theory [BAEEE102]"
+  ],
+  "years": {
+    "2025-2026": 2,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 2,
+    "E1": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68a3652d1c9a4641a3bbaeb3",
+      "filename": "2025-2026__Fall__CAT-1__A1__Vellore__a3bbaeb3.pdf",
+      "local_path": "papers/BAEEE102__Circuit_Theory/2025-2026__Fall__CAT-1__A1__Vellore__a3bbaeb3.pdf",
+      "subject_raw": "Circuit Theory [BAEEE102]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 391803,
+      "sha256": "ffe7e57226fec762a9d800552d062183243af41c7ed2b40d48a69242ab372f5e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/qw0per3viuyagnfv61r5.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/qw0per3viuyagnfv61r5.jpg"
+    },
+    {
+      "_id": "6928d6a441d234f112086905",
+      "filename": "2025-2026__Fall__FAT__A1__Vellore__12086905.pdf",
+      "local_path": "papers/BAEEE102__Circuit_Theory/2025-2026__Fall__FAT__A1__Vellore__12086905.pdf",
+      "subject_raw": "Circuit Theory [BAEEE102]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 676724,
+      "sha256": "12715cdd237587816ac49b2c2f9bb01907f497c64353d979fb41eb544b2d5054",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764284011364-ohymopb7q8.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764284011364-ohymopb7q8.jpg"
+    },
+    {
+      "_id": "6ac233b00fa8f483682af773",
+      "filename": "2026-2027__Fall__CAT-1__E1__Vellore__682af773.pdf",
+      "local_path": "papers/BAEEE102__Circuit_Theory/2026-2027__Fall__CAT-1__E1__Vellore__682af773.pdf",
+      "subject_raw": "Circuit Theory [BAEEE102]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 630306,
+      "sha256": "a17f3144a8321ef5243c4cdb70b9f8b7793c60c4eed2401b49d0cb8ca8ee2604",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790972919637-9c9dmml75y.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790972919637-9c9dmml75y.jpg"
+    }
+  ]
+}

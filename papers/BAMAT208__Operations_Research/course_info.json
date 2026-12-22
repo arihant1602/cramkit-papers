@@ -1,0 +1,66 @@
+{
+  "course_code": "BAMAT208;",
+  "course_title": "Operations Research",
+  "course_folder": "BAMAT208__Operations_Research",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 1568739,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Operations Research [BAMAT208;]"
+  ],
+  "years": {
+    "2026-2027": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1
+  },
+  "slots": {
+    "E1": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6b03f69417fd1da7ef2e0453",
+      "filename": "2026-2027__Fall__CAT-1__E1__Vellore__ef2e0453.pdf",
+      "local_path": "papers/BAMAT208__Operations_Research/2026-2027__Fall__CAT-1__E1__Vellore__ef2e0453.pdf",
+      "subject_raw": "Operations Research [BAMAT208;]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 642399,
+      "sha256": "9803b3ee3728d2475be613b3ea2a534db0ff05123f6faa3e237602e29b091d0b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795341362897-zyrx54hu7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795341362897-zyrx54hu7.jpg"
+    },
+    {
+      "_id": "6b03f6b417fd1da7ef2e04ee",
+      "filename": "2026-2027__Fall__CAT-2__E1__Vellore__ef2e04ee.pdf",
+      "local_path": "papers/BAMAT208__Operations_Research/2026-2027__Fall__CAT-2__E1__Vellore__ef2e04ee.pdf",
+      "subject_raw": "Operations Research [BAMAT208;]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 926340,
+      "sha256": "706d5e38006898e739004dc21ba0428da1be3d4ad3272f57d041b2bd8d80abf2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795341402086-s2v466m5wvd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795341402086-s2v466m5wvd.jpg"
+    }
+  ]
+}

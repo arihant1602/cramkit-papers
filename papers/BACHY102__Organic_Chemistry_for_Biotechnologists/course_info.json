@@ -1,0 +1,125 @@
+{
+  "course_code": "BACHY102",
+  "course_title": "Organic Chemistry for Biotechnologists",
+  "course_folder": "BACHY102__Organic_Chemistry_for_Biotechnologists",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 3805503,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Organic Chemistry for Biotechnologists [BACHY102]",
+    "organic chemistry for biotechnologists [BACHY102]"
+  ],
+  "years": {
+    "2025-2026": 3,
+    "2026-2027": 2
+  },
+  "semesters": {
+    "Fall Semester": 5
+  },
+  "exams": {
+    "CAT-1": 3,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "F1": 2,
+    "F2": 1,
+    "G2": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6a0969cd52bd26fbd72b55ef",
+      "filename": "2025-2026__Fall__CAT-1__F1__Vellore__d72b55ef.pdf",
+      "local_path": "papers/BACHY102__Organic_Chemistry_for_Biotechnologists/2025-2026__Fall__CAT-1__F1__Vellore__d72b55ef.pdf",
+      "subject_raw": "Organic Chemistry for Biotechnologists [BACHY102]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 674678,
+      "sha256": "edae290c9ae46cfef782eebdc5ef6de5d57e7c8bb36f1cfe0fda54ebf8a3ebe1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778392392573-n9o8vyd8e88.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778392392573-n9o8vyd8e88.jpg"
+    },
+    {
+      "_id": "697a0f21d98acb558da95518",
+      "filename": "2025-2026__Fall__FAT__F1__Vellore__8da95518.pdf",
+      "local_path": "papers/BACHY102__Organic_Chemistry_for_Biotechnologists/2025-2026__Fall__FAT__F1__Vellore__8da95518.pdf",
+      "subject_raw": "Organic Chemistry for Biotechnologists [BACHY102]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1402086,
+      "sha256": "c6898de591f794bdcf0ef1b6019324c2766604a0ccca7e3f4cbdadcdc1187774",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1765005057695-19b8q5ghyw6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1765005057695-19b8q5ghyw6.jpg"
+    },
+    {
+      "_id": "6b01ad82240481458f685dcb",
+      "filename": "2026-2027__Fall__CAT-1__G2__Vellore__8f685dcb.pdf",
+      "local_path": "papers/BACHY102__Organic_Chemistry_for_Biotechnologists/2026-2027__Fall__CAT-1__G2__Vellore__8f685dcb.pdf",
+      "subject_raw": "Organic Chemistry for Biotechnologists [BACHY102]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 518490,
+      "sha256": "4c0308d9ebbaa93559a1c9931dbd26432e1caccb73c29f383fed842095e0e599",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795096298099-aso4jhdjz3g.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795096298099-aso4jhdjz3g.jpg"
+    },
+    {
+      "_id": "6b01adc1240481458f685ff7",
+      "filename": "2026-2027__Fall__CAT-2__G2__Vellore__8f685ff7.pdf",
+      "local_path": "papers/BACHY102__Organic_Chemistry_for_Biotechnologists/2026-2027__Fall__CAT-2__G2__Vellore__8f685ff7.pdf",
+      "subject_raw": "Organic Chemistry for Biotechnologists [BACHY102]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 676907,
+      "sha256": "68192e02395829dba05874cd00eb645b8c44050a94180664f6dec93dcc410f7e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795096976911-3kg55ctgdjc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795096976911-3kg55ctgdjc.jpg"
+    },
+    {
+      "_id": "68e64078c71a8b6d00d6a96e",
+      "filename": "2025-2026__Fall__CAT-1__F2__Vellore__00d6a96e.pdf",
+      "local_path": "papers/BACHY102__Organic_Chemistry_for_Biotechnologists/2025-2026__Fall__CAT-1__F2__Vellore__00d6a96e.pdf",
+      "subject_raw": "organic chemistry for biotechnologists [BACHY102]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 533342,
+      "sha256": "8f5581747d4d8d1f08130abf9ab010518ee6055985759e0c9fb60bb4e5c61bfe",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759907521155-m9dddcghn1.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759907521155-m9dddcghn1.jpg"
+    }
+  ]
+}

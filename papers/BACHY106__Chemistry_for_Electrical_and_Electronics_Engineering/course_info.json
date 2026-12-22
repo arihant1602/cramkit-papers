@@ -1,0 +1,47 @@
+{
+  "course_code": "BACHY106",
+  "course_title": "Chemistry for Electrical and Electronics Engineering",
+  "course_folder": "BACHY106__Chemistry_for_Electrical_and_Electronics_Engineering",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 669422,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Chemistry for Electrical and Electronics Engineering [BACHY106]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-2": 1
+  },
+  "slots": {
+    "E2": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "69e354304364207493a00171",
+      "filename": "2025-2026__Winter__CAT-2__E2__Vellore__93a00171.pdf",
+      "local_path": "papers/BACHY106__Chemistry_for_Electrical_and_Electronics_Engineering/2025-2026__Winter__CAT-2__E2__Vellore__93a00171.pdf",
+      "subject_raw": "Chemistry for Electrical and Electronics Engineering [BACHY106]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 669422,
+      "sha256": "a06d34c4446a435bed7d284f21e6524b691540f0502e96a0ceb08cbd0a771c5b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1775909473647-ptetyqb0s8.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1775909473647-ptetyqb0s8.jpg"
+    }
+  ]
+}

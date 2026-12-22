@@ -1,0 +1,87 @@
+{
+  "course_code": "BACHE103",
+  "course_title": "Momentum Transfer",
+  "course_folder": "BACHE103__Momentum_Transfer",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2513501,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Momentum Transfer [BACHE103]"
+  ],
+  "years": {
+    "2025-2026": 2,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "D1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "699be4fa8f21813ebec10609",
+      "filename": "2025-2026__Winter__CAT-1__D1__Vellore__bec10609.pdf",
+      "local_path": "papers/BACHE103__Momentum_Transfer/2025-2026__Winter__CAT-1__D1__Vellore__bec10609.pdf",
+      "subject_raw": "Momentum Transfer [BACHE103]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 647966,
+      "sha256": "d90a4a0ccb92a929530384ff5c0ef36d962cf6532245326cb7088405d751407a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1770471600470-8h1xff99sli.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1770471600470-8h1xff99sli.jpg"
+    },
+    {
+      "_id": "69cea8abf5d7a25bbf103981",
+      "filename": "2025-2026__Winter__CAT-2__D1__Vellore__bf103981.pdf",
+      "local_path": "papers/BACHE103__Momentum_Transfer/2025-2026__Winter__CAT-2__D1__Vellore__bf103981.pdf",
+      "subject_raw": "Momentum Transfer [BACHE103]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 516346,
+      "sha256": "0b7378c6e88c8a554b71b537217895ece416544951bf163aa9916e7f80deb571",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774630619676-ea8b9ohqwm4.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774630619676-ea8b9ohqwm4.jpg"
+    },
+    {
+      "_id": "6abb5945580cca739c6e85bd",
+      "filename": "2026-2027__Fall__FAT__D1__Vellore__9c6e85bd.pdf",
+      "local_path": "papers/BACHE103__Momentum_Transfer/2026-2027__Fall__FAT__D1__Vellore__9c6e85bd.pdf",
+      "subject_raw": "Momentum Transfer [BACHE103]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1349189,
+      "sha256": "7c8db6836c57c15459b8d1be3e1567eda53d5a89a87d5b2c3a5a520c173497d3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790580096056-bx5poj603pv.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790580096056-bx5poj603pv.jpg"
+    }
+  ]
+}

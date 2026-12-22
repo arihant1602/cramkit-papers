@@ -1,0 +1,47 @@
+{
+  "course_code": "BAEEE205L",
+  "course_title": "Electronic Devices and Circuits",
+  "course_folder": "BAEEE205L__Electronic_Devices_and_Circuits",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 832572,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Electronic Devices and Circuits [BAEEE205L]"
+  ],
+  "years": {
+    "2024-2025": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "D1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "692bd10466ef517360d12036",
+      "filename": "2024-2025__Fall__FAT__D1__Vellore__60d12036.pdf",
+      "local_path": "papers/BAEEE205L__Electronic_Devices_and_Circuits/2024-2025__Fall__FAT__D1__Vellore__60d12036.pdf",
+      "subject_raw": "Electronic Devices and Circuits [BAEEE205L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 832572,
+      "sha256": "2f97d44b94c26d1ebf6f318165cf69fe58845f480ae440893458ecdd9e0e41e0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764417797926-nfzr282mm9m.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764417797926-nfzr282mm9m.jpg"
+    }
+  ]
+}

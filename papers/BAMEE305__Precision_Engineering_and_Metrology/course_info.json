@@ -1,0 +1,47 @@
+{
+  "course_code": "BAMEE305",
+  "course_title": "Precision Engineering and Metrology",
+  "course_folder": "BAMEE305__Precision_Engineering_and_Metrology",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 433771,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Precision Engineering and Metrology [ВАМЕЕ305]"
+  ],
+  "years": {
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "CAT-2": 1
+  },
+  "slots": {
+    "B1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "6af8749718c95b35485fb57f",
+      "filename": "2026-2027__Fall__CAT-2__B1__Vellore__485fb57f.pdf",
+      "local_path": "papers/BAMEE305__Precision_Engineering_and_Metrology/2026-2027__Fall__CAT-2__B1__Vellore__485fb57f.pdf",
+      "subject_raw": "Precision Engineering and Metrology [ВАМЕЕ305]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 433771,
+      "sha256": "a672a58ec4eb16bb98a3ae041d6ef6e48e3090b671f9d7ba36bf410bbe62b64b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794570441134-budo37s3vjm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794570441134-budo37s3vjm.jpg"
+    }
+  ]
+}

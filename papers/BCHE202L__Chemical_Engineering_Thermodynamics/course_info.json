@@ -1,0 +1,67 @@
+{
+  "course_code": "BCHE202L",
+  "course_title": "Chemical Engineering Thermodynamics",
+  "course_folder": "BCHE202L__Chemical_Engineering_Thermodynamics",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 436196,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Chemical Engineering Thermodynamics [BCHE202L]"
+  ],
+  "years": {
+    "2023-2024": 1,
+    "2024-2025": 1
+  },
+  "semesters": {
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A2": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6891be70f6766a56a03f5b4e",
+      "filename": "2023-2024__Winter__CAT-1__A2__Vellore__a03f5b4e.pdf",
+      "local_path": "papers/BCHE202L__Chemical_Engineering_Thermodynamics/2023-2024__Winter__CAT-1__A2__Vellore__a03f5b4e.pdf",
+      "subject_raw": "Chemical Engineering Thermodynamics [BCHE202L]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 119359,
+      "sha256": "f1635b5ded4f80e53f2849e4317bff05b9ebef8acdc25f7a8206bc4e959f0bcd",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/s6o8jijxw7qezj684klm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/s6o8jijxw7qezj684klm.jpg"
+    },
+    {
+      "_id": "6891c40df6766a56a03f5c43",
+      "filename": "2024-2025__Winter__FAT__A2__Vellore__a03f5c43.pdf",
+      "local_path": "papers/BCHE202L__Chemical_Engineering_Thermodynamics/2024-2025__Winter__FAT__A2__Vellore__a03f5c43.pdf",
+      "subject_raw": "Chemical Engineering Thermodynamics [BCHE202L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 316837,
+      "sha256": "37bc9a70397c21cd90e9c9b6c90412977bd5be12926e4bb7b890b850b1cff5d9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/yknval8upesi2g893hli.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/yknval8upesi2g893hli.jpg"
+    }
+  ]
+}

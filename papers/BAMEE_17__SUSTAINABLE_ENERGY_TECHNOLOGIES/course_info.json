@@ -1,0 +1,47 @@
+{
+  "course_code": "BAMEEЗ17",
+  "course_title": "SUSTAINABLE ENERGY TECHNOLOGIES",
+  "course_folder": "BAMEE_17__SUSTAINABLE_ENERGY_TECHNOLOGIES",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 141016,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "SUSTAINABLE ENERGY TECHNOLOGIES [ВАМЕЕЗ17]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "B1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "699d8bcbd9c2642e1160d086",
+      "filename": "2025-2026__Winter__CAT-1__B1__Vellore__1160d086.pdf",
+      "local_path": "papers/BAMEE_17__SUSTAINABLE_ENERGY_TECHNOLOGIES/2025-2026__Winter__CAT-1__B1__Vellore__1160d086.pdf",
+      "subject_raw": "SUSTAINABLE ENERGY TECHNOLOGIES [ВАМЕЕЗ17]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 141016,
+      "sha256": "8d332636dbe9531c3e1dc36e6b1d131ebad3d2d52d7199576bb8c731095ee3ea",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1770634903779-mhbtdct1sra.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1770634903779-mhbtdct1sra.jpg"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "course_code": "BAHST203",
+  "course_title": "Molecular and Cell Biology for Health Sciences",
+  "course_folder": "BAHST203__Molecular_and_Cell_Biology_for_Health_Sciences",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1092083,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Molecular and Cell Biology for Health Sciences [BAHST203]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "D1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6a184faff7a7af2f550d70e3",
+      "filename": "2025-2026__Winter__CAT-1__D1__Vellore__550d70e3.pdf",
+      "local_path": "papers/BAHST203__Molecular_and_Cell_Biology_for_Health_Sciences/2025-2026__Winter__CAT-1__D1__Vellore__550d70e3.pdf",
+      "subject_raw": "Molecular and Cell Biology for Health Sciences [BAHST203]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 324195,
+      "sha256": "b3fa1fb52e7680aa7b632d16c3cb870b65342ec26f5702d971a91405ad195c04",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778267175944-byco9ifqcd9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778267175944-byco9ifqcd9.jpg"
+    },
+    {
+      "_id": "6a0974efd90954188ee9f222",
+      "filename": "2025-2026__Winter__CAT-2__D1__Vellore__8ee9f222.pdf",
+      "local_path": "papers/BAHST203__Molecular_and_Cell_Biology_for_Health_Sciences/2025-2026__Winter__CAT-2__D1__Vellore__8ee9f222.pdf",
+      "subject_raw": "Molecular and Cell Biology for Health Sciences [BAHST203]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 358683,
+      "sha256": "d1f27aee59ef24f58a6ec2b6b9bad479249a7ad3204d27acebfb552f953edc25",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778267206677-d49w8zjcqi9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778267206677-d49w8zjcqi9.jpg"
+    },
+    {
+      "_id": "6a0974d9d90954188ee9efd1",
+      "filename": "2025-2026__Winter__FAT__D1__Vellore__8ee9efd1.pdf",
+      "local_path": "papers/BAHST203__Molecular_and_Cell_Biology_for_Health_Sciences/2025-2026__Winter__FAT__D1__Vellore__8ee9efd1.pdf",
+      "subject_raw": "Molecular and Cell Biology for Health Sciences [BAHST203]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 409205,
+      "sha256": "3c8226854320e4ebc8551210a681476519ba715df937065b9290bd0d20f42e91",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778267190242-xrr0xru88n.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778267190242-xrr0xru88n.jpg"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "course_code": "BBMD201L",
+  "course_title": "Biomedical Instrumentation and Measurements - II",
+  "course_folder": "BBMD201L__Biomedical_Instrumentation_and_Measurements_-_II",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 100508,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Biomedical Instrumentation and Measurements - II [BBMD201L]"
+  ],
+  "years": {
+    "2024-2025": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "F1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "692f6dd94f3aa047f6619ca2",
+      "filename": "2024-2025__Winter__CAT-1__F1__Vellore__f6619ca2.pdf",
+      "local_path": "papers/BBMD201L__Biomedical_Instrumentation_and_Measurements_-_II/2024-2025__Winter__CAT-1__F1__Vellore__f6619ca2.pdf",
+      "subject_raw": "Biomedical Instrumentation and Measurements - II [BBMD201L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 100508,
+      "sha256": "2f2bc1b3c40e0f371e6063fc077e601f72aadda4cae9b5fc4570b980beadd9d6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764653133452-jkh7mtyojf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764653133452-jkh7mtyojf.jpg"
+    }
+  ]
+}

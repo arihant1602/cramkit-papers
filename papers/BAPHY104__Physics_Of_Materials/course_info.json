@@ -1,0 +1,104 @@
+{
+  "course_code": "BAPHY104",
+  "course_title": "Physics Of Materials",
+  "course_folder": "BAPHY104__Physics_Of_Materials",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 1398951,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Physics Of Materials [BAPHY104]"
+  ],
+  "years": {
+    "2025-2026": 4
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 3,
+    "CAT-2": 1
+  },
+  "slots": {
+    "B1": 3,
+    "G1": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "699be50b8f21813ebec1061d",
+      "filename": "2025-2026__Winter__CAT-1__B1__Vellore__bec1061d.pdf",
+      "local_path": "papers/BAPHY104__Physics_Of_Materials/2025-2026__Winter__CAT-1__B1__Vellore__bec1061d.pdf",
+      "subject_raw": "Physics Of Materials [BAPHY104]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 341591,
+      "sha256": "6e9f4a21977bc717940bc6b64e8fe6328e027404774225c6c02b192247b53f53",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1770471609954-eqw5wpmytfc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1770471609954-eqw5wpmytfc.jpg"
+    },
+    {
+      "_id": "699f8179f6484ee875f31fa4",
+      "filename": "2025-2026__Winter__CAT-1__B1__Vellore__75f31fa4.pdf",
+      "local_path": "papers/BAPHY104__Physics_Of_Materials/2025-2026__Winter__CAT-1__B1__Vellore__75f31fa4.pdf",
+      "subject_raw": "Physics Of Materials [BAPHY104]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 341591,
+      "sha256": "6e9f4a21977bc717940bc6b64e8fe6328e027404774225c6c02b192247b53f53",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1771091031795-6zlmhm2rprm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1771091031795-6zlmhm2rprm.jpg"
+    },
+    {
+      "_id": "6a7619425f54ee0af63f2a86",
+      "filename": "2025-2026__Fall__CAT-1__G1__Vellore__f63f2a86.pdf",
+      "local_path": "papers/BAPHY104__Physics_Of_Materials/2025-2026__Fall__CAT-1__G1__Vellore__f63f2a86.pdf",
+      "subject_raw": "Physics Of Materials [BAPHY104]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 320743,
+      "sha256": "f327fee976cfa518518a57c95f7d424b5152892e2a41069487b53e4b977e179c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1784564119102-1xcon0q5ra6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1784564119102-1xcon0q5ra6.jpg"
+    },
+    {
+      "_id": "69eb486c9213410950511103",
+      "filename": "2025-2026__Winter__CAT-2__B1__Vellore_AK__50511103.pdf",
+      "local_path": "papers/BAPHY104__Physics_Of_Materials/2025-2026__Winter__CAT-2__B1__Vellore_AK__50511103.pdf",
+      "subject_raw": "Physics Of Materials [BAPHY104]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 395026,
+      "sha256": "67891fa47e40698de10312edf625a36a3028a4240350d2af1baa1ca336e0c826",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776976576614-mb58m6hgu7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776976576614-mb58m6hgu7.jpg"
+    }
+  ]
+}

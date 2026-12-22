@@ -1,0 +1,123 @@
+{
+  "course_code": "BAHST202",
+  "course_title": "Materials In Healthcare",
+  "course_folder": "BAHST202__Materials_In_Healthcare",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 5074526,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Materials In Healthcare [BAHST202]"
+  ],
+  "years": {
+    "2025-2026": 2,
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 3,
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "F1": 5
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6a038cde0da635a4b7463616",
+      "filename": "2025-2026__Winter__CAT-1__F1__Vellore__b7463616.pdf",
+      "local_path": "papers/BAHST202__Materials_In_Healthcare/2025-2026__Winter__CAT-1__F1__Vellore__b7463616.pdf",
+      "subject_raw": "Materials In Healthcare [BAHST202]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 523784,
+      "sha256": "dd982ac4bb67cb83234f7cbdedfcd092e8db74d43c28a60b6f67735d3837fa1c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778265496039-zw8t6eondal.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778265496039-zw8t6eondal.jpg"
+    },
+    {
+      "_id": "6a038d710da635a4b7463aa2",
+      "filename": "2025-2026__Winter__FAT__F1__Vellore__b7463aa2.pdf",
+      "local_path": "papers/BAHST202__Materials_In_Healthcare/2025-2026__Winter__FAT__F1__Vellore__b7463aa2.pdf",
+      "subject_raw": "Materials In Healthcare [BAHST202]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 994359,
+      "sha256": "decaea6298917afadc0a979ce3ca4352fa5f1b255b40191ed731923715fcf259",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778267126250-th1xuiizsy.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778267126250-th1xuiizsy.jpg"
+    },
+    {
+      "_id": "6b06be1505898b25723ae2cb",
+      "filename": "2026-2027__Fall__CAT-1__F1__Vellore__723ae2cb.pdf",
+      "local_path": "papers/BAHST202__Materials_In_Healthcare/2026-2027__Fall__CAT-1__F1__Vellore__723ae2cb.pdf",
+      "subject_raw": "Materials In Healthcare [BAHST202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 403954,
+      "sha256": "39e105ebe0080dde0770ece49ae7c8953897e98ee82cf39551cb5ba21bf2ade7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795601002180-vj6en2ok6ll.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795601002180-vj6en2ok6ll.jpg"
+    },
+    {
+      "_id": "6b06be2e05898b25723ae33c",
+      "filename": "2026-2027__Fall__CAT-2__F1__Vellore__723ae33c.pdf",
+      "local_path": "papers/BAHST202__Materials_In_Healthcare/2026-2027__Fall__CAT-2__F1__Vellore__723ae33c.pdf",
+      "subject_raw": "Materials In Healthcare [BAHST202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1304448,
+      "sha256": "7b55aa5c62c6f3409c4b89786a129fcd2b9a71c9d8f8e50930c7bc2338c0a109",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795601071106-bly0iep20u.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795601071106-bly0iep20u.jpg"
+    },
+    {
+      "_id": "6b06be4805898b25723ae3a7",
+      "filename": "2026-2027__Fall__FAT__F1__Vellore__723ae3a7.pdf",
+      "local_path": "papers/BAHST202__Materials_In_Healthcare/2026-2027__Fall__FAT__F1__Vellore__723ae3a7.pdf",
+      "subject_raw": "Materials In Healthcare [BAHST202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1847981,
+      "sha256": "85df5866993725ae66e6a690dc9dc4d794413930df7bb136a79c0634b93280a7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795601090508-04zcewvyudlx.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795601090508-04zcewvyudlx.jpg"
+    }
+  ]
+}

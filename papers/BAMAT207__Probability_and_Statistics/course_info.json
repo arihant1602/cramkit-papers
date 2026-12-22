@@ -1,0 +1,143 @@
+{
+  "course_code": "BAMAT207",
+  "course_title": "Probability and Statistics",
+  "course_folder": "BAMAT207__Probability_and_Statistics",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 4869833,
+  "answer_key_count": 3,
+  "raw_subjects": [
+    "Probability and Statistics [BAMAT207]"
+  ],
+  "years": {
+    "2026-2027": 6
+  },
+  "semesters": {
+    "Fall Semester": 5,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "D1": 1,
+    "F1": 3,
+    "F2": 1,
+    "G1": 1
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "6a845ee1c248c05e5777680f",
+      "filename": "2026-2027__Fall__CAT-1__F1__Vellore_AK__5777680f.pdf",
+      "local_path": "papers/BAMAT207__Probability_and_Statistics/2026-2027__Fall__CAT-1__F1__Vellore_AK__5777680f.pdf",
+      "subject_raw": "Probability and Statistics [BAMAT207]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 681514,
+      "sha256": "19cd1d4ede8bb3a93b4ddf6c6ac048c31fa73c4d5733b21d613111457c648c1f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1787323991226-gw7e52l1pxp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1787323991226-gw7e52l1pxp.jpg"
+    },
+    {
+      "_id": "6a816eb039dcc4ae2fdff023",
+      "filename": "2026-2027__Fall__CAT-1__G1__Vellore__2fdff023.pdf",
+      "local_path": "papers/BAMAT207__Probability_and_Statistics/2026-2027__Fall__CAT-1__G1__Vellore__2fdff023.pdf",
+      "subject_raw": "Probability and Statistics [BAMAT207]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 232369,
+      "sha256": "9ba4e48bac128242cd3054cbb216593d4ac6cc57267904bec3d15af32da68db1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786867376574-ekn5x1spvom.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786867376574-ekn5x1spvom.jpg"
+    },
+    {
+      "_id": "6ac134a66d8e4b9b1e46f906",
+      "filename": "2026-2027__Fall__CAT-2__F1__Vellore_AK__1e46f906.pdf",
+      "local_path": "papers/BAMAT207__Probability_and_Statistics/2026-2027__Fall__CAT-2__F1__Vellore_AK__1e46f906.pdf",
+      "subject_raw": "Probability and Statistics [BAMAT207]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 568454,
+      "sha256": "9d788ae5b97218a4aeffe2dab6dfc7a609ad947179d3ccd840da5b8c5cdce59e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794666401759-opcpx9vg1em.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794666401759-opcpx9vg1em.jpg"
+    },
+    {
+      "_id": "6ac099119ea8ef51a74a5ee3",
+      "filename": "2026-2027__Fall__CAT-2__F2__Vellore_AK__a74a5ee3.pdf",
+      "local_path": "papers/BAMAT207__Probability_and_Statistics/2026-2027__Fall__CAT-2__F2__Vellore_AK__a74a5ee3.pdf",
+      "subject_raw": "Probability and Statistics [BAMAT207]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 1033361,
+      "sha256": "3820c118676052d7844277f7fe979b41789da3aa697b91dd93b148d0ada58c8a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794997830276-qqj2ckkvf6i.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794997830276-qqj2ckkvf6i.jpg"
+    },
+    {
+      "_id": "6b16a49fea56168ef2efed15",
+      "filename": "2026-2027__Winter__FAT__D1__Vellore__f2efed15.pdf",
+      "local_path": "papers/BAMAT207__Probability_and_Statistics/2026-2027__Winter__FAT__D1__Vellore__f2efed15.pdf",
+      "subject_raw": "Probability and Statistics [BAMAT207]",
+      "year": "2026-2027",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 415909,
+      "sha256": "c81727f5efa52deb19c003677e1188c2258b41d2a35f93b97163f11b06bbe15b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796646047579-s8m076vtbb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796646047579-s8m076vtbb.jpg"
+    },
+    {
+      "_id": "6b06966e9cf7a80969027528",
+      "filename": "2026-2027__Fall__FAT__F1__Vellore__69027528.pdf",
+      "local_path": "papers/BAMAT207__Probability_and_Statistics/2026-2027__Fall__FAT__F1__Vellore__69027528.pdf",
+      "subject_raw": "Probability and Statistics [BAMAT207]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1938226,
+      "sha256": "a80160d694fdf4ed83ef7c68b27e0d3008fc5dda525daccbe4b4bd51577f7450",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795601720395-uyyhn3n8ko.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795601720395-uyyhn3n8ko.jpg"
+    }
+  ]
+}

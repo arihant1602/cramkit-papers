@@ -1,0 +1,86 @@
+{
+  "course_code": "BABIT103",
+  "course_title": "Cell and Molecular Biology",
+  "course_folder": "BABIT103__Cell_and_Molecular_Biology",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1855777,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Cell and Molecular Biology [BABIT103]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "F1": 2,
+    "F2": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6a09770997ad8b38e9afd91e",
+      "filename": "2025-2026__Winter__CAT-1__F2__Vellore__e9afd91e.pdf",
+      "local_path": "papers/BABIT103__Cell_and_Molecular_Biology/2025-2026__Winter__CAT-1__F2__Vellore__e9afd91e.pdf",
+      "subject_raw": "Cell and Molecular Biology [BABIT103]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 425491,
+      "sha256": "9347e29356fd08ca13816e93ac9235280fa3f6d06de100e794a16a2b4fe271dd",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778394431042-ft05iwauapu.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778394431042-ft05iwauapu.jpg"
+    },
+    {
+      "_id": "6a0976e297ad8b38e9afd7b2",
+      "filename": "2025-2026__Winter__CAT-2__F1__Vellore__e9afd7b2.pdf",
+      "local_path": "papers/BABIT103__Cell_and_Molecular_Biology/2025-2026__Winter__CAT-2__F1__Vellore__e9afd7b2.pdf",
+      "subject_raw": "Cell and Molecular Biology [BABIT103]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 434675,
+      "sha256": "0d0879d985fbeaf451c3513bd84809859b232ec9975316ff68c41d70444c6efe",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778394406388-aaqhfnvcazg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778394406388-aaqhfnvcazg.jpg"
+    },
+    {
+      "_id": "6a0976f597ad8b38e9afd869",
+      "filename": "2025-2026__Winter__FAT__F1__Vellore__e9afd869.pdf",
+      "local_path": "papers/BABIT103__Cell_and_Molecular_Biology/2025-2026__Winter__FAT__F1__Vellore__e9afd869.pdf",
+      "subject_raw": "Cell and Molecular Biology [BABIT103]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 995611,
+      "sha256": "15a8d67de28f61d2bcf3bd78abe1a810c7908d6ad00c766f8a1c1ce44b91c03e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778394419679-6tlf4tj9qcm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778394419679-6tlf4tj9qcm.jpg"
+    }
+  ]
+}

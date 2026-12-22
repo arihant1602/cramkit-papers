@@ -1,0 +1,144 @@
+{
+  "course_code": "BACSE106",
+  "course_title": "Operating Systems",
+  "course_folder": "BACSE106__Operating_Systems",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 13363431,
+  "answer_key_count": 2,
+  "raw_subjects": [
+    "Operating Systems [BACSE106]"
+  ],
+  "years": {
+    "2025-2026": 4,
+    "2026-2027": 2
+  },
+  "semesters": {
+    "Fall Semester": 2,
+    "Winter Semester": 4
+  },
+  "exams": {
+    "CAT-1": 4,
+    "CAT-2": 2
+  },
+  "slots": {
+    "C1": 1,
+    "C2": 1,
+    "G1": 2,
+    "G2": 2
+  },
+  "campuses": {
+    "Chennai": 2,
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "699be05c8f21813ebec10518",
+      "filename": "2025-2026__Winter__CAT-1__G1__Vellore__bec10518.pdf",
+      "local_path": "papers/BACSE106__Operating_Systems/2025-2026__Winter__CAT-1__G1__Vellore__bec10518.pdf",
+      "subject_raw": "Operating Systems [BACSE106]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4490088,
+      "sha256": "e35529b8598b00fdfc5af1b27e9133384d965ab135510757050518a902b16d58",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1770028244608-nksj0np2l5n.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1770028244608-nksj0np2l5n.jpg"
+    },
+    {
+      "_id": "699f80cec49e171d7bf06131",
+      "filename": "2025-2026__Winter__CAT-1__G2__Vellore_AK__7bf06131.pdf",
+      "local_path": "papers/BACSE106__Operating_Systems/2025-2026__Winter__CAT-1__G2__Vellore_AK__7bf06131.pdf",
+      "subject_raw": "Operating Systems [BACSE106]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 1194499,
+      "sha256": "134a26ded32ee82908161db19a8fd6ca6532de01408855941166d322aa715578",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1771008412932-ivmy7pz6tw.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1771008412932-ivmy7pz6tw.jpg"
+    },
+    {
+      "_id": "69eb48e992134109505111ca",
+      "filename": "2025-2026__Winter__CAT-2__G1__Vellore_AK__505111ca.pdf",
+      "local_path": "papers/BACSE106__Operating_Systems/2025-2026__Winter__CAT-2__G1__Vellore_AK__505111ca.pdf",
+      "subject_raw": "Operating Systems [BACSE106]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 4441835,
+      "sha256": "b80860b063d86b1bda67ddc8dd46866dba1cbab68b7444b9bb4ac623704135da",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777011210647-a1ma1hftwz.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777011210647-a1ma1hftwz.jpg"
+    },
+    {
+      "_id": "69ce136e95cf49f2c00027c0",
+      "filename": "2025-2026__Winter__CAT-2__G2__Vellore__c00027c0.pdf",
+      "local_path": "papers/BACSE106__Operating_Systems/2025-2026__Winter__CAT-2__G2__Vellore__c00027c0.pdf",
+      "subject_raw": "Operating Systems [BACSE106]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 521780,
+      "sha256": "552f9eeecf2313b39d417164277bcd727589de6fc6266a0359d1e2d22965f4dd",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774245549209-9r326wnlhxp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774245549209-9r326wnlhxp.jpg"
+    },
+    {
+      "_id": "6a7c6091969f9b3206326005",
+      "filename": "2026-2027__Fall__CAT-1__C1__Chennai__06326005.pdf",
+      "local_path": "papers/BACSE106__Operating_Systems/2026-2027__Fall__CAT-1__C1__Chennai__06326005.pdf",
+      "subject_raw": "Operating Systems [BACSE106]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Chennai",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1435925,
+      "sha256": "c6e5316c1810510aa903e014b1227ee747e247da9d626f815f159aac99cf39f6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786360063093-fz0dl2zhnzr.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786360063093-fz0dl2zhnzr.jpg"
+    },
+    {
+      "_id": "6a7c60bc969f9b320632606b",
+      "filename": "2026-2027__Fall__CAT-1__C2__Chennai__0632606b.pdf",
+      "local_path": "papers/BACSE106__Operating_Systems/2026-2027__Fall__CAT-1__C2__Chennai__0632606b.pdf",
+      "subject_raw": "Operating Systems [BACSE106]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Chennai",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1279304,
+      "sha256": "be2c64635d612eb7b1bb02637eb0cadc24e27430abdc4d1a5e0bed6f30e97ac3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786360075931-liz9pyimeyd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786360075931-liz9pyimeyd.jpg"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "course_code": "BAITE103",
+  "course_title": "PRINCIPLES OF SOFTWARE ENGINEERING",
+  "course_folder": "BAITE103__PRINCIPLES_OF_SOFTWARE_ENGINEERING",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 842161,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "PRINCIPLES OF SOFTWARE ENGINEERING [BAITE103]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2
+  },
+  "slots": {
+    "E1": 2,
+    "E2": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6b16a4f4a4c1b35baee8e91c",
+      "filename": "2025-2026__Winter__CAT-1__E1__Vellore__aee8e91c.pdf",
+      "local_path": "papers/BAITE103__PRINCIPLES_OF_SOFTWARE_ENGINEERING/2025-2026__Winter__CAT-1__E1__Vellore__aee8e91c.pdf",
+      "subject_raw": "PRINCIPLES OF SOFTWARE ENGINEERING [BAITE103]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 227727,
+      "sha256": "e3318f90c5bb7a521060f2a81cd1dd0a643318059c783df3a29c7dc2ea651ec2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796646131992-pzpr8vug3u.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796646131992-pzpr8vug3u.jpg"
+    },
+    {
+      "_id": "6b16a52ea4c1b35baee8e92c",
+      "filename": "2025-2026__Winter__CAT-2__E1__Vellore__aee8e92c.pdf",
+      "local_path": "papers/BAITE103__PRINCIPLES_OF_SOFTWARE_ENGINEERING/2025-2026__Winter__CAT-2__E1__Vellore__aee8e92c.pdf",
+      "subject_raw": "PRINCIPLES OF SOFTWARE ENGINEERING [BAITE103]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 247706,
+      "sha256": "35afccc98f11bd71637198575ce527879624a5b332e240104b41ca4a7c47146c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796646190585-gof01ae0fc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796646190585-gof01ae0fc.jpg"
+    },
+    {
+      "_id": "69cea6e8031b7f48720df8d8",
+      "filename": "2025-2026__Winter__CAT-2__E2__Vellore__720df8d8.pdf",
+      "local_path": "papers/BAITE103__PRINCIPLES_OF_SOFTWARE_ENGINEERING/2025-2026__Winter__CAT-2__E2__Vellore__720df8d8.pdf",
+      "subject_raw": "PRINCIPLES OF SOFTWARE ENGINEERING [BAITE103]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 366728,
+      "sha256": "d19841abef1ebc9ee1b4d8170ca9a0214e19b7c3e673c629141ababa8ebc2458",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774066578656-s4xsjf741mg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774066578656-s4xsjf741mg.jpg"
+    }
+  ]
+}

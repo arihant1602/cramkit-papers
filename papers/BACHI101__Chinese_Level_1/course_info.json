@@ -1,0 +1,85 @@
+{
+  "course_code": "BACHI101",
+  "course_title": "Chinese Level 1",
+  "course_folder": "BACHI101__Chinese_Level_1",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2535280,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Chinese Level 1 [BACHI101]"
+  ],
+  "years": {
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6a7c4db4d847e79e02d258da",
+      "filename": "2026-2027__Fall__CAT-1__A1__Vellore__02d258da.pdf",
+      "local_path": "papers/BACHI101__Chinese_Level_1/2026-2027__Fall__CAT-1__A1__Vellore__02d258da.pdf",
+      "subject_raw": "Chinese Level 1 [BACHI101]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 637985,
+      "sha256": "815e1f2e5ffdcf0f604c1227576a3d27b89fe993cb3a2fe926326a34c7ef619e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786531252124-4jla8wb76u2.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786531252124-4jla8wb76u2.jpg"
+    },
+    {
+      "_id": "6b0c3816832af995d079c837",
+      "filename": "2026-2027__Fall__CAT-2__A1__Vellore__d079c837.pdf",
+      "local_path": "papers/BACHI101__Chinese_Level_1/2026-2027__Fall__CAT-2__A1__Vellore__d079c837.pdf",
+      "subject_raw": "Chinese Level 1 [BACHI101]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1012529,
+      "sha256": "ef91a2d358e6a27ec8ba6b3bda40d732c503566f53911fe8a448f7b0e3ecae66",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795962589902-42vboa1bypz.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795962589902-42vboa1bypz.jpg"
+    },
+    {
+      "_id": "6b0fcbba38e8fd7050a81a81",
+      "filename": "2026-2027__Fall__FAT__A1__Vellore__50a81a81.pdf",
+      "local_path": "papers/BACHI101__Chinese_Level_1/2026-2027__Fall__FAT__A1__Vellore__50a81a81.pdf",
+      "subject_raw": "Chinese Level 1 [BACHI101]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 884766,
+      "sha256": "6ba9bc16363a162d3e22390dd563aa28d5708e1503d8fd1c3e16767735fca275",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796197306319-li06fr73bd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796197306319-li06fr73bd.jpg"
+    }
+  ]
+}

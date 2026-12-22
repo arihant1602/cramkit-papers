@@ -1,0 +1,122 @@
+{
+  "course_code": "BAEEE202",
+  "course_title": "Control Systems",
+  "course_folder": "BAEEE202__Control_Systems",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 1822198,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Control Systems [BAEEE202]"
+  ],
+  "years": {
+    "2026-2027": 5
+  },
+  "semesters": {
+    "Fall Semester": 5
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 3,
+    "A2": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6a7ad116a940561be8027ea4",
+      "filename": "2026-2027__Fall__CAT-1__A1__Vellore__e8027ea4.pdf",
+      "local_path": "papers/BAEEE202__Control_Systems/2026-2027__Fall__CAT-1__A1__Vellore__e8027ea4.pdf",
+      "subject_raw": "Control Systems [BAEEE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 146615,
+      "sha256": "747b9f12768534eb9a18cd4d61f06fb09b8c291fc2965184acc183a545536218",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786271543445-cjkzpnrilfq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786271543445-cjkzpnrilfq.jpg"
+    },
+    {
+      "_id": "6a78837b7178b0ccce59b1ed",
+      "filename": "2026-2027__Fall__CAT-1__A2__Vellore__ce59b1ed.pdf",
+      "local_path": "papers/BAEEE202__Control_Systems/2026-2027__Fall__CAT-1__A2__Vellore__ce59b1ed.pdf",
+      "subject_raw": "Control Systems [BAEEE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 668828,
+      "sha256": "30d1d8b6f4d1da1b4977dbff951f0feadbc0dea528b9ba9783cd1e76e2289831",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786282875060-2ku524vz082.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786282875060-2ku524vz082.jpg"
+    },
+    {
+      "_id": "6af3ffbc4e8fe03c5ac7b678",
+      "filename": "2026-2027__Fall__CAT-2__A1__Vellore__5ac7b678.pdf",
+      "local_path": "papers/BAEEE202__Control_Systems/2026-2027__Fall__CAT-2__A1__Vellore__5ac7b678.pdf",
+      "subject_raw": "Control Systems [BAEEE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 354813,
+      "sha256": "cd0dea0a5a02c813d91f9c905e5c4ce50bbd01265be64fba4a1eb93cb2b97528",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794315066366-6dpn7fy85hf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794315066366-6dpn7fy85hf.jpg"
+    },
+    {
+      "_id": "6abfe30ad0198dbe2958289a",
+      "filename": "2026-2027__Fall__CAT-2__A2__Vellore__2958289a.pdf",
+      "local_path": "papers/BAEEE202__Control_Systems/2026-2027__Fall__CAT-2__A2__Vellore__2958289a.pdf",
+      "subject_raw": "Control Systems [BAEEE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 336691,
+      "sha256": "705e508c81e985bed6c356e3bee1118c752c670a0c2196871bf6ed3dceffd416",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790960394134-dhtc0tvpna.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790960394134-dhtc0tvpna.jpg"
+    },
+    {
+      "_id": "6af627b0cc1ae177f12a1581",
+      "filename": "2026-2027__Fall__FAT__A1__Vellore__f12a1581.pdf",
+      "local_path": "papers/BAEEE202__Control_Systems/2026-2027__Fall__FAT__A1__Vellore__f12a1581.pdf",
+      "subject_raw": "Control Systems [BAEEE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 315251,
+      "sha256": "6fc968310d7ee493591cd3b3fb49a0b0e6ac24fbe73f88d9e7239f56a563f087",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794476022197-f7gwxfxc8y.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794476022197-f7gwxfxc8y.jpg"
+    }
+  ]
+}

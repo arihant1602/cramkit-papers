@@ -1,0 +1,47 @@
+{
+  "course_code": "BAECE339",
+  "course_title": "Fundamentals of Robotics and Automation",
+  "course_folder": "BAECE339__Fundamentals_of_Robotics_and_Automation",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 861069,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Fundamentals of Robotics and Automation [BAECE339]"
+  ],
+  "years": {
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "F1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "6a9173349e046bdb9cfc76d1",
+      "filename": "2026-2027__Fall__CAT-1__F1__Vellore__9cfc76d1.pdf",
+      "local_path": "papers/BAECE339__Fundamentals_of_Robotics_and_Automation/2026-2027__Fall__CAT-1__F1__Vellore__9cfc76d1.pdf",
+      "subject_raw": "Fundamentals of Robotics and Automation [BAECE339]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 861069,
+      "sha256": "d11de0ba0bb2b46270f1090d61b2754539ff9884e498b64d495d744201e3da10",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1787908630991-vpzkzuazd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1787908630991-vpzkzuazd.jpg"
+    }
+  ]
+}

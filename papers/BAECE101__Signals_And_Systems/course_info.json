@@ -1,0 +1,103 @@
+{
+  "course_code": "BAECE101",
+  "course_title": "Signals And Systems",
+  "course_folder": "BAECE101__Signals_And_Systems",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 3876754,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Signals And Systems [BAECE101]"
+  ],
+  "years": {
+    "2025-2026": 4
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 3,
+    "CAT-2": 1
+  },
+  "slots": {
+    "C1": 2,
+    "C2": 2
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "68a41e9e307df300326e4abf",
+      "filename": "2025-2026__Fall__CAT-1__C1__Vellore__326e4abf.pdf",
+      "local_path": "papers/BAECE101__Signals_And_Systems/2025-2026__Fall__CAT-1__C1__Vellore__326e4abf.pdf",
+      "subject_raw": "Signals And Systems [BAECE101]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 255476,
+      "sha256": "21edd5123f2167b9e8af3af016fb354af201f3deeb79e4b387ac44234a262802",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/fhdughf8jgvcku2qsc9h.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/fhdughf8jgvcku2qsc9h.jpg"
+    },
+    {
+      "_id": "68a4ee3442e11a187b8b9d94",
+      "filename": "2025-2026__Fall__CAT-1__C2__Vellore__7b8b9d94.pdf",
+      "local_path": "papers/BAECE101__Signals_And_Systems/2025-2026__Fall__CAT-1__C2__Vellore__7b8b9d94.pdf",
+      "subject_raw": "Signals And Systems [BAECE101]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 112826,
+      "sha256": "f7d1d283c936a98691b499b37c34c66bd55c4ede408ec84677cbb8a26067b047",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/i44zrvrfztjmbecqrfab.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/i44zrvrfztjmbecqrfab.jpg"
+    },
+    {
+      "_id": "68e10a98122335ec608f6a00",
+      "filename": "2025-2026__Fall__CAT-1__C2__Vellore_AK__608f6a00.pdf",
+      "local_path": "papers/BAECE101__Signals_And_Systems/2025-2026__Fall__CAT-1__C2__Vellore_AK__608f6a00.pdf",
+      "subject_raw": "Signals And Systems [BAECE101]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 2560067,
+      "sha256": "2fe77b411fa683ead640402dda0a07f44461fef90a70654ee27e7ef611723ee0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/jodhhmnlwznfbidhwtrm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/jodhhmnlwznfbidhwtrm.jpg"
+    },
+    {
+      "_id": "68e559f2d70265d4092557ca",
+      "filename": "2025-2026__Fall__CAT-2__C1__Vellore__092557ca.pdf",
+      "local_path": "papers/BAECE101__Signals_And_Systems/2025-2026__Fall__CAT-2__C1__Vellore__092557ca.pdf",
+      "subject_raw": "Signals And Systems [BAECE101]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 948385,
+      "sha256": "d6e110200494ab38bcb26edf7ef882154fcf0e460120ad440e90c124d1564f21",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759851733011-c143s544iyq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759851733011-c143s544iyq.jpg"
+    }
+  ]
+}

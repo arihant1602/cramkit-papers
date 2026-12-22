@@ -1,0 +1,85 @@
+{
+  "course_code": "BACSE432",
+  "course_title": "Reinforcement Learning",
+  "course_folder": "BACSE432__Reinforcement_Learning",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2326775,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Reinforcement Learning [BACSE432]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1
+  },
+  "slots": {
+    "F1": 1,
+    "F2": 2
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "699bdce7665222fde7ffe4a6",
+      "filename": "2025-2026__Winter__CAT-1__F1__Vellore__e7ffe4a6.pdf",
+      "local_path": "papers/BACSE432__Reinforcement_Learning/2025-2026__Winter__CAT-1__F1__Vellore__e7ffe4a6.pdf",
+      "subject_raw": "Reinforcement Learning [BACSE432]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 141571,
+      "sha256": "9220de4bbc47c474d6a1fa348632e16551fd63dba556b05a5d0148ac2b2fb132",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769924773077-8bw4t2dem3k.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769924773077-8bw4t2dem3k.jpg"
+    },
+    {
+      "_id": "69e5aa4fec963194386912c0",
+      "filename": "2025-2026__Winter__CAT-1__F2__Vellore__386912c0.pdf",
+      "local_path": "papers/BACSE432__Reinforcement_Learning/2025-2026__Winter__CAT-1__F2__Vellore__386912c0.pdf",
+      "subject_raw": "Reinforcement Learning [BACSE432]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 948988,
+      "sha256": "96b29538fa61e10d34d8d8eceb96faeb0cce8179f89638840af61dd5937fe124",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776622008105-t5d0sb0hfh.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776622008105-t5d0sb0hfh.jpg"
+    },
+    {
+      "_id": "69e5aa3dec963194386912b2",
+      "filename": "2025-2026__Winter__CAT-2__F2__Vellore__386912b2.pdf",
+      "local_path": "papers/BACSE432__Reinforcement_Learning/2025-2026__Winter__CAT-2__F2__Vellore__386912b2.pdf",
+      "subject_raw": "Reinforcement Learning [BACSE432]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1236216,
+      "sha256": "ac3757baf9a190928ced74e1bcd48d3fc4f73d2e11d8c5085b318097b6422f39",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776622387470-2p0syuehnks.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776622387470-2p0syuehnks.jpg"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "course_code": "BAPHY103",
+  "course_title": "Physics and Mechanics For Engineers",
+  "course_folder": "BAPHY103__Physics_and_Mechanics_For_Engineers",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 2445897,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Physics and Mechanics For Engineers [BAPHY103]"
+  ],
+  "years": {
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "E1": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "69fb2032cc300b0e469f4b47",
+      "filename": "2025-2026__Winter__CAT-2__E1__Vellore__469f4b47.pdf",
+      "local_path": "papers/BAPHY103__Physics_and_Mechanics_For_Engineers/2025-2026__Winter__CAT-2__E1__Vellore__469f4b47.pdf",
+      "subject_raw": "Physics and Mechanics For Engineers [BAPHY103]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1037631,
+      "sha256": "1ac0047824ae741f792c04974183e8752c735d8151b71e1964586c832fe5efd2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777921708290-03xso5o93z5x.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777921708290-03xso5o93z5x.jpg"
+    },
+    {
+      "_id": "69fb209892fafe5eec9975b6",
+      "filename": "2025-2026__Winter__FAT__E1__Vellore__ec9975b6.pdf",
+      "local_path": "papers/BAPHY103__Physics_and_Mechanics_For_Engineers/2025-2026__Winter__FAT__E1__Vellore__ec9975b6.pdf",
+      "subject_raw": "Physics and Mechanics For Engineers [BAPHY103]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1408266,
+      "sha256": "bd6b89e1cff8647cff180f602a722ed8d5255922c18ea62dc0a94c460bdf998a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777997803827-cvl6pu27ah.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777997803827-cvl6pu27ah.jpg"
+    }
+  ]
+}

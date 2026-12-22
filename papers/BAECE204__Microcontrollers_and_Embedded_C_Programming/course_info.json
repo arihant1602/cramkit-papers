@@ -1,0 +1,122 @@
+{
+  "course_code": "BAECE204",
+  "course_title": "Microcontrollers and Embedded C Programming",
+  "course_folder": "BAECE204__Microcontrollers_and_Embedded_C_Programming",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 1369632,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Microcontrollers and Embedded C Programming [BAECE204]"
+  ],
+  "years": {
+    "2026-2027": 5
+  },
+  "semesters": {
+    "Fall Semester": 5
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 3
+  },
+  "slots": {
+    "D1": 2,
+    "D2": 2,
+    "F2": 1
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6a9172b87fcff90b65906aa8",
+      "filename": "2026-2027__Fall__CAT-1__D1__Vellore__65906aa8.pdf",
+      "local_path": "papers/BAECE204__Microcontrollers_and_Embedded_C_Programming/2026-2027__Fall__CAT-1__D1__Vellore__65906aa8.pdf",
+      "subject_raw": "Microcontrollers and Embedded C Programming [BAECE204]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 675807,
+      "sha256": "68b806e95bf7a29b7703d0c473a550c4e11fba38593237c630b9e8c9df89c516",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1787908589532-tg6wd5dxawf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1787908589532-tg6wd5dxawf.jpg"
+    },
+    {
+      "_id": "6b01ae4c240481458f686409",
+      "filename": "2026-2027__Fall__CAT-1__D2__Vellore__8f686409.pdf",
+      "local_path": "papers/BAECE204__Microcontrollers_and_Embedded_C_Programming/2026-2027__Fall__CAT-1__D2__Vellore__8f686409.pdf",
+      "subject_raw": "Microcontrollers and Embedded C Programming [BAECE204]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 196177,
+      "sha256": "99659f66a76143582a73d584edbc58c48559bbc2fc47468a44d8bdc1f08e23e1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795097624767-9koyc5s89lq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795097624767-9koyc5s89lq.jpg"
+    },
+    {
+      "_id": "6b01af3a240481458f68698e",
+      "filename": "2026-2027__Fall__CAT-2__D1__Vellore__8f68698e.pdf",
+      "local_path": "papers/BAECE204__Microcontrollers_and_Embedded_C_Programming/2026-2027__Fall__CAT-2__D1__Vellore__8f68698e.pdf",
+      "subject_raw": "Microcontrollers and Embedded C Programming [BAECE204]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 119258,
+      "sha256": "6246ebff4717c2501ba721d3e2dc653ebb3f529302b41be4759099b11d8e79a3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795098684393-qaxq6pbkay.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795098684393-qaxq6pbkay.jpg"
+    },
+    {
+      "_id": "6b01ae6e240481458f6864fe",
+      "filename": "2026-2027__Fall__CAT-2__D2__Vellore__8f6864fe.pdf",
+      "local_path": "papers/BAECE204__Microcontrollers_and_Embedded_C_Programming/2026-2027__Fall__CAT-2__D2__Vellore__8f6864fe.pdf",
+      "subject_raw": "Microcontrollers and Embedded C Programming [BAECE204]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 141831,
+      "sha256": "f99b8471373c51f3e1c292c2507c251aa912eb3caa50b89f6e463b04d021bd2e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795097640822-xj24d2pwqj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795097640822-xj24d2pwqj.jpg"
+    },
+    {
+      "_id": "6b0e8acb3a82d1cd19c0b515",
+      "filename": "2026-2027__Fall__CAT-2__F2__Vellore__19c0b515.pdf",
+      "local_path": "papers/BAECE204__Microcontrollers_and_Embedded_C_Programming/2026-2027__Fall__CAT-2__F2__Vellore__19c0b515.pdf",
+      "subject_raw": "Microcontrollers and Embedded C Programming [BAECE204]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 236559,
+      "sha256": "33ba64cb462d24c3ab8a98e228644c79cafb200f345b6e28c5689d0ccd504e66",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795704629625-itzr9evd5ui.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795704629625-itzr9evd5ui.jpg"
+    }
+  ]
+}

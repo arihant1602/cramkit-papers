@@ -1,0 +1,89 @@
+{
+  "course_code": "BCLE215L",
+  "course_title": "Waste Management",
+  "course_folder": "BCLE215L__Waste_Management",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 833123,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Waste Management [BCLE215L]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 2,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 1,
+    "D2": 1,
+    "E1": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68e9cae3fa68cf32f7d20c00",
+      "filename": "2024-2025__Fall__CAT-1__D2__Vellore__f7d20c00.pdf",
+      "local_path": "papers/BCLE215L__Waste_Management/2024-2025__Fall__CAT-1__D2__Vellore__f7d20c00.pdf",
+      "subject_raw": "Waste Management [BCLE215L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 438439,
+      "sha256": "b8e4fa44a6bc90e4cfd16015d528b842dc9865117377c1f079a5c5b6ff6f25ec",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760113238742-9zo3am56gb5.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760113238742-9zo3am56gb5.jpg"
+    },
+    {
+      "_id": "6891c4a2f6766a56a03f5c5b",
+      "filename": "2024-2025__Fall__CAT-2__E1__Vellore__a03f5c5b.pdf",
+      "local_path": "papers/BCLE215L__Waste_Management/2024-2025__Fall__CAT-2__E1__Vellore__a03f5c5b.pdf",
+      "subject_raw": "Waste Management [BCLE215L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 284422,
+      "sha256": "5ac0c5f8a47ebc19cddc1992b61fbbd8df6d5dbcbcd31cf6c733d4a8b8a828a2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/dmjqyrl1zirlaf99ymrh.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/dmjqyrl1zirlaf99ymrh.jpg"
+    },
+    {
+      "_id": "6891d63cf6766a56a03f5f34",
+      "filename": "2025-2026__Winter__FAT__C1__Vellore__a03f5f34.pdf",
+      "local_path": "papers/BCLE215L__Waste_Management/2025-2026__Winter__FAT__C1__Vellore__a03f5f34.pdf",
+      "subject_raw": "Waste Management [BCLE215L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 110262,
+      "sha256": "743f706b0a5ff9c22007744f93bcfd0b5e66d0b506d71cea108d58dbd24531d5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/tnpsg34u6szt9fa8ipcl.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/tnpsg34u6szt9fa8ipcl.jpg"
+    }
+  ]
+}

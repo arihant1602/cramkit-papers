@@ -1,0 +1,85 @@
+{
+  "course_code": "BAEVD101",
+  "course_title": "Electronic Devices",
+  "course_folder": "BAEVD101__Electronic_Devices",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 5019201,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Electronic Devices [BAEVD101]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2
+  },
+  "slots": {
+    "A2": 2,
+    "G2": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6979fbf2724632db4656f14a",
+      "filename": "2025-2026__Winter__CAT-1__A2__Vellore__4656f14a.pdf",
+      "local_path": "papers/BAEVD101__Electronic_Devices/2025-2026__Winter__CAT-1__A2__Vellore__4656f14a.pdf",
+      "subject_raw": "Electronic Devices [BAEVD101]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4114635,
+      "sha256": "4b9e0982b2c7a2679ea0985c5503613782464a0d4e83760723d172a398287e11",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769585357411-51ove5lq0e.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769585357411-51ove5lq0e.jpg"
+    },
+    {
+      "_id": "69ceab04888958e38ff08f42",
+      "filename": "2025-2026__Winter__CAT-2__A2__Vellore__8ff08f42.pdf",
+      "local_path": "papers/BAEVD101__Electronic_Devices/2025-2026__Winter__CAT-2__A2__Vellore__8ff08f42.pdf",
+      "subject_raw": "Electronic Devices [BAEVD101]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 413563,
+      "sha256": "d73d82d06ee3d08aa27a16ef0345bee563865a3c8e794a154d5b7e33bdddc5d7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774337765147-hvl0iwd6ska.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774337765147-hvl0iwd6ska.jpg"
+    },
+    {
+      "_id": "69cebb73c61d091491bf9538",
+      "filename": "2025-2026__Winter__CAT-2__G2__Vellore__91bf9538.pdf",
+      "local_path": "papers/BAEVD101__Electronic_Devices/2025-2026__Winter__CAT-2__G2__Vellore__91bf9538.pdf",
+      "subject_raw": "Electronic Devices [BAEVD101]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 491003,
+      "sha256": "261adf5c3c864bef78f99224a99ef69afc920c17ef1f0bab4198521a37c90f35",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774337588678-uiv0kpy6f7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774337588678-uiv0kpy6f7.jpg"
+    }
+  ]
+}

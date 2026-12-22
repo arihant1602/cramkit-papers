@@ -1,0 +1,85 @@
+{
+  "course_code": "BACSE324",
+  "course_title": "Embedded Systems Architecture",
+  "course_folder": "BACSE324__Embedded_Systems_Architecture",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 4921613,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Embedded Systems Architecture [BACSE324]"
+  ],
+  "years": {
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "E1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6a7d62a063ea425634e61a25",
+      "filename": "2026-2027__Fall__CAT-1__E1__Vellore__34e61a25.pdf",
+      "local_path": "papers/BACSE324__Embedded_Systems_Architecture/2026-2027__Fall__CAT-1__E1__Vellore__34e61a25.pdf",
+      "subject_raw": "Embedded Systems Architecture [BACSE324]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2671322,
+      "sha256": "6a31b7b221ca4620ec1272316564115c9523babf7a202e029332c35167f9b661",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786602144140-gpl6vja57gg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786602144140-gpl6vja57gg.jpg"
+    },
+    {
+      "_id": "6b03f5df28ce03e3b68aa491",
+      "filename": "2026-2027__Fall__CAT-2__E1__Vellore__b68aa491.pdf",
+      "local_path": "papers/BACSE324__Embedded_Systems_Architecture/2026-2027__Fall__CAT-2__E1__Vellore__b68aa491.pdf",
+      "subject_raw": "Embedded Systems Architecture [BACSE324]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 342079,
+      "sha256": "95078be7048b9b431b7e931423d04a42f7a35569b8c81206ff851b382ceddcbf",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795421662962-z53f3z5xmzr.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795421662962-z53f3z5xmzr.jpg"
+    },
+    {
+      "_id": "6b03f5f817fd1da7ef2e0300",
+      "filename": "2026-2027__Fall__FAT__E1__Vellore__ef2e0300.pdf",
+      "local_path": "papers/BACSE324__Embedded_Systems_Architecture/2026-2027__Fall__FAT__E1__Vellore__ef2e0300.pdf",
+      "subject_raw": "Embedded Systems Architecture [BACSE324]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1908212,
+      "sha256": "ccc2143a80a8f63ba8ca01f1a173bfc43e09beef998ad905aabfb7f181456d91",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795421688027-wrrp6an24h.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795421688027-wrrp6an24h.jpg"
+    }
+  ]
+}

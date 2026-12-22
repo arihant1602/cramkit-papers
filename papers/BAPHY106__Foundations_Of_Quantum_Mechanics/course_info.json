@@ -1,0 +1,87 @@
+{
+  "course_code": "BAPHY106",
+  "course_title": "Foundations Of Quantum Mechanics",
+  "course_folder": "BAPHY106__Foundations_Of_Quantum_Mechanics",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 4157758,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Foundations Of Quantum Mechanics [BAPHY106]"
+  ],
+  "years": {
+    "2025-2026": 2,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "D1": 2,
+    "D2": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68a5a7ac6c96d7226b01843f",
+      "filename": "2025-2026__Fall__CAT-1__D1__Vellore__6b01843f.pdf",
+      "local_path": "papers/BAPHY106__Foundations_Of_Quantum_Mechanics/2025-2026__Fall__CAT-1__D1__Vellore__6b01843f.pdf",
+      "subject_raw": "Foundations Of Quantum Mechanics [BAPHY106]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3511726,
+      "sha256": "3fa44e785ab34f75bbbd7c279f9b8a31648095965adfb867c16ee9d9cc24dd31",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/oai3uirtfbo95xkbmqfy.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/oai3uirtfbo95xkbmqfy.jpg"
+    },
+    {
+      "_id": "6928d6c8fb38d55847aa9983",
+      "filename": "2025-2026__Fall__FAT__D1__Vellore__47aa9983.pdf",
+      "local_path": "papers/BAPHY106__Foundations_Of_Quantum_Mechanics/2025-2026__Fall__FAT__D1__Vellore__47aa9983.pdf",
+      "subject_raw": "Foundations Of Quantum Mechanics [BAPHY106]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 457896,
+      "sha256": "a87ef788ce8b693960fde3d0adfb21f50374bf3b8fe67066e4d4cfccf9d4943f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764283997544-aml2ik3zpms.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764283997544-aml2ik3zpms.jpg"
+    },
+    {
+      "_id": "6abfd1488263ee88a059fa66",
+      "filename": "2026-2027__Fall__CAT-2__D2__Vellore__a059fa66.pdf",
+      "local_path": "papers/BAPHY106__Foundations_Of_Quantum_Mechanics/2026-2027__Fall__CAT-2__D2__Vellore__a059fa66.pdf",
+      "subject_raw": "Foundations Of Quantum Mechanics [BAPHY106]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 188136,
+      "sha256": "751691c52b02544d8d4f9abaa8544640fb9bfb530ce0848a9dbd446f38732d93",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790762525917-wkaf40rt9h.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790762525917-wkaf40rt9h.jpg"
+    }
+  ]
+}

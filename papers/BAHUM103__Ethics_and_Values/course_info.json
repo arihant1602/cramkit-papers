@@ -1,0 +1,104 @@
+{
+  "course_code": "BAHUM103",
+  "course_title": "Ethics and Values",
+  "course_folder": "BAHUM103__Ethics_and_Values",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 3404995,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Ethics and Values [BAHUM103]"
+  ],
+  "years": {
+    "2026-2027": 4
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 1,
+    "F1": 3
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6a8a855ba3bd3ef3a358d528",
+      "filename": "2026-2027__Fall__CAT-1__B1__Vellore__a358d528.pdf",
+      "local_path": "papers/BAHUM103__Ethics_and_Values/2026-2027__Fall__CAT-1__B1__Vellore__a358d528.pdf",
+      "subject_raw": "Ethics and Values [BAHUM103]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1704255,
+      "sha256": "4da0c54b61ca8973c01a5d63631a345346e72d675a6ba581633b69765bffc4d2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1787410826658-o3l4ryexu2.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1787410826658-o3l4ryexu2.jpg"
+    },
+    {
+      "_id": "6b1443abd7810b8d818dfc7d",
+      "filename": "2026-2027__Fall__CAT-1__F1__Vellore__818dfc7d.pdf",
+      "local_path": "papers/BAHUM103__Ethics_and_Values/2026-2027__Fall__CAT-1__F1__Vellore__818dfc7d.pdf",
+      "subject_raw": "Ethics and Values [BAHUM103]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 696290,
+      "sha256": "c2761fa02140ab1be9084c702407d0de0ee20fd0018fe0915a8dbc8b1750ce80",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796490155150-ondj7av05q8.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796490155150-ondj7av05q8.jpg"
+    },
+    {
+      "_id": "6b1443bdd5087f4b6b95b867",
+      "filename": "2026-2027__Fall__CAT-2__F1__Vellore__6b95b867.pdf",
+      "local_path": "papers/BAHUM103__Ethics_and_Values/2026-2027__Fall__CAT-2__F1__Vellore__6b95b867.pdf",
+      "subject_raw": "Ethics and Values [BAHUM103]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 760486,
+      "sha256": "e98e7703b3c2fac869678a3f80f48ddc6976aaeb503e0a27fb1656ed8931dafb",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796490173426-1i8ou78j67x.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796490173426-1i8ou78j67x.jpg"
+    },
+    {
+      "_id": "6b1441a2d7810b8d818dfc21",
+      "filename": "2026-2027__Fall__FAT__F1__Vellore__818dfc21.pdf",
+      "local_path": "papers/BAHUM103__Ethics_and_Values/2026-2027__Fall__FAT__F1__Vellore__818dfc21.pdf",
+      "subject_raw": "Ethics and Values [BAHUM103]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 243964,
+      "sha256": "6775c81eb43dcd144b598e4f7e48ee8cdc9c9b41343758cc1707dae105393985",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796489634450-w2pelmftq5.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796489634450-w2pelmftq5.jpg"
+    }
+  ]
+}

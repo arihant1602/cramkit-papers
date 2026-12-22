@@ -1,0 +1,85 @@
+{
+  "course_code": "BACHE102",
+  "course_title": "Chemical Process Calculations",
+  "course_folder": "BACHE102__Chemical_Process_Calculations",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1761921,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Chemical Process Calculations [BACHE102]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1
+  },
+  "slots": {
+    "A1": 2,
+    "A2": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69789bd36693e647bd028f6e",
+      "filename": "2025-2026__Winter__CAT-1__A1__Vellore__bd028f6e.pdf",
+      "local_path": "papers/BACHE102__Chemical_Process_Calculations/2025-2026__Winter__CAT-1__A1__Vellore__bd028f6e.pdf",
+      "subject_raw": "Chemical Process Calculations [BACHE102]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 785237,
+      "sha256": "78472e3db4f7c11b68f579bc6ae56cc054040e425b8cb8f8726a587806fa6959",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769498901683-3grl9gbpjce.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769498901683-3grl9gbpjce.jpg"
+    },
+    {
+      "_id": "6978e1302f5b60c19692eeaa",
+      "filename": "2025-2026__Winter__CAT-1__A2__Vellore__9692eeaa.pdf",
+      "local_path": "papers/BACHE102__Chemical_Process_Calculations/2025-2026__Winter__CAT-1__A2__Vellore__9692eeaa.pdf",
+      "subject_raw": "Chemical Process Calculations [BACHE102]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 262152,
+      "sha256": "f71a6450a4073249adde162b7b0a536955cafed56c6c1b9cc0f7e81155e9792d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769514976816-7uu4owbzcyw.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769514976816-7uu4owbzcyw.jpg"
+    },
+    {
+      "_id": "69cead4a888958e38ff09005",
+      "filename": "2025-2026__Winter__CAT-2__A1__Vellore__8ff09005.pdf",
+      "local_path": "papers/BACHE102__Chemical_Process_Calculations/2025-2026__Winter__CAT-2__A1__Vellore__8ff09005.pdf",
+      "subject_raw": "Chemical Process Calculations [BACHE102]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 714532,
+      "sha256": "9ecdaea09b84e0e06de4017b978b5f634a05afb8229fca0cf7a3f5a975c21e0b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774630596261-70ckwxj4e76.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774630596261-70ckwxj4e76.jpg"
+    }
+  ]
+}

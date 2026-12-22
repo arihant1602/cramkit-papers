@@ -1,0 +1,104 @@
+{
+  "course_code": "BCHE406L",
+  "course_title": "AI in Chemical Engineering",
+  "course_folder": "BCHE406L__AI_in_Chemical_Engineering",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 1525514,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "AI in Chemical Engineering  [BCHE406L]",
+    "AI in Chemical Engineering [BCHE406L]"
+  ],
+  "years": {
+    "2025-2026": 4
+  },
+  "semesters": {
+    "Winter Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "G2": 4
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6a0383236d0c899a009ec415",
+      "filename": "2025-2026__Winter__CAT-1__G2__Vellore__009ec415.pdf",
+      "local_path": "papers/BCHE406L__AI_in_Chemical_Engineering/2025-2026__Winter__CAT-1__G2__Vellore__009ec415.pdf",
+      "subject_raw": "AI in Chemical Engineering  [BCHE406L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 212793,
+      "sha256": "7c7d8cdb15d6794ee6360f54bcd79f1dde20e373e739ff5ab316b59d4d1c81ec",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778167127578-ittonmgsnuq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778167127578-ittonmgsnuq.jpg"
+    },
+    {
+      "_id": "69cea7cd031b7f48720dfab1",
+      "filename": "2025-2026__Winter__CAT-2__G2__Vellore__720dfab1.pdf",
+      "local_path": "papers/BCHE406L__AI_in_Chemical_Engineering/2025-2026__Winter__CAT-2__G2__Vellore__720dfab1.pdf",
+      "subject_raw": "AI in Chemical Engineering  [BCHE406L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 512366,
+      "sha256": "d1c34ad00943e8c63cf32c0d5cab4dd712a9a898f1e10942be7062c0e8a0b069",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774245333072-qzo66jazkf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774245333072-qzo66jazkf.jpg"
+    },
+    {
+      "_id": "6af2a7bbabfc1d362f348040",
+      "filename": "2025-2026__Winter__FAT__G2__Vellore__2f348040.pdf",
+      "local_path": "papers/BCHE406L__AI_in_Chemical_Engineering/2025-2026__Winter__FAT__G2__Vellore__2f348040.pdf",
+      "subject_raw": "AI in Chemical Engineering  [BCHE406L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 575245,
+      "sha256": "1d315e9d3ef100e237a45080aba135ec30e180d9977c0cc8c1318276228d1c17",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791294862813-vqqu9psbxno.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791294862813-vqqu9psbxno.jpg"
+    },
+    {
+      "_id": "69a66cc3e8f92b4dcfad6d74",
+      "filename": "2025-2026__Winter__CAT-1__G2__Vellore__cfad6d74.pdf",
+      "local_path": "papers/BCHE406L__AI_in_Chemical_Engineering/2025-2026__Winter__CAT-1__G2__Vellore__cfad6d74.pdf",
+      "subject_raw": "AI in Chemical Engineering [BCHE406L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 225110,
+      "sha256": "f9b4a19d1dce4e27e6fa1392562497b58dc9902564eecf8a95dd20ff1a560df8",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1772347311215-fnb9xxklfvp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1772347311215-fnb9xxklfvp.jpg"
+    }
+  ]
+}

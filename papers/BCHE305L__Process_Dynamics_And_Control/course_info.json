@@ -1,0 +1,141 @@
+{
+  "course_code": "BCHE305L",
+  "course_title": "Process Dynamics And Control",
+  "course_folder": "BCHE305L__Process_Dynamics_And_Control",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 4227879,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Process Dynamics And Control [BCHE305L]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 6
+  },
+  "exams": {
+    "CAT-2": 3,
+    "FAT": 3
+  },
+  "slots": {
+    "B1": 3,
+    "D1": 2,
+    "D2": 1
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "6928512e93c3560890f8f365",
+      "filename": "2024-2025__Fall__CAT-2__B1__Vellore_AK__90f8f365.pdf",
+      "local_path": "papers/BCHE305L__Process_Dynamics_And_Control/2024-2025__Fall__CAT-2__B1__Vellore_AK__90f8f365.pdf",
+      "subject_raw": "Process Dynamics And Control [BCHE305L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 1271836,
+      "sha256": "9ec2d0e1de10f119d00071013a95ccc108db7a04d27ca947a19abef8f27d606d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764249859265-l38s951o3m.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764249859265-l38s951o3m.jpg"
+    },
+    {
+      "_id": "69275920597947bc54f75ae3",
+      "filename": "2024-2025__Fall__FAT__B1__Vellore__54f75ae3.pdf",
+      "local_path": "papers/BCHE305L__Process_Dynamics_And_Control/2024-2025__Fall__FAT__B1__Vellore__54f75ae3.pdf",
+      "subject_raw": "Process Dynamics And Control [BCHE305L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 194656,
+      "sha256": "a4fe5d27b9a93aacfaeb733e38aa8532ed29ddf6b0a43d6304f42f878ca3d422",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764186213672-vf2njljxkh.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764186213672-vf2njljxkh.jpg"
+    },
+    {
+      "_id": "692766938e8929308efbb4a4",
+      "filename": "2024-2025__Fall__FAT__B1__Vellore__8efbb4a4.pdf",
+      "local_path": "papers/BCHE305L__Process_Dynamics_And_Control/2024-2025__Fall__FAT__B1__Vellore__8efbb4a4.pdf",
+      "subject_raw": "Process Dynamics And Control [BCHE305L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 194917,
+      "sha256": "4f3a6f11fd07d402cad86f1fdd742ca7b23c7ecc0f561557ae30526ed8059e9d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764189735409-g0wiejxek4d.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764189735409-g0wiejxek4d.jpg"
+    },
+    {
+      "_id": "6929b100e0cfcd7c1b78de35",
+      "filename": "2025-2026__Fall__CAT-2__D1__Vellore__1b78de35.pdf",
+      "local_path": "papers/BCHE305L__Process_Dynamics_And_Control/2025-2026__Fall__CAT-2__D1__Vellore__1b78de35.pdf",
+      "subject_raw": "Process Dynamics And Control [BCHE305L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 740703,
+      "sha256": "87030822bfeb64d44bd7d37c13cf405cb5e56cc62098e3e5634a569298d40cf0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764338399331-fo0bmfrhdmb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764338399331-fo0bmfrhdmb.jpg"
+    },
+    {
+      "_id": "699f78f863a8ceb32ea6bfa2",
+      "filename": "2025-2026__Fall__CAT-2__D2__Vellore__2ea6bfa2.pdf",
+      "local_path": "papers/BCHE305L__Process_Dynamics_And_Control/2025-2026__Fall__CAT-2__D2__Vellore__2ea6bfa2.pdf",
+      "subject_raw": "Process Dynamics And Control [BCHE305L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 942712,
+      "sha256": "2756c973c9b402618fbf5f6fb20d5e8bee31719576f2ba23309e45bea4597d35",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764338412801-x68f3975yxg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764338412801-x68f3975yxg.jpg"
+    },
+    {
+      "_id": "6929b02ac46028a1ea82b7be",
+      "filename": "2025-2026__Fall__FAT__D1__Vellore__ea82b7be.pdf",
+      "local_path": "papers/BCHE305L__Process_Dynamics_And_Control/2025-2026__Fall__FAT__D1__Vellore__ea82b7be.pdf",
+      "subject_raw": "Process Dynamics And Control [BCHE305L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 883055,
+      "sha256": "478473a00556a753d738eeb796fc839a0b2546ac014b9225ff21690891c49e09",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764338373680-g0lr7itce4j.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764338373680-g0lr7itce4j.jpg"
+    }
+  ]
+}

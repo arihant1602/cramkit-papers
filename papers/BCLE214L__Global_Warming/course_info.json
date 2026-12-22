@@ -1,0 +1,126 @@
+{
+  "course_code": "BCLE214L",
+  "course_title": "Global Warming",
+  "course_folder": "BCLE214L__Global_Warming",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 1289433,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Global Warming [BCLE214L]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "A1": 1,
+    "D1": 2,
+    "D2": 1,
+    "F2": 1
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6891d4b0f6766a56a03f5ef0",
+      "filename": "2024-2025__Fall__CAT-1__A1__Vellore__a03f5ef0.pdf",
+      "local_path": "papers/BCLE214L__Global_Warming/2024-2025__Fall__CAT-1__A1__Vellore__a03f5ef0.pdf",
+      "subject_raw": "Global Warming [BCLE214L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 135286,
+      "sha256": "61ad5cfb078e9ed43985f6b84f0ae666374653c57bafb6782c1603f0f734715d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/j9l2yalt9ktnnoyw1viv.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/j9l2yalt9ktnnoyw1viv.jpg"
+    },
+    {
+      "_id": "6891d23cf6766a56a03f5e7e",
+      "filename": "2024-2025__Winter__CAT-1__D2__Vellore__a03f5e7e.pdf",
+      "local_path": "papers/BCLE214L__Global_Warming/2024-2025__Winter__CAT-1__D2__Vellore__a03f5e7e.pdf",
+      "subject_raw": "Global Warming [BCLE214L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 467230,
+      "sha256": "6fdd397f54a06460953fefbb03ce970fc07621c3b9912e507903535e5ebab086",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/jhodbqfwp6mnahldjebc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/jhodbqfwp6mnahldjebc.jpg"
+    },
+    {
+      "_id": "68e75db76dd66230ca71535f",
+      "filename": "2024-2025__Winter__CAT-2__D1__Vellore__ca71535f.pdf",
+      "local_path": "papers/BCLE214L__Global_Warming/2024-2025__Winter__CAT-2__D1__Vellore__ca71535f.pdf",
+      "subject_raw": "Global Warming [BCLE214L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 324005,
+      "sha256": "edf7cd69c72037318cd887bc4d1571372e21a944c0759afec37a9db7b08b40e7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759942785383-xoqxygk8zip.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759942785383-xoqxygk8zip.jpg"
+    },
+    {
+      "_id": "6891d67ff6766a56a03f5f40",
+      "filename": "2025-2026__Winter__FAT__D1__Vellore__a03f5f40.pdf",
+      "local_path": "papers/BCLE214L__Global_Warming/2025-2026__Winter__FAT__D1__Vellore__a03f5f40.pdf",
+      "subject_raw": "Global Warming [BCLE214L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 149928,
+      "sha256": "916339b6c0b9dca98e947f0794a202f149a5d3f18a05458a3920c0fdc195ce62",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/s4hqktmn9babrpbbrtmt.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/s4hqktmn9babrpbbrtmt.jpg"
+    },
+    {
+      "_id": "6a038c840da635a4b7463369",
+      "filename": "2025-2026__Winter__FAT__F2__Vellore__b7463369.pdf",
+      "local_path": "papers/BCLE214L__Global_Warming/2025-2026__Winter__FAT__F2__Vellore__b7463369.pdf",
+      "subject_raw": "Global Warming [BCLE214L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 212984,
+      "sha256": "4838468eb0505960c3a3fc55aa03622ad62abfa11457c5a84be837584e8024ba",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778261337028-q3qb8mzup9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778261337028-q3qb8mzup9.jpg"
+    }
+  ]
+}

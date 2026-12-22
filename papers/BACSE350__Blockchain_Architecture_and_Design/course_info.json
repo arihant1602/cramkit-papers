@@ -1,0 +1,47 @@
+{
+  "course_code": "BACSE350",
+  "course_title": "Blockchain Architecture and Design",
+  "course_folder": "BACSE350__Blockchain_Architecture_and_Design",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 1587039,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Blockchain Architecture and Design [BACSE350]"
+  ],
+  "years": {
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "C1": 1
+  },
+  "campuses": {
+    "Chennai": 1
+  },
+  "papers": [
+    {
+      "_id": "6abaf1881bdb2acc1f347c07",
+      "filename": "2026-2027__Fall__CAT-1__C1__Chennai__1f347c07.pdf",
+      "local_path": "papers/BACSE350__Blockchain_Architecture_and_Design/2026-2027__Fall__CAT-1__C1__Chennai__1f347c07.pdf",
+      "subject_raw": "Blockchain Architecture and Design [BACSE350]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Chennai",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1587039,
+      "sha256": "581d18c5f505bb56ba9b4985c7417cc0012aa338cc7e8971437605571609db13",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790398938999-e465tbd3gwf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790398938999-e465tbd3gwf.jpg"
+    }
+  ]
+}

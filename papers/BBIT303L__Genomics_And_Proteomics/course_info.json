@@ -1,0 +1,67 @@
+{
+  "course_code": "BBIT303L",
+  "course_title": "Genomics And Proteomics",
+  "course_folder": "BBIT303L__Genomics_And_Proteomics",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 281789,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Genomics And Proteomics [BBIT303L]"
+  ],
+  "years": {
+    "2023-2024": 1,
+    "2024-2025": 1
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "FAT": 2
+  },
+  "slots": {
+    "D1": 1,
+    "D2": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6891caecf6766a56a03f5d4b",
+      "filename": "2023-2024__Fall__FAT__D1__Vellore__a03f5d4b.pdf",
+      "local_path": "papers/BBIT303L__Genomics_And_Proteomics/2023-2024__Fall__FAT__D1__Vellore__a03f5d4b.pdf",
+      "subject_raw": "Genomics And Proteomics [BBIT303L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 152360,
+      "sha256": "47a4924523bb5492aac61a5e1332150e81b62c9394c2963755edaecadd81b184",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/funz6clhmcc2r39kluwv.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/funz6clhmcc2r39kluwv.jpg"
+    },
+    {
+      "_id": "6891cb2af6766a56a03f5d54",
+      "filename": "2024-2025__Fall__FAT__D2__Vellore__a03f5d54.pdf",
+      "local_path": "papers/BBIT303L__Genomics_And_Proteomics/2024-2025__Fall__FAT__D2__Vellore__a03f5d54.pdf",
+      "subject_raw": "Genomics And Proteomics [BBIT303L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 129429,
+      "sha256": "6ebc01932530b3f59d82944266ab7f7754ff4a91ccad39fd078e795b8e5c4b47",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/posgehcfpbqweq1qr0eu.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/posgehcfpbqweq1qr0eu.jpg"
+    }
+  ]
+}

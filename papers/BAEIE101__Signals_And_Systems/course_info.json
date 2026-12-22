@@ -1,0 +1,47 @@
+{
+  "course_code": "BAEIE101",
+  "course_title": "Signals And Systems",
+  "course_folder": "BAEIE101__Signals_And_Systems",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 380392,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Signals And Systems [BAEIE101]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "C1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "699b51fd6ab160d4d028e8fc",
+      "filename": "2025-2026__Winter__CAT-1__C1__Vellore__d028e8fc.pdf",
+      "local_path": "papers/BAEIE101__Signals_And_Systems/2025-2026__Winter__CAT-1__C1__Vellore__d028e8fc.pdf",
+      "subject_raw": "Signals And Systems [BAEIE101]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 380392,
+      "sha256": "169878853b1b534ed4a75e52c4ede06048544cb5bdcad92fb38295229bab77a0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769672136627-gjfhrpqrd0i.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769672136627-gjfhrpqrd0i.jpg"
+    }
+  ]
+}

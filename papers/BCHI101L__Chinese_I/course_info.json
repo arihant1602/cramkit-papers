@@ -1,0 +1,47 @@
+{
+  "course_code": "BCHI101L",
+  "course_title": "Chinese I",
+  "course_folder": "BCHI101L__Chinese_I",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 156109,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Chinese I [BCHI101L]"
+  ],
+  "years": {
+    "2024-2025": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "F1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "6a7c52a0d95eb6fe9a3986d7",
+      "filename": "2024-2025__Winter__FAT__F1__Vellore__9a3986d7.pdf",
+      "local_path": "papers/BCHI101L__Chinese_I/2024-2025__Winter__FAT__F1__Vellore__9a3986d7.pdf",
+      "subject_raw": "Chinese I [BCHI101L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 156109,
+      "sha256": "3aff39f230bb153f68f54407423e8ca73ae7ff77b79ffef8e491f5854f8279c4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786346302788-oorkxn5l6d8.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786346302788-oorkxn5l6d8.jpg"
+    }
+  ]
+}

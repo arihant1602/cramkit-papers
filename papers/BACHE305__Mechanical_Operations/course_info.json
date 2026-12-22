@@ -1,0 +1,122 @@
+{
+  "course_code": "BACHE305",
+  "course_title": "Mechanical Operations",
+  "course_folder": "BACHE305__Mechanical_Operations",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 3675254,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Mechanical Operations [BACHE305]"
+  ],
+  "years": {
+    "2026-2027": 5
+  },
+  "semesters": {
+    "Fall Semester": 5
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "G1": 3,
+    "G2": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6a845eb1c248c05e577767af",
+      "filename": "2026-2027__Fall__CAT-1__G1__Vellore__577767af.pdf",
+      "local_path": "papers/BACHE305__Mechanical_Operations/2026-2027__Fall__CAT-1__G1__Vellore__577767af.pdf",
+      "subject_raw": "Mechanical Operations [BACHE305]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 764699,
+      "sha256": "cf1f23aaa4f37eaf6f0c185396cdc4ce202c231bc38c0299148acf9984a52364",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786901633633-9ptfb6a36io.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786901633633-9ptfb6a36io.jpg"
+    },
+    {
+      "_id": "6a91717f7fcff90b65906a1e",
+      "filename": "2026-2027__Fall__CAT-1__G2__Vellore__65906a1e.pdf",
+      "local_path": "papers/BACHE305__Mechanical_Operations/2026-2027__Fall__CAT-1__G2__Vellore__65906a1e.pdf",
+      "subject_raw": "Mechanical Operations [BACHE305]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 601197,
+      "sha256": "0098421a13f10d8ce468f3865e461339b9f832c172439281920c06f4538711af",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1787482714461-9brfo5288o.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1787482714461-9brfo5288o.jpg"
+    },
+    {
+      "_id": "6af3915737e049a4d50bc364",
+      "filename": "2026-2027__Fall__CAT-2__G1__Vellore__d50bc364.pdf",
+      "local_path": "papers/BACHE305__Mechanical_Operations/2026-2027__Fall__CAT-2__G1__Vellore__d50bc364.pdf",
+      "subject_raw": "Mechanical Operations [BACHE305]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 376368,
+      "sha256": "a4264054562798ad19f53a411b05077f57188d18ecdb3b9e507080471efd0746",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791316066410-qe76t7tyxwc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791316066410-qe76t7tyxwc.jpg"
+    },
+    {
+      "_id": "6af3fe8a0c1755538ca3c598",
+      "filename": "2026-2027__Fall__CAT-2__G2__Vellore__8ca3c598.pdf",
+      "local_path": "papers/BACHE305__Mechanical_Operations/2026-2027__Fall__CAT-2__G2__Vellore__8ca3c598.pdf",
+      "subject_raw": "Mechanical Operations [BACHE305]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 810527,
+      "sha256": "6e589129175a43a977a01d29cf6bea1f59a2b4c20d9d7c83fda8e0519fc605f9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791565720237-jak55qipa7p.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791565720237-jak55qipa7p.jpg"
+    },
+    {
+      "_id": "6b0f11f841432b0b13a83692",
+      "filename": "2026-2027__Fall__FAT__G1__Vellore__13a83692.pdf",
+      "local_path": "papers/BACHE305__Mechanical_Operations/2026-2027__Fall__FAT__G1__Vellore__13a83692.pdf",
+      "subject_raw": "Mechanical Operations [BACHE305]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1122463,
+      "sha256": "ef6554ad8596f5fe4215e4da2d23377880aad64a4dff9ec33ccb5df5877d4fc7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795809699718-8lw1fl36qoe.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795809699718-8lw1fl36qoe.jpg"
+    }
+  ]
+}

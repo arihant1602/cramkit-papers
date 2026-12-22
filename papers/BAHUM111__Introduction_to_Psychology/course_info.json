@@ -1,0 +1,103 @@
+{
+  "course_code": "BAHUM111",
+  "course_title": "Introduction to Psychology",
+  "course_folder": "BAHUM111__Introduction_to_Psychology",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 2429389,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Introduction to Psychology [BAHUM111]"
+  ],
+  "years": {
+    "2026-2027": 4
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2
+  },
+  "slots": {
+    "B2": 2,
+    "C2": 2
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6b0f166f41432b0b13a8656b",
+      "filename": "2026-2027__Fall__CAT-1__B2__Vellore__13a8656b.pdf",
+      "local_path": "papers/BAHUM111__Introduction_to_Psychology/2026-2027__Fall__CAT-1__B2__Vellore__13a8656b.pdf",
+      "subject_raw": "Introduction to Psychology [BAHUM111]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 747273,
+      "sha256": "a6b8692ef9448188fe7364a1185097043386692fcfb164b922f579b834e450d8",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796056670837-wwaf9c9kujc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796056670837-wwaf9c9kujc.jpg"
+    },
+    {
+      "_id": "6a8151f2441f1a228e80e0e1",
+      "filename": "2026-2027__Fall__CAT-1__C2__Vellore__8e80e0e1.pdf",
+      "local_path": "papers/BAHUM111__Introduction_to_Psychology/2026-2027__Fall__CAT-1__C2__Vellore__8e80e0e1.pdf",
+      "subject_raw": "Introduction to Psychology [BAHUM111]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 225569,
+      "sha256": "74fac745d316dfdefe02536179938b7a7a2c3d55d5036575d608fe330b208642",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786860018586-ifqvwkq2s7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786860018586-ifqvwkq2s7.jpg"
+    },
+    {
+      "_id": "6b0f15de41432b0b13a8603b",
+      "filename": "2026-2027__Fall__CAT-2__B2__Vellore__13a8603b.pdf",
+      "local_path": "papers/BAHUM111__Introduction_to_Psychology/2026-2027__Fall__CAT-2__B2__Vellore__13a8603b.pdf",
+      "subject_raw": "Introduction to Psychology [BAHUM111]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1115439,
+      "sha256": "21f2c08b88712d01cd5e952f1a37833e68a126600dc33dc49058b80d26b40c2d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796056584436-3uvwoz8j907.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796056584436-3uvwoz8j907.jpg"
+    },
+    {
+      "_id": "6abfe208ddc7408602053f9e",
+      "filename": "2026-2027__Fall__CAT-2__C2__Vellore__02053f9e.pdf",
+      "local_path": "papers/BAHUM111__Introduction_to_Psychology/2026-2027__Fall__CAT-2__C2__Vellore__02053f9e.pdf",
+      "subject_raw": "Introduction to Psychology [BAHUM111]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 341108,
+      "sha256": "44f76cc8c48fede5dfb1b633aac9b76ecc7d2c777f0b1b3adc0ded46278ba054",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790960136230-kz4d510naw9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790960136230-kz4d510naw9.jpg"
+    }
+  ]
+}

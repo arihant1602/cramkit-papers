@@ -1,0 +1,86 @@
+{
+  "course_code": "BAMEE202",
+  "course_title": "Metallurgy and Mechanical Behaviour of Materials",
+  "course_folder": "BAMEE202__Metallurgy_and_Mechanical_Behaviour_of_Materials",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 4029648,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Metallurgy and Mechanical Behaviour of Materials [BAMEE202]"
+  ],
+  "years": {
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "E2": 1,
+    "F2": 2
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6b07f28568f65a03ee4074ea",
+      "filename": "2026-2027__Fall__CAT-1__E2__Vellore__ee4074ea.pdf",
+      "local_path": "papers/BAMEE202__Metallurgy_and_Mechanical_Behaviour_of_Materials/2026-2027__Fall__CAT-1__E2__Vellore__ee4074ea.pdf",
+      "subject_raw": "Metallurgy and Mechanical Behaviour of Materials [BAMEE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 843816,
+      "sha256": "b50b5efee9b95000d0ae222f5302062a4c03c342aebfeb8f2a77f61b9a279c6c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795681872669-84dpy8tnnrv.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795681872669-84dpy8tnnrv.jpg"
+    },
+    {
+      "_id": "6b07f2714f8d18c0f8b33589",
+      "filename": "2026-2027__Fall__CAT-2__F2__Vellore__f8b33589.pdf",
+      "local_path": "papers/BAMEE202__Metallurgy_and_Mechanical_Behaviour_of_Materials/2026-2027__Fall__CAT-2__F2__Vellore__f8b33589.pdf",
+      "subject_raw": "Metallurgy and Mechanical Behaviour of Materials [BAMEE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1247351,
+      "sha256": "3982bdc9549b95523996cabd481402bb264d68091cecad1dc6816a900f856856",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795681855453-6t569hddekj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795681855453-6t569hddekj.jpg"
+    },
+    {
+      "_id": "6b07f25c68f65a03ee407486",
+      "filename": "2026-2027__Fall__FAT__F2__Vellore__ee407486.pdf",
+      "local_path": "papers/BAMEE202__Metallurgy_and_Mechanical_Behaviour_of_Materials/2026-2027__Fall__FAT__F2__Vellore__ee407486.pdf",
+      "subject_raw": "Metallurgy and Mechanical Behaviour of Materials [BAMEE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1938481,
+      "sha256": "e6a09c4449dd1b20309eefcd4eeb5e3e45d7a893957ed6028502e93866abb8ef",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795680940798-rkicemqyhzl.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795680940798-rkicemqyhzl.jpg"
+    }
+  ]
+}

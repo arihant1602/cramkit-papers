@@ -1,0 +1,47 @@
+{
+  "course_code": "BABIT100",
+  "course_title": "Biology",
+  "course_folder": "BABIT100__Biology",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 2670628,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Biology [BABIT100]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "697a0ec3d98acb558da95509",
+      "filename": "2025-2026__Fall__FAT__C1__Vellore__8da95509.pdf",
+      "local_path": "papers/BABIT100__Biology/2025-2026__Fall__FAT__C1__Vellore__8da95509.pdf",
+      "subject_raw": "Biology [BABIT100]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2670628,
+      "sha256": "3cce782753a6aac889ea7f7d904ad8a894561ff06310260d51f5d2ebefae0287",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1765004936836-pzmfcz6xu5.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1765004936836-pzmfcz6xu5.jpg"
+    }
+  ]
+}

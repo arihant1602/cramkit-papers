@@ -1,0 +1,122 @@
+{
+  "course_code": "BACHE201",
+  "course_title": "Mass Transfer 1",
+  "course_folder": "BACHE201__Mass_Transfer_1",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 5766314,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Mass Transfer 1 [BACHE201]"
+  ],
+  "years": {
+    "2026-2027": 5
+  },
+  "semesters": {
+    "Fall Semester": 5
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 3,
+    "A2": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6a845e67c248c05e57776742",
+      "filename": "2026-2027__Fall__CAT-1__A1__Vellore__57776742.pdf",
+      "local_path": "papers/BACHE201__Mass_Transfer_1/2026-2027__Fall__CAT-1__A1__Vellore__57776742.pdf",
+      "subject_raw": "Mass Transfer 1 [BACHE201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 381698,
+      "sha256": "562c5066baae420260c02effe04251c1da61ae7b47f1e6c8b1f6062ab4be74ea",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786901610116-ssxkz0vlqdn.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786901610116-ssxkz0vlqdn.jpg"
+    },
+    {
+      "_id": "6a7c6230969f9b3206326281",
+      "filename": "2026-2027__Fall__CAT-1__A2__Vellore__06326281.pdf",
+      "local_path": "papers/BACHE201__Mass_Transfer_1/2026-2027__Fall__CAT-1__A2__Vellore__06326281.pdf",
+      "subject_raw": "Mass Transfer 1 [BACHE201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2405825,
+      "sha256": "5fe214cd6462b3b04f6b1cdba72d24502069f1d428266447888ff63e0551e54b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786362862282-r6f9ctckf6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786362862282-r6f9ctckf6.jpg"
+    },
+    {
+      "_id": "6ac23585cec216453ec4b2b5",
+      "filename": "2026-2027__Fall__CAT-2__A1__Vellore__3ec4b2b5.pdf",
+      "local_path": "papers/BACHE201__Mass_Transfer_1/2026-2027__Fall__CAT-2__A1__Vellore__3ec4b2b5.pdf",
+      "subject_raw": "Mass Transfer 1 [BACHE201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 447370,
+      "sha256": "33390ab8ba67384cb4c4f97a730bc50bcc2b308903137fae2c1435c7e07b2e1a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791059947846-44za32sf6em.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791059947846-44za32sf6em.jpg"
+    },
+    {
+      "_id": "6af3fe810c1755538ca3c579",
+      "filename": "2026-2027__Fall__CAT-2__A2__Vellore__8ca3c579.pdf",
+      "local_path": "papers/BACHE201__Mass_Transfer_1/2026-2027__Fall__CAT-2__A2__Vellore__8ca3c579.pdf",
+      "subject_raw": "Mass Transfer 1 [BACHE201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 924489,
+      "sha256": "8985c3bb258d69e8c87c9bdeca9a2bb985770f4a990798f6eb60b1e4e9c3a309",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791565701859-wcadw7rxpbh.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791565701859-wcadw7rxpbh.jpg"
+    },
+    {
+      "_id": "6b07f059eb023ef428b1e9f1",
+      "filename": "2026-2027__Fall__FAT__A1__Vellore__28b1e9f1.pdf",
+      "local_path": "papers/BACHE201__Mass_Transfer_1/2026-2027__Fall__FAT__A1__Vellore__28b1e9f1.pdf",
+      "subject_raw": "Mass Transfer 1 [BACHE201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1606932,
+      "sha256": "cf6f378f984fdf9477085878f06521eda425e1bc628e56de70685b0c6751527d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795632519169-v3vk8rjd3s.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795632519169-v3vk8rjd3s.jpg"
+    }
+  ]
+}

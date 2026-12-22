@@ -1,0 +1,124 @@
+{
+  "course_code": "BAMAT100",
+  "course_title": "Foundations Of Mathematics",
+  "course_folder": "BAMAT100__Foundations_Of_Mathematics",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 6611865,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Foundations Of Mathematics [BAMAT100]"
+  ],
+  "years": {
+    "2022-2023": 1,
+    "2025-2026": 4
+  },
+  "semesters": {
+    "Fall Semester": 4,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "A1": 2,
+    "C1": 3
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6891c84ff6766a56a03f5ce7",
+      "filename": "2022-2023__Fall__CAT-2__C1__Vellore__a03f5ce7.pdf",
+      "local_path": "papers/BAMAT100__Foundations_Of_Mathematics/2022-2023__Fall__CAT-2__C1__Vellore__a03f5ce7.pdf",
+      "subject_raw": "Foundations Of Mathematics [BAMAT100]",
+      "year": "2022-2023",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 990246,
+      "sha256": "4afce354e4d476689bee3551471136791fd0d6bdd3cc4aafe407147bdaa89866",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/gifqqihhpebzotwyjqwh.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/gifqqihhpebzotwyjqwh.jpg"
+    },
+    {
+      "_id": "6a09699ce1f26cdc21b1ddbf",
+      "filename": "2025-2026__Fall__CAT-1__A1__Vellore__21b1ddbf.pdf",
+      "local_path": "papers/BAMAT100__Foundations_Of_Mathematics/2025-2026__Fall__CAT-1__A1__Vellore__21b1ddbf.pdf",
+      "subject_raw": "Foundations Of Mathematics [BAMAT100]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 405228,
+      "sha256": "76b452f4f64988afa0620099a8871bac74c9ee3b236cf13c5fbf0826e95fa69c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778392341987-gdeojf5g6ns.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778392341987-gdeojf5g6ns.jpg"
+    },
+    {
+      "_id": "699f8295bf59ece625f618db",
+      "filename": "2025-2026__Winter__CAT-1__C1__Vellore__25f618db.pdf",
+      "local_path": "papers/BAMAT100__Foundations_Of_Mathematics/2025-2026__Winter__CAT-1__C1__Vellore__25f618db.pdf",
+      "subject_raw": "Foundations Of Mathematics [BAMAT100]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3658699,
+      "sha256": "3de563615723b9f531144240bd74636ef86a81008cf180c5f848e1b81d6b37c3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1771820663668-p8a9yb3z50n.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1771820663668-p8a9yb3z50n.jpg"
+    },
+    {
+      "_id": "6a0969a5e1f26cdc21b1de2d",
+      "filename": "2025-2026__Fall__FAT__A1__Vellore__21b1de2d.pdf",
+      "local_path": "papers/BAMAT100__Foundations_Of_Mathematics/2025-2026__Fall__FAT__A1__Vellore__21b1de2d.pdf",
+      "subject_raw": "Foundations Of Mathematics [BAMAT100]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 721645,
+      "sha256": "7687b49fb3404db19ee214883e013b11329574ad77a2198e134d28779802be03",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778392355520-zyh39dq1snm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778392355520-zyh39dq1snm.jpg"
+    },
+    {
+      "_id": "699bd6dc665222fde7ffe3f3",
+      "filename": "2025-2026__Fall__FAT__C1__Vellore__e7ffe3f3.pdf",
+      "local_path": "papers/BAMAT100__Foundations_Of_Mathematics/2025-2026__Fall__FAT__C1__Vellore__e7ffe3f3.pdf",
+      "subject_raw": "Foundations Of Mathematics [BAMAT100]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 836047,
+      "sha256": "60e2d0075b68d3d14d5b7ad7fc9bf0ee78b3f5e4140f4ee3c70d2ab4366026de",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769755390887-9cdu4q03rt5.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769755390887-9cdu4q03rt5.jpg"
+    }
+  ]
+}

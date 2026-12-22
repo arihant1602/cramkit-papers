@@ -1,0 +1,66 @@
+{
+  "course_code": "BAEEE201",
+  "course_title": "Digital Electronics",
+  "course_folder": "BAEEE201__Digital_Electronics",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 2297638,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Basic Engineering [BAEEE201]",
+    "Digital Electronics [BAEEE201]"
+  ],
+  "years": {
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 2
+  },
+  "slots": {
+    "A1": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "69789aaa0e738175248e95ea",
+      "filename": "2025-2026__Winter__CAT-1__A1__Vellore__248e95ea.pdf",
+      "local_path": "papers/BAEEE201__Digital_Electronics/2025-2026__Winter__CAT-1__A1__Vellore__248e95ea.pdf",
+      "subject_raw": "Basic Engineering [BAEEE201]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 275319,
+      "sha256": "ec5dd60772e904b0504e4f5d726ebf510bffdb2e037edb99de7d5bb05975f13f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769510005307-a7rxhub8a8.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769510005307-a7rxhub8a8.jpg"
+    },
+    {
+      "_id": "69789bf96693e647bd028f81",
+      "filename": "2025-2026__Winter__CAT-1__A1__Vellore__bd028f81.pdf",
+      "local_path": "papers/BAEEE201__Digital_Electronics/2025-2026__Winter__CAT-1__A1__Vellore__bd028f81.pdf",
+      "subject_raw": "Digital Electronics [BAEEE201]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2022319,
+      "sha256": "06df901ca99f91fc2a473a039a1d823e799600a232557d32e7b98429be0776cc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769494940250-0oexrz5hsqt.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769494940250-0oexrz5hsqt.jpg"
+    }
+  ]
+}

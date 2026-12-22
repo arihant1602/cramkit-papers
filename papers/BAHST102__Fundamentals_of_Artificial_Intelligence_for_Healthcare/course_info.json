@@ -1,0 +1,85 @@
+{
+  "course_code": "BAHST102",
+  "course_title": "Fundamentals of Artificial Intelligence for Healthcare",
+  "course_folder": "BAHST102__Fundamentals_of_Artificial_Intelligence_for_Healthcare",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 3303709,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Fundamentals of Artificial Intelligence for Healthcare [BAHST102]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69ef36089695bd5c6fcb83ab",
+      "filename": "2025-2026__Winter__CAT-1__C1__Vellore__6fcb83ab.pdf",
+      "local_path": "papers/BAHST102__Fundamentals_of_Artificial_Intelligence_for_Healthcare/2025-2026__Winter__CAT-1__C1__Vellore__6fcb83ab.pdf",
+      "subject_raw": "Fundamentals of Artificial Intelligence for Healthcare [BAHST102]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1092499,
+      "sha256": "a9fea123f16fdceb6788b61817b99abc3c5cdc5077c1e8a67c588a828b5b6434",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777219824794-xvtzvmxy17.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777219824794-xvtzvmxy17.jpg"
+    },
+    {
+      "_id": "69fb21500a6472ffbf931dee",
+      "filename": "2025-2026__Winter__CAT-2__C1__Vellore__bf931dee.pdf",
+      "local_path": "papers/BAHST102__Fundamentals_of_Artificial_Intelligence_for_Healthcare/2025-2026__Winter__CAT-2__C1__Vellore__bf931dee.pdf",
+      "subject_raw": "Fundamentals of Artificial Intelligence for Healthcare [BAHST102]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1211972,
+      "sha256": "3b88e228bfe8ddf35e714034b24df069ffc482c856e3f0f35e5cd746917e25c4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777929869398-w046tmumop.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777929869398-w046tmumop.jpg"
+    },
+    {
+      "_id": "6a038da90da635a4b7463cdc",
+      "filename": "2025-2026__Winter__FAT__C1__Vellore__b7463cdc.pdf",
+      "local_path": "papers/BAHST102__Fundamentals_of_Artificial_Intelligence_for_Healthcare/2025-2026__Winter__FAT__C1__Vellore__b7463cdc.pdf",
+      "subject_raw": "Fundamentals of Artificial Intelligence for Healthcare [BAHST102]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 999238,
+      "sha256": "856226c1a33ea07486cbb7cdfb54157e90e22998310af16e5b366605854c8d5d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778267142227-1k67h48doii.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778267142227-1k67h48doii.jpg"
+    }
+  ]
+}

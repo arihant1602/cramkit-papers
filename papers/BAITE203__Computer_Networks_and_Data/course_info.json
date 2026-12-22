@@ -1,0 +1,123 @@
+{
+  "course_code": "BAITE203",
+  "course_title": "Computer Networks and Data",
+  "course_folder": "BAITE203__Computer_Networks_and_Data",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 2217151,
+  "answer_key_count": 3,
+  "raw_subjects": [
+    "Computer Networks and Data [BAITE203 ]"
+  ],
+  "years": {
+    "2026-2027": 5
+  },
+  "semesters": {
+    "Fall Semester": 4,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 3,
+    "B2": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6b14445e90bd6d99c1cfdff2",
+      "filename": "2026-2027__Fall__CAT-1__B1__Vellore_AK__c1cfdff2.pdf",
+      "local_path": "papers/BAITE203__Computer_Networks_and_Data/2026-2027__Fall__CAT-1__B1__Vellore_AK__c1cfdff2.pdf",
+      "subject_raw": "Computer Networks and Data [BAITE203 ]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 222513,
+      "sha256": "068c9e6c7ca4952a40aaf7baff01ea070d896c2a46b0c1215e2faa253243cbcd",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796490333832-apovbyz026t.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796490333832-apovbyz026t.jpg"
+    },
+    {
+      "_id": "6b1444de5fcb368074654a90",
+      "filename": "2026-2027__Fall__CAT-1__B2__Vellore_AK__74654a90.pdf",
+      "local_path": "papers/BAITE203__Computer_Networks_and_Data/2026-2027__Fall__CAT-1__B2__Vellore_AK__74654a90.pdf",
+      "subject_raw": "Computer Networks and Data [BAITE203 ]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 205974,
+      "sha256": "c47e71584c5ae10e4a465ac3054cc006e1473987acf165442d9779004ea7b226",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796490461786-yj7xan0vfvk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796490461786-yj7xan0vfvk.jpg"
+    },
+    {
+      "_id": "6b14441ad5087f4b6b95b87d",
+      "filename": "2026-2027__Fall__CAT-2__B1__Vellore__6b95b87d.pdf",
+      "local_path": "papers/BAITE203__Computer_Networks_and_Data/2026-2027__Fall__CAT-2__B1__Vellore__6b95b87d.pdf",
+      "subject_raw": "Computer Networks and Data [BAITE203 ]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 284717,
+      "sha256": "b9f50fce42209dc3ae7c84ecc6733d014949284e077ecee91a6c1d41582fc49b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796490266230-molo1kcxpr.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796490266230-molo1kcxpr.jpg"
+    },
+    {
+      "_id": "6b14451290bd6d99c1cfe008",
+      "filename": "2026-2027__Fall__CAT-2__B2__Vellore_AK__c1cfe008.pdf",
+      "local_path": "papers/BAITE203__Computer_Networks_and_Data/2026-2027__Fall__CAT-2__B2__Vellore_AK__c1cfe008.pdf",
+      "subject_raw": "Computer Networks and Data [BAITE203 ]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 289047,
+      "sha256": "53988188129fe5b226d378d88195c726ace4453e9f96b12311889b816c615c7f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796490514137-zri9s3vpqes.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796490514137-zri9s3vpqes.jpg"
+    },
+    {
+      "_id": "6b144233d7810b8d818dfc5b",
+      "filename": "2026-2027__Winter__FAT__B1__Vellore__818dfc5b.pdf",
+      "local_path": "papers/BAITE203__Computer_Networks_and_Data/2026-2027__Winter__FAT__B1__Vellore__818dfc5b.pdf",
+      "subject_raw": "Computer Networks and Data [BAITE203 ]",
+      "year": "2026-2027",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1214900,
+      "sha256": "57721c74d9c76ff7d12aa71ffd274184420e392884b8b606ba2953590ea004a6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796489779691-sk2gc8id07.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796489779691-sk2gc8id07.jpg"
+    }
+  ]
+}

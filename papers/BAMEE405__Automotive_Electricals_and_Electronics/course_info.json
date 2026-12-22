@@ -1,0 +1,104 @@
+{
+  "course_code": "BAMEE405",
+  "course_title": "Automotive Electricals and Electronics",
+  "course_folder": "BAMEE405__Automotive_Electricals_and_Electronics",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 1821813,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Automotive Electricals and Electronics [BAMEE405]"
+  ],
+  "years": {
+    "2026-2027": 4
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "C1": 1,
+    "C2": 3
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6af2a9ed3b3c507359f2b64c",
+      "filename": "2026-2027__Fall__CAT-1__C2__Vellore__59f2b64c.pdf",
+      "local_path": "papers/BAMEE405__Automotive_Electricals_and_Electronics/2026-2027__Fall__CAT-1__C2__Vellore__59f2b64c.pdf",
+      "subject_raw": "Automotive Electricals and Electronics [BAMEE405]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 228936,
+      "sha256": "897e30676606bd33ee1893bc654dfb451fbbc553b5a3975ad7d0bf24f3404dc3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794032602148-ymg2kmgu0bk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794032602148-ymg2kmgu0bk.jpg"
+    },
+    {
+      "_id": "6af3ffb34e8fe03c5ac7b668",
+      "filename": "2026-2027__Fall__CAT-2__C2__Vellore__5ac7b668.pdf",
+      "local_path": "papers/BAMEE405__Automotive_Electricals_and_Electronics/2026-2027__Fall__CAT-2__C2__Vellore__5ac7b668.pdf",
+      "subject_raw": "Automotive Electricals and Electronics [BAMEE405]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 365532,
+      "sha256": "5e8ce72f44a89f6f59ff0e8427ee6b71ef56e2269b49988ce192bb90fa4d2252",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794032586099-745r4ffbs2.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794032586099-745r4ffbs2.jpg"
+    },
+    {
+      "_id": "6afed2fcca24ec976253168f",
+      "filename": "2026-2027__Fall__FAT__C1__Vellore__6253168f.pdf",
+      "local_path": "papers/BAMEE405__Automotive_Electricals_and_Electronics/2026-2027__Fall__FAT__C1__Vellore__6253168f.pdf",
+      "subject_raw": "Automotive Electricals and Electronics [BAMEE405]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 203010,
+      "sha256": "42a0f9459fbc435eef56f47b0a16bd9baf8a6b9f7f7768ee4044b33de23ad875",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795076657533-4t3q1o999a.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795076657533-4t3q1o999a.jpg"
+    },
+    {
+      "_id": "6afed2f2ca24ec9762531683",
+      "filename": "2026-2027__Fall__FAT__C2__Vellore__62531683.pdf",
+      "local_path": "papers/BAMEE405__Automotive_Electricals_and_Electronics/2026-2027__Fall__FAT__C2__Vellore__62531683.pdf",
+      "subject_raw": "Automotive Electricals and Electronics [BAMEE405]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1024335,
+      "sha256": "d83fb64ba53084b837bb6af3735edeca84503096009af4580aada6434c726825",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795076645704-ks7hixqnjy9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795076645704-ks7hixqnjy9.jpg"
+    }
+  ]
+}

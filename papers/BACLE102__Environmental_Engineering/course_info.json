@@ -1,0 +1,66 @@
+{
+  "course_code": "BACLE102",
+  "course_title": "Environmental Engineering",
+  "course_folder": "BACLE102__Environmental_Engineering",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 875483,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    " Environmental Engineering [BACLE102]"
+  ],
+  "years": {
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1
+  },
+  "slots": {
+    "D1": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "69f7040e1ea6131fc60d2e68",
+      "filename": "2025-2026__Winter__CAT-1__D1__Vellore__c60d2e68.pdf",
+      "local_path": "papers/BACLE102__Environmental_Engineering/2025-2026__Winter__CAT-1__D1__Vellore__c60d2e68.pdf",
+      "subject_raw": " Environmental Engineering [BACLE102]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 407916,
+      "sha256": "19dce84b26013f5a328df8827d671be82cb1fccfe6c087955f03b158fd1f7bd0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777484993167-hwcjoz4c8vt.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777484993167-hwcjoz4c8vt.jpg"
+    },
+    {
+      "_id": "69f703f31ea6131fc60d2d97",
+      "filename": "2025-2026__Winter__CAT-2__D1__Vellore__c60d2d97.pdf",
+      "local_path": "papers/BACLE102__Environmental_Engineering/2025-2026__Winter__CAT-2__D1__Vellore__c60d2d97.pdf",
+      "subject_raw": " Environmental Engineering [BACLE102]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 467567,
+      "sha256": "a71d19af2343130f5cb22d1e7e21d5c5c15b971b6d3c7eb70d91a4cc55dc56db",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777484977852-k2ykaxtl3bk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777484977852-k2ykaxtl3bk.jpg"
+    }
+  ]
+}

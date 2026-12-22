@@ -1,0 +1,47 @@
+{
+  "course_code": "BACSE301",
+  "course_title": "Exploratory Data Analysis",
+  "course_folder": "BACSE301__Exploratory_Data_Analysis",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 234293,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Exploratory Data Analysis [BACSE301]"
+  ],
+  "years": {
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "E1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "6a7d643d02b1c6b0bf8571e0",
+      "filename": "2026-2027__Fall__CAT-1__E1__Vellore__bf8571e0.pdf",
+      "local_path": "papers/BACSE301__Exploratory_Data_Analysis/2026-2027__Fall__CAT-1__E1__Vellore__bf8571e0.pdf",
+      "subject_raw": "Exploratory Data Analysis [BACSE301]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 234293,
+      "sha256": "de27a1f660682d34761aac83e0f8e1a0412d9460e0e34e72807b30d1ed760db4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786602556748-rmw92prf9o.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786602556748-rmw92prf9o.jpg"
+    }
+  ]
+}

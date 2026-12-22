@@ -1,0 +1,124 @@
+{
+  "course_code": "BCLE216L",
+  "course_title": "Water Resource Management",
+  "course_folder": "BCLE216L__Water_Resource_Management",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 1298669,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Water Resource Management [BCLE216L]"
+  ],
+  "years": {
+    "2023-2024": 2,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 5
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 1,
+    "B2": 2,
+    "F1": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6891d3e3f6766a56a03f5ec8",
+      "filename": "2023-2024__Fall__CAT-1__F1__Vellore__a03f5ec8.pdf",
+      "local_path": "papers/BCLE216L__Water_Resource_Management/2023-2024__Fall__CAT-1__F1__Vellore__a03f5ec8.pdf",
+      "subject_raw": "Water Resource Management [BCLE216L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 313715,
+      "sha256": "fe6abe0765de1fa161ccc850ef8e07a1eebf24a9c3b215a77c17b76e3157d819",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/zjvstdk5obo0jovwkorm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/zjvstdk5obo0jovwkorm.jpg"
+    },
+    {
+      "_id": "6891d3f0f6766a56a03f5ecb",
+      "filename": "2023-2024__Fall__FAT__F1__Vellore__a03f5ecb.pdf",
+      "local_path": "papers/BCLE216L__Water_Resource_Management/2023-2024__Fall__FAT__F1__Vellore__a03f5ecb.pdf",
+      "subject_raw": "Water Resource Management [BCLE216L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 247644,
+      "sha256": "c520a0f4f1be20230397beca0c1b19c35b07fd7e69c4742f97119a1ef099c645",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/qkol25y0jer3lf8yfgs3.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/qkol25y0jer3lf8yfgs3.jpg"
+    },
+    {
+      "_id": "68a41e4a307df300326e4a91",
+      "filename": "2025-2026__Fall__CAT-1__B2__Vellore__326e4a91.pdf",
+      "local_path": "papers/BCLE216L__Water_Resource_Management/2025-2026__Fall__CAT-1__B2__Vellore__326e4a91.pdf",
+      "subject_raw": "Water Resource Management [BCLE216L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 117695,
+      "sha256": "23962fe89212569e30aa3acb02b26b986cbe4b46a4ab5d397c675983d897bac2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/o714t0uaevphrnrgaftv.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/o714t0uaevphrnrgaftv.jpg"
+    },
+    {
+      "_id": "68e35ed98d82bfb2935f9ccc",
+      "filename": "2025-2026__Fall__CAT-2__B1__Vellore__935f9ccc.pdf",
+      "local_path": "papers/BCLE216L__Water_Resource_Management/2025-2026__Fall__CAT-2__B1__Vellore__935f9ccc.pdf",
+      "subject_raw": "Water Resource Management [BCLE216L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 397971,
+      "sha256": "f35a77f098605503991201be3671b2861791e5372a2233dc8163881595b33184",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759729788191-wgx7wg2p538.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759729788191-wgx7wg2p538.jpg"
+    },
+    {
+      "_id": "699f79eb027e4f44f431fc54",
+      "filename": "2025-2026__Fall__CAT-2__B2__Vellore__f431fc54.pdf",
+      "local_path": "papers/BCLE216L__Water_Resource_Management/2025-2026__Fall__CAT-2__B2__Vellore__f431fc54.pdf",
+      "subject_raw": "Water Resource Management [BCLE216L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 221644,
+      "sha256": "88f5c2210bdec8446eb4c06806a7b1480927e2d324fa4c7520b4b5c47138bb1d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1765432397457-pfwk8sgitpg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1765432397457-pfwk8sgitpg.jpg"
+    }
+  ]
+}

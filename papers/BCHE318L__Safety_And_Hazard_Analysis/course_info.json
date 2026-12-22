@@ -1,0 +1,85 @@
+{
+  "course_code": "BCHE318L",
+  "course_title": "Safety And Hazard Analysis",
+  "course_folder": "BCHE318L__Safety_And_Hazard_Analysis",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 3459878,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Safety And Hazard Analysis [BCHE318L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "F2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68a85336a9cac4309bdc5e41",
+      "filename": "2025-2026__Fall__CAT-1__F2__Vellore__9bdc5e41.pdf",
+      "local_path": "papers/BCHE318L__Safety_And_Hazard_Analysis/2025-2026__Fall__CAT-1__F2__Vellore__9bdc5e41.pdf",
+      "subject_raw": "Safety And Hazard Analysis [BCHE318L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1039869,
+      "sha256": "f1bbfe9db6aadc9e266fbd7ac12335d3ede664f231fd8504fa76bbab437e979c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/wlohgrcgcudww4qcoahl.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/wlohgrcgcudww4qcoahl.jpg"
+    },
+    {
+      "_id": "691ad07762a6e32c37d3536f",
+      "filename": "2025-2026__Fall__CAT-2__F2__Vellore__37d3536f.pdf",
+      "local_path": "papers/BCHE318L__Safety_And_Hazard_Analysis/2025-2026__Fall__CAT-2__F2__Vellore__37d3536f.pdf",
+      "subject_raw": "Safety And Hazard Analysis [BCHE318L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1815302,
+      "sha256": "7bc1d7744a06f64cc178457bee166154dfbbb0e216339cefc18e429549f0e21b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1762512432589-9l4sqqx6tgb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1762512432589-9l4sqqx6tgb.jpg"
+    },
+    {
+      "_id": "699b36ff7e4ce9088be3cbc6",
+      "filename": "2025-2026__Fall__FAT__F2__Vellore__8be3cbc6.pdf",
+      "local_path": "papers/BCHE318L__Safety_And_Hazard_Analysis/2025-2026__Fall__FAT__F2__Vellore__8be3cbc6.pdf",
+      "subject_raw": "Safety And Hazard Analysis [BCHE318L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 604707,
+      "sha256": "40d0082a0d4aa2a704e8930d0348e8c9de56561b85077e64f08dd956ed2e66a3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1765243755147-4fz18rygb8c.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1765243755147-4fz18rygb8c.jpg"
+    }
+  ]
+}

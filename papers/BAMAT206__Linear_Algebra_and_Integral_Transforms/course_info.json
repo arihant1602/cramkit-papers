@@ -1,0 +1,47 @@
+{
+  "course_code": "BAMAT206",
+  "course_title": "Linear Algebra and Integral Transforms",
+  "course_folder": "BAMAT206__Linear_Algebra_and_Integral_Transforms",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 82532,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Linear Algebra and Integral Transforms [BAMAT206]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "A1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "699d8b69d9c2642e1160d05d",
+      "filename": "2025-2026__Winter__CAT-1__A1__Vellore__1160d05d.pdf",
+      "local_path": "papers/BAMAT206__Linear_Algebra_and_Integral_Transforms/2025-2026__Winter__CAT-1__A1__Vellore__1160d05d.pdf",
+      "subject_raw": "Linear Algebra and Integral Transforms [BAMAT206]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 82532,
+      "sha256": "b7ceb5d4f43bf30ab75657b74b4f9cc86764bc0154e31a9734afc9af5e10c46e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1770634663238-9cnkn5xit35.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1770634663238-9cnkn5xit35.jpg"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "course_code": "BCLE204L",
+  "course_title": "Surveying",
+  "course_folder": "BCLE204L__Surveying",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 1309594,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Surveying [BCLE204L]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "A1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "68a365821c9a4641a3bbaedb",
+      "filename": "2025-2026__Fall__CAT-1__A1__Vellore__a3bbaedb.pdf",
+      "local_path": "papers/BCLE204L__Surveying/2025-2026__Fall__CAT-1__A1__Vellore__a3bbaedb.pdf",
+      "subject_raw": "Surveying [BCLE204L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1309594,
+      "sha256": "e57ad2419d01414c52a7136b92406a5a15e731a9f4d2637adbcad3e4548f2411",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/lnpw7ahgr9kndo5id2hv.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/lnpw7ahgr9kndo5id2hv.jpg"
+    }
+  ]
+}

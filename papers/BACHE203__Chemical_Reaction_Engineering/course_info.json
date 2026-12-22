@@ -1,0 +1,104 @@
+{
+  "course_code": "BACHE203",
+  "course_title": "Chemical Reaction Engineering",
+  "course_folder": "BACHE203__Chemical_Reaction_Engineering",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 2314047,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Chemical Reaction Engineering [BACHE203]"
+  ],
+  "years": {
+    "2026-2027": 4
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 3,
+    "C2": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6a845e13c248c05e577766fc",
+      "filename": "2026-2027__Fall__CAT-1__C1__Vellore__577766fc.pdf",
+      "local_path": "papers/BACHE203__Chemical_Reaction_Engineering/2026-2027__Fall__CAT-1__C1__Vellore__577766fc.pdf",
+      "subject_raw": "Chemical Reaction Engineering [BACHE203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 246977,
+      "sha256": "5563c22cd7a6c19b3f214bebe2a364bd97646b6dab208fe46d5b229d0f8e4ad0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786901568121-kvkxiue1w97.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786901568121-kvkxiue1w97.jpg"
+    },
+    {
+      "_id": "6af2a7ebabfc1d362f348156",
+      "filename": "2026-2027__Fall__CAT-2__C1__Vellore__2f348156.pdf",
+      "local_path": "papers/BACHE203__Chemical_Reaction_Engineering/2026-2027__Fall__CAT-2__C1__Vellore__2f348156.pdf",
+      "subject_raw": "Chemical Reaction Engineering [BACHE203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 525192,
+      "sha256": "1ab1a19cb3669f7acb197f77c9c65d64594ad496f872b702824990eb64396d70",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791316051664-3xpbsgsqi2j.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791316051664-3xpbsgsqi2j.jpg"
+    },
+    {
+      "_id": "6af3fe710c1755538ca3c559",
+      "filename": "2026-2027__Fall__CAT-2__C2__Vellore__8ca3c559.pdf",
+      "local_path": "papers/BACHE203__Chemical_Reaction_Engineering/2026-2027__Fall__CAT-2__C2__Vellore__8ca3c559.pdf",
+      "subject_raw": "Chemical Reaction Engineering [BACHE203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 767406,
+      "sha256": "d0279ed26e2502a8dd9fc0b6e34d10dc4e00b41cf417e647f52cc1d174fe8eb7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791565640463-qpw52sp5a.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791565640463-qpw52sp5a.jpg"
+    },
+    {
+      "_id": "6b07f081eb023ef428b1eb8d",
+      "filename": "2026-2027__Fall__FAT__C1__Vellore__28b1eb8d.pdf",
+      "local_path": "papers/BACHE203__Chemical_Reaction_Engineering/2026-2027__Fall__FAT__C1__Vellore__28b1eb8d.pdf",
+      "subject_raw": "Chemical Reaction Engineering [BACHE203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 774472,
+      "sha256": "ae9e07d9877b5a861a720646d0c8aba1e59772337542368307179da933cd9796",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795632559388-vq6govdwpgd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795632559388-vq6govdwpgd.jpg"
+    }
+  ]
+}

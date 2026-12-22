@@ -1,0 +1,66 @@
+{
+  "course_code": "BAMEE204",
+  "course_title": "Fluid Mechanics and Machinery",
+  "course_folder": "BAMEE204__Fluid_Mechanics_and_Machinery",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 1804007,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Fluid Mechanics and Machinery [BAMEE204]"
+  ],
+  "years": {
+    "2026-2027": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "D2": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6af3ff56ec9f0838c3f464d1",
+      "filename": "2026-2027__Fall__CAT-2__D2__Vellore__c3f464d1.pdf",
+      "local_path": "papers/BAMEE204__Fluid_Mechanics_and_Machinery/2026-2027__Fall__CAT-2__D2__Vellore__c3f464d1.pdf",
+      "subject_raw": "Fluid Mechanics and Machinery [BAMEE204]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 576520,
+      "sha256": "652c0c895c5df5453a46f9e3710a39d457b5ba3445f1f11c6d0ed45e13819415",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794032532052-xhpky5zlqc8.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794032532052-xhpky5zlqc8.jpg"
+    },
+    {
+      "_id": "6b03f63417fd1da7ef2e03aa",
+      "filename": "2026-2027__Fall__FAT__D2__Vellore__ef2e03aa.pdf",
+      "local_path": "papers/BAMEE204__Fluid_Mechanics_and_Machinery/2026-2027__Fall__FAT__D2__Vellore__ef2e03aa.pdf",
+      "subject_raw": "Fluid Mechanics and Machinery [BAMEE204]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1227487,
+      "sha256": "0764ab296af22d13beab353c9a5d00cfb48d8796b05ebaad154c92c686850d9d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795336269224-fngx4csgsjc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795336269224-fngx4csgsjc.jpg"
+    }
+  ]
+}

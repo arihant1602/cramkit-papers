@@ -1,0 +1,86 @@
+{
+  "course_code": "BBIT307L",
+  "course_title": "Plant Biotechnology",
+  "course_folder": "BBIT307L__Plant_Biotechnology",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 621575,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Plant Biotechnology [BBIT307L]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "FAT": 3
+  },
+  "slots": {
+    "C1": 1,
+    "C2": 1,
+    "E1": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891cef0f6766a56a03f5df0",
+      "filename": "2024-2025__Fall__FAT__C1__Vellore__a03f5df0.pdf",
+      "local_path": "papers/BBIT307L__Plant_Biotechnology/2024-2025__Fall__FAT__C1__Vellore__a03f5df0.pdf",
+      "subject_raw": "Plant Biotechnology [BBIT307L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 186286,
+      "sha256": "cd399d843cd0eeccc438a2b756025b7f0eb6b4a513c058d7f688ad38a0a10713",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/lexkpdbjtwip5toblkbz.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/lexkpdbjtwip5toblkbz.jpg"
+    },
+    {
+      "_id": "6891cbb9f6766a56a03f5d6c",
+      "filename": "2024-2025__Fall__FAT__C2__Vellore__a03f5d6c.pdf",
+      "local_path": "papers/BBIT307L__Plant_Biotechnology/2024-2025__Fall__FAT__C2__Vellore__a03f5d6c.pdf",
+      "subject_raw": "Plant Biotechnology [BBIT307L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 107175,
+      "sha256": "574841af525dcb075e1f446cb24cb03918f002c3ca709a626e31d64dda64c272",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/xv3qmeb10vrbbb90el9q.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/xv3qmeb10vrbbb90el9q.jpg"
+    },
+    {
+      "_id": "6b06b7f45b80651e87a9cdd6",
+      "filename": "2026-2027__Fall__FAT__E1__Vellore__87a9cdd6.pdf",
+      "local_path": "papers/BBIT307L__Plant_Biotechnology/2026-2027__Fall__FAT__E1__Vellore__87a9cdd6.pdf",
+      "subject_raw": "Plant Biotechnology [BBIT307L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 328114,
+      "sha256": "11da66f4ba780f14aac5e432d00ac2c4ddd7cd8539b8a758186befd119ea4634",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795495417668-qattdtrp28s.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795495417668-qattdtrp28s.jpg"
+    }
+  ]
+}

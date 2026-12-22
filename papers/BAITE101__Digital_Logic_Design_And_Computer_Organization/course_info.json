@@ -1,0 +1,66 @@
+{
+  "course_code": "BAITE101",
+  "course_title": "Digital Logic Design And Computer Organization",
+  "course_folder": "BAITE101__Digital_Logic_Design_And_Computer_Organization",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 319433,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Digital Logic Design And Computer Organization [BAITE101]"
+  ],
+  "years": {
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 2
+  },
+  "slots": {
+    "B1": 1,
+    "B2": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "68a43e86d49fb6a375eb3814",
+      "filename": "2025-2026__Fall__CAT-1__B1__Vellore__75eb3814.pdf",
+      "local_path": "papers/BAITE101__Digital_Logic_Design_And_Computer_Organization/2025-2026__Fall__CAT-1__B1__Vellore__75eb3814.pdf",
+      "subject_raw": "Digital Logic Design And Computer Organization [BAITE101]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 141111,
+      "sha256": "f4296ba9478b8de60d6fa649764ba494d648a6fc7c2b97b8a2c7a73b6f9c75f0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/e9qcflldvv6vxvtsi0jj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/e9qcflldvv6vxvtsi0jj.jpg"
+    },
+    {
+      "_id": "68a43dfa0a64b786f7cc7c79",
+      "filename": "2025-2026__Fall__CAT-1__B2__Vellore__f7cc7c79.pdf",
+      "local_path": "papers/BAITE101__Digital_Logic_Design_And_Computer_Organization/2025-2026__Fall__CAT-1__B2__Vellore__f7cc7c79.pdf",
+      "subject_raw": "Digital Logic Design And Computer Organization [BAITE101]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 178322,
+      "sha256": "cf7d75d10a4567c29687da639b6a887b577ac234d92881306efc17df6a0f7fff",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/gblq5ddfonzwgs2zkcma.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/gblq5ddfonzwgs2zkcma.jpg"
+    }
+  ]
+}

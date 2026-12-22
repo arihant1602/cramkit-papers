@@ -1,0 +1,143 @@
+{
+  "course_code": "BAMEE101",
+  "course_title": "Manufacturing Processes",
+  "course_folder": "BAMEE101__Manufacturing_Processes",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 4327106,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Manufacturing Processes [BAMEE101]"
+  ],
+  "years": {
+    "2025-2026": 2,
+    "2026-2027": 4
+  },
+  "semesters": {
+    "Fall Semester": 6
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "A2": 3,
+    "B1": 1,
+    "C1": 1,
+    "C2": 1
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "68a4ec5242e11a187b8b9d6d",
+      "filename": "2025-2026__Fall__CAT-1__C1__Vellore__7b8b9d6d.pdf",
+      "local_path": "papers/BAMEE101__Manufacturing_Processes/2025-2026__Fall__CAT-1__C1__Vellore__7b8b9d6d.pdf",
+      "subject_raw": "Manufacturing Processes [BAMEE101]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 128267,
+      "sha256": "f9cfc20d77d2d7af3d2f4c62166c932063bbd0ec5f35e57f7d6f0e441688ec0c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/j7hdblmdttfu89yhcdto.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/j7hdblmdttfu89yhcdto.jpg"
+    },
+    {
+      "_id": "68e5121e8deb74bcfed510b4",
+      "filename": "2025-2026__Fall__CAT-2__C2__Vellore__fed510b4.pdf",
+      "local_path": "papers/BAMEE101__Manufacturing_Processes/2025-2026__Fall__CAT-2__C2__Vellore__fed510b4.pdf",
+      "subject_raw": "Manufacturing Processes [BAMEE101]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 325806,
+      "sha256": "d53b03c525b0fd2ed033bf1bc3a7d797df4cf5500b705a9bbe94f4a17ec16393",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759842795729-urixm8ezctj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759842795729-urixm8ezctj.jpg"
+    },
+    {
+      "_id": "6a8064f9da0171a207fc14b4",
+      "filename": "2026-2027__Fall__CAT-1__A2__Vellore__07fc14b4.pdf",
+      "local_path": "papers/BAMEE101__Manufacturing_Processes/2026-2027__Fall__CAT-1__A2__Vellore__07fc14b4.pdf",
+      "subject_raw": "Manufacturing Processes [BAMEE101]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2530639,
+      "sha256": "5ba073e65022c2e33f0744055d1475ccea3961dc351cdea096877cc2972d896d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786718749372-b4bg4ezulqm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786718749372-b4bg4ezulqm.jpg"
+    },
+    {
+      "_id": "6abb59e5c22dd0392ef1bf92",
+      "filename": "2026-2027__Fall__CAT-2__A2__Vellore__2ef1bf92.pdf",
+      "local_path": "papers/BAMEE101__Manufacturing_Processes/2026-2027__Fall__CAT-2__A2__Vellore__2ef1bf92.pdf",
+      "subject_raw": "Manufacturing Processes [BAMEE101]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 340060,
+      "sha256": "d3981a37491f00992d269007a2c446baafbeb986103241ed0abdbb908aa644a1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790587025407-t0pd00bunwe.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790587025407-t0pd00bunwe.jpg"
+    },
+    {
+      "_id": "6af9e17f38d68f1f56b8219f",
+      "filename": "2026-2027__Fall__FAT__A2__Vellore__56b8219f.pdf",
+      "local_path": "papers/BAMEE101__Manufacturing_Processes/2026-2027__Fall__FAT__A2__Vellore__56b8219f.pdf",
+      "subject_raw": "Manufacturing Processes [BAMEE101]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 125252,
+      "sha256": "ee60149998b4f26c56f1e4864e90bd3d06a959ca084c101f1d0c1166f9fc8fba",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794720005701-gjgm4d11d7e.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794720005701-gjgm4d11d7e.jpg"
+    },
+    {
+      "_id": "6afdec7677c67ccd177a4868",
+      "filename": "2026-2027__Fall__FAT__B1__Vellore__177a4868.pdf",
+      "local_path": "papers/BAMEE101__Manufacturing_Processes/2026-2027__Fall__FAT__B1__Vellore__177a4868.pdf",
+      "subject_raw": "Manufacturing Processes [BAMEE101]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 877082,
+      "sha256": "1eded0353ff180a2dc0308b2c548333472dde75597bfe203fe3d12f6af25a5dd",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794935880897-oxeklmhokwo.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794935880897-oxeklmhokwo.jpg"
+    }
+  ]
+}

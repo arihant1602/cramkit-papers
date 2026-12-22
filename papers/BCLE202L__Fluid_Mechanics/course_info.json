@@ -1,0 +1,47 @@
+{
+  "course_code": "BCLE202L",
+  "course_title": "Fluid Mechanics",
+  "course_folder": "BCLE202L__Fluid_Mechanics",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 124653,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Fluid Mechanics [BCLE202L]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "CAT-2": 1
+  },
+  "slots": {
+    "B2": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "68e3baf1e24a164d58a7ef7a",
+      "filename": "2025-2026__Fall__CAT-2__B2__Vellore__58a7ef7a.pdf",
+      "local_path": "papers/BCLE202L__Fluid_Mechanics/2025-2026__Fall__CAT-2__B2__Vellore__58a7ef7a.pdf",
+      "subject_raw": "Fluid Mechanics [BCLE202L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 124653,
+      "sha256": "ce2d529ab20e97d427b53b96e92813b4595f029caea2223ad7a5f05afbb6765b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759754885776-z7t1qgo7xeh.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759754885776-z7t1qgo7xeh.jpg"
+    }
+  ]
+}

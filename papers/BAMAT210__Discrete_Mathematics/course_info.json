@@ -1,0 +1,67 @@
+{
+  "course_code": "BAMAT210",
+  "course_title": "Discrete Mathematics",
+  "course_folder": "BAMAT210__Discrete_Mathematics",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 1665034,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Discrete Mathematics [BAMAT210]"
+  ],
+  "years": {
+    "2026-2027": 2
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6a781fbf174ee8f0938b9f84",
+      "filename": "2026-2027__Fall__CAT-1__A1__Vellore__938b9f84.pdf",
+      "local_path": "papers/BAMAT210__Discrete_Mathematics/2026-2027__Fall__CAT-1__A1__Vellore__938b9f84.pdf",
+      "subject_raw": "Discrete Mathematics [BAMAT210]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 492216,
+      "sha256": "dee17e8657b4d5cc1ef991da2655a43dd76fc6b1e6f4c9b20b5d95dbda3d5c4e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786256905807-acz8vlq9rd8.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786256905807-acz8vlq9rd8.jpg"
+    },
+    {
+      "_id": "6b144281be2b5032c2242d4b",
+      "filename": "2026-2027__Winter__FAT__A1__Vellore__c2242d4b.pdf",
+      "local_path": "papers/BAMAT210__Discrete_Mathematics/2026-2027__Winter__FAT__A1__Vellore__c2242d4b.pdf",
+      "subject_raw": "Discrete Mathematics [BAMAT210]",
+      "year": "2026-2027",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1172818,
+      "sha256": "4a8dec00e83728cab34c8f6d8bad1555b249f541e5e743967f6dc76bb81d166c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796489857167-k88yo84n8cg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796489857167-k88yo84n8cg.jpg"
+    }
+  ]
+}

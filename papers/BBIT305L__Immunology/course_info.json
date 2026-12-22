@@ -1,0 +1,67 @@
+{
+  "course_code": "BBIT305L",
+  "course_title": "Immunology",
+  "course_folder": "BBIT305L__Immunology",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 369374,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Immunology [BBIT305L]"
+  ],
+  "years": {
+    "2024-2025": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 1,
+    "A2": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "689f8ebd18267eada58a9091",
+      "filename": "2024-2025__Fall__CAT-1__A2__Vellore__a58a9091.pdf",
+      "local_path": "papers/BBIT305L__Immunology/2024-2025__Fall__CAT-1__A2__Vellore__a58a9091.pdf",
+      "subject_raw": "Immunology [BBIT305L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 112998,
+      "sha256": "457f57ca46000c91246c27f0a55fbdffe41e5c7356fabec3d29d0ac87e01f684",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ddgdswtrfupqlzs4sqrb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ddgdswtrfupqlzs4sqrb.jpg"
+    },
+    {
+      "_id": "6891cc32f6766a56a03f5d82",
+      "filename": "2024-2025__Fall__FAT__A1__Vellore__a03f5d82.pdf",
+      "local_path": "papers/BBIT305L__Immunology/2024-2025__Fall__FAT__A1__Vellore__a03f5d82.pdf",
+      "subject_raw": "Immunology [BBIT305L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 256376,
+      "sha256": "45d956e54b08def249177d30981362eb976d2539e9a3d32d7877661fb9923f86",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/w80pnlfabr9owe0phslx.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/w80pnlfabr9owe0phslx.jpg"
+    }
+  ]
+}

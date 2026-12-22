@@ -1,0 +1,141 @@
+{
+  "course_code": "BCHE314L",
+  "course_title": "Fuels And Combustion",
+  "course_folder": "BCHE314L__Fuels_And_Combustion",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 3188740,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Fuels And Combustion [BCHE314L]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 6
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "F2": 3,
+    "G1": 3
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "6891c072f6766a56a03f5ba4",
+      "filename": "2024-2025__Fall__CAT-1__G1__Vellore__a03f5ba4.pdf",
+      "local_path": "papers/BCHE314L__Fuels_And_Combustion/2024-2025__Fall__CAT-1__G1__Vellore__a03f5ba4.pdf",
+      "subject_raw": "Fuels And Combustion [BCHE314L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 447574,
+      "sha256": "b3b8c0ed452167a3f890fd74ebd023f970d6040e5d5bfee1eea9f165a47d457f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/z3tafac4fiudnv2z9tmb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/z3tafac4fiudnv2z9tmb.jpg"
+    },
+    {
+      "_id": "6891c1fcf6766a56a03f5bea",
+      "filename": "2024-2025__Fall__CAT-2__G1__Vellore__a03f5bea.pdf",
+      "local_path": "papers/BCHE314L__Fuels_And_Combustion/2024-2025__Fall__CAT-2__G1__Vellore__a03f5bea.pdf",
+      "subject_raw": "Fuels And Combustion [BCHE314L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 541226,
+      "sha256": "068deaff03959a45418bcbd1fa30aa0759ee5265bd19471916370198d4543148",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ivlteutzlx5hndhal5w4.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ivlteutzlx5hndhal5w4.jpg"
+    },
+    {
+      "_id": "69312ac2f89dedd93c6526c2",
+      "filename": "2024-2025__Fall__FAT__G1__Vellore__3c6526c2.pdf",
+      "local_path": "papers/BCHE314L__Fuels_And_Combustion/2024-2025__Fall__FAT__G1__Vellore__3c6526c2.pdf",
+      "subject_raw": "Fuels And Combustion [BCHE314L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 213633,
+      "sha256": "17ab86cf663b1d04ca0e5a81fce0f8d9b330a6121b770c069147df06b67a944f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764795791545-x3x4187q52c.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764795791545-x3x4187q52c.jpg"
+    },
+    {
+      "_id": "68e607915648a950d95b48ce",
+      "filename": "2025-2026__Fall__CAT-1__F2__Vellore__d95b48ce.pdf",
+      "local_path": "papers/BCHE314L__Fuels_And_Combustion/2025-2026__Fall__CAT-1__F2__Vellore__d95b48ce.pdf",
+      "subject_raw": "Fuels And Combustion [BCHE314L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 72994,
+      "sha256": "be4d75d3ba7f479fc5ebe4c633bc5e39f179730ba28795a0d0b85cdddfca9cc3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759905610073-3n03ob0fncy.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759905610073-3n03ob0fncy.jpg"
+    },
+    {
+      "_id": "692f6be97f7878e5cf96ad93",
+      "filename": "2025-2026__Fall__CAT-2__F2__Vellore__cf96ad93.pdf",
+      "local_path": "papers/BCHE314L__Fuels_And_Combustion/2025-2026__Fall__CAT-2__F2__Vellore__cf96ad93.pdf",
+      "subject_raw": "Fuels And Combustion [BCHE314L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 898447,
+      "sha256": "d01281ba2aa7ec300a309f24982d6c53c5cf9fa07476c77b370fe0bbe9c9cf46",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764696155890-xo8qnda5yg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764696155890-xo8qnda5yg.jpg"
+    },
+    {
+      "_id": "692ff96e9ab6275e5eb6fac0",
+      "filename": "2025-2026__Fall__FAT__F2__Vellore__5eb6fac0.pdf",
+      "local_path": "papers/BCHE314L__Fuels_And_Combustion/2025-2026__Fall__FAT__F2__Vellore__5eb6fac0.pdf",
+      "subject_raw": "Fuels And Combustion [BCHE314L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1014866,
+      "sha256": "d0d4013d2e74500725f264948da4ca53ec4376ddbee8eca59dbd040f5f326f97",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764743731270-vdthg41zsqo.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764743731270-vdthg41zsqo.jpg"
+    }
+  ]
+}

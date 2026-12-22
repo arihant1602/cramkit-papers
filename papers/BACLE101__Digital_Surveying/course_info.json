@@ -1,0 +1,107 @@
+{
+  "course_code": "BACLE101",
+  "course_title": "Digital Surveying",
+  "course_folder": "BACLE101__Digital_Surveying",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 7417210,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Digital Surveying [BACLE101]"
+  ],
+  "years": {
+    "2025-2026": 3,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 3,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "A1": 1,
+    "A2": 1,
+    "C1": 2
+  },
+  "campuses": {
+    "Chennai": 1,
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69fb1ed3c3f2a9a5a9c6d0d6",
+      "filename": "2025-2026__Fall__CAT-1__A1__Vellore__a9c6d0d6.pdf",
+      "local_path": "papers/BACLE101__Digital_Surveying/2025-2026__Fall__CAT-1__A1__Vellore__a9c6d0d6.pdf",
+      "subject_raw": "Digital Surveying [BACLE101]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 945769,
+      "sha256": "90ae293820b16091805418afac7f5aa43ad03e12573a1752dcfd6984f4cb701f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777921354532-bchga3mzo4h.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777921354532-bchga3mzo4h.jpg"
+    },
+    {
+      "_id": "68a4efa0aec7471376a3bc66",
+      "filename": "2025-2026__Fall__CAT-1__C1__Vellore__76a3bc66.pdf",
+      "local_path": "papers/BACLE101__Digital_Surveying/2025-2026__Fall__CAT-1__C1__Vellore__76a3bc66.pdf",
+      "subject_raw": "Digital Surveying [BACLE101]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3718279,
+      "sha256": "e5dc2269d77008d6be5fb06566ef2bd7a59627e407e1f7a5fabd8b1744329ea9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/sak1mmdooiwew0djoexg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/sak1mmdooiwew0djoexg.jpg"
+    },
+    {
+      "_id": "69fb1f7416777f92c88b13f5",
+      "filename": "2025-2026__Winter__FAT__C1__Vellore__c88b13f5.pdf",
+      "local_path": "papers/BACLE101__Digital_Surveying/2025-2026__Winter__FAT__C1__Vellore__c88b13f5.pdf",
+      "subject_raw": "Digital Surveying [BACLE101]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1329682,
+      "sha256": "ee115a6542b2b834b5434a3e900b527a1859d4840a972b658ea90252e642b7e4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777921438528-9r8zbrlb03m.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777921438528-9r8zbrlb03m.jpg"
+    },
+    {
+      "_id": "6afdebbc77c67ccd177a4780",
+      "filename": "2026-2027__Fall__FAT__A2__Chennai__177a4780.pdf",
+      "local_path": "papers/BACLE101__Digital_Surveying/2026-2027__Fall__FAT__A2__Chennai__177a4780.pdf",
+      "subject_raw": "Digital Surveying [BACLE101]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Chennai",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1423480,
+      "sha256": "b69cc09e507b208b51af21efeec21875662fd7457dfda9a452f236b9bb37b8a6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794932333615-132ga6xpda3.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794932333615-132ga6xpda3.jpg"
+    }
+  ]
+}

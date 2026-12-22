@@ -1,0 +1,47 @@
+{
+  "course_code": "BBIT302L",
+  "course_title": "Genetic Engineering",
+  "course_folder": "BBIT302L__Genetic_Engineering",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 158497,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Genetic Engineering [BBIT302L]"
+  ],
+  "years": {
+    "2024-2025": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "6891c8e1f6766a56a03f5cfe",
+      "filename": "2024-2025__Fall__FAT__B1__Vellore__a03f5cfe.pdf",
+      "local_path": "papers/BBIT302L__Genetic_Engineering/2024-2025__Fall__FAT__B1__Vellore__a03f5cfe.pdf",
+      "subject_raw": "Genetic Engineering [BBIT302L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 158497,
+      "sha256": "b6d60f938c0bcf82543ddfd3edc3dfe8a9a8af218dc955a0aa5eaf864f290dde",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/u3wh7fseootusnxw6chs.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/u3wh7fseootusnxw6chs.jpg"
+    }
+  ]
+}

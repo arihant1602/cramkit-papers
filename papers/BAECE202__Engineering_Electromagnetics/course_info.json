@@ -1,0 +1,104 @@
+{
+  "course_code": "BAECE202",
+  "course_title": "Engineering Electromagnetics",
+  "course_folder": "BAECE202__Engineering_Electromagnetics",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 1764140,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Engineering Electromagnetics [BAECE202]"
+  ],
+  "years": {
+    "2026-2027": 4
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 4
+  },
+  "campuses": {
+    "Chennai": 1,
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6a7ab27cfe5d9e1ce08fa857",
+      "filename": "2026-2027__Fall__CAT-1__C1__Vellore__e08fa857.pdf",
+      "local_path": "papers/BAECE202__Engineering_Electromagnetics/2026-2027__Fall__CAT-1__C1__Vellore__e08fa857.pdf",
+      "subject_raw": "Engineering Electromagnetics [BAECE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 757399,
+      "sha256": "9d2840607b8f93e73ff6b4807344965dec0c19e80b444a1059b60d77428fc053",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786425980260-bmxq6slz3bj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786425980260-bmxq6slz3bj.jpg"
+    },
+    {
+      "_id": "6a7c1d401c9ff202d8bf3dd9",
+      "filename": "2026-2027__Fall__CAT-1__C1__Chennai__d8bf3dd9.pdf",
+      "local_path": "papers/BAECE202__Engineering_Electromagnetics/2026-2027__Fall__CAT-1__C1__Chennai__d8bf3dd9.pdf",
+      "subject_raw": "Engineering Electromagnetics [BAECE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Chennai",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 216351,
+      "sha256": "ef83c200526b072254b9ddb38f26738898e90196b75e42e41bf8baa8a836109e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786343756762-ivn9d3ed5h.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786343756762-ivn9d3ed5h.jpg"
+    },
+    {
+      "_id": "6abfe493b0f3114524d45fe9",
+      "filename": "2026-2027__Fall__CAT-2__C1__Vellore__24d45fe9.pdf",
+      "local_path": "papers/BAECE202__Engineering_Electromagnetics/2026-2027__Fall__CAT-2__C1__Vellore__24d45fe9.pdf",
+      "subject_raw": "Engineering Electromagnetics [BAECE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 517169,
+      "sha256": "03ba2af0fa425feb3480b2aadc83887227ebc04aaa2dc263b5d1fa894d0694d3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790960787720-97frqb2oxy6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790960787720-97frqb2oxy6.jpg"
+    },
+    {
+      "_id": "6afdefd177c67ccd177a4dfa",
+      "filename": "2026-2027__Fall__FAT__C1__Vellore__177a4dfa.pdf",
+      "local_path": "papers/BAECE202__Engineering_Electromagnetics/2026-2027__Fall__FAT__C1__Vellore__177a4dfa.pdf",
+      "subject_raw": "Engineering Electromagnetics [BAECE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 273221,
+      "sha256": "dea19df34045d7680c5695e52022bb3594f5fc3123ecef951ec396484dc5b4f5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794991888894-xfbssff0d7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794991888894-xfbssff0d7.jpg"
+    }
+  ]
+}

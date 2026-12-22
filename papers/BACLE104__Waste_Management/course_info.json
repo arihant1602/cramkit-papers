@@ -1,0 +1,66 @@
+{
+  "course_code": "BACLE104",
+  "course_title": "Waste Management",
+  "course_folder": "BACLE104__Waste_Management",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 801647,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Waste Management [BACLE104]"
+  ],
+  "years": {
+    "2026-2027": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1
+  },
+  "slots": {
+    "F2": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6a845f42c248c05e57776871",
+      "filename": "2026-2027__Fall__CAT-1__F2__Vellore__57776871.pdf",
+      "local_path": "papers/BACLE104__Waste_Management/2026-2027__Fall__CAT-1__F2__Vellore__57776871.pdf",
+      "subject_raw": "Waste Management [BACLE104]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 226717,
+      "sha256": "233efb5e06720447dbed12357cbd1d40ec39c49adc54b5101b3bc44eb64f4643",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786901707365-xyol6zeqd4t.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786901707365-xyol6zeqd4t.jpg"
+    },
+    {
+      "_id": "6af3918c37e049a4d50bc3ab",
+      "filename": "2026-2027__Fall__CAT-2__F2__Vellore__d50bc3ab.pdf",
+      "local_path": "papers/BACLE104__Waste_Management/2026-2027__Fall__CAT-2__F2__Vellore__d50bc3ab.pdf",
+      "subject_raw": "Waste Management [BACLE104]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 574930,
+      "sha256": "a52faef876817a2887a322fe89dee4f9970aaa2cd9edd2f4af8780eab8265414",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791316083915-7h6hlcpu0xk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791316083915-7h6hlcpu0xk.jpg"
+    }
+  ]
+}

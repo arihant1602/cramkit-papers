@@ -1,0 +1,85 @@
+{
+  "course_code": "BACHE101",
+  "course_title": "Chemical Engineering Thermodynamics",
+  "course_folder": "BACHE101__Chemical_Engineering_Thermodynamics",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2694671,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Chemical Engineering Thermodynamics [BACHE101]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68a37e1ac490ccf62dda70c7",
+      "filename": "2025-2026__Fall__CAT-1__A1__Vellore__2dda70c7.pdf",
+      "local_path": "papers/BACHE101__Chemical_Engineering_Thermodynamics/2025-2026__Fall__CAT-1__A1__Vellore__2dda70c7.pdf",
+      "subject_raw": "Chemical Engineering Thermodynamics [BACHE101]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 517653,
+      "sha256": "18dc0c8f8373692723bc2c4eb332894e1f580df93f31c12a748dda6b9b47d0d9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/hi4qoqqmlff0gki98wxf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/hi4qoqqmlff0gki98wxf.jpg"
+    },
+    {
+      "_id": "68e5df965c850995823e6d58",
+      "filename": "2025-2026__Fall__CAT-2__A1__Vellore__823e6d58.pdf",
+      "local_path": "papers/BACHE101__Chemical_Engineering_Thermodynamics/2025-2026__Fall__CAT-2__A1__Vellore__823e6d58.pdf",
+      "subject_raw": "Chemical Engineering Thermodynamics [BACHE101]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1409947,
+      "sha256": "8519a370c31f0a5d3ec23fd539ce801940daf22f9748c89d71c5384d255d0c07",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759892452887-x9axji998p.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759892452887-x9axji998p.jpg"
+    },
+    {
+      "_id": "691d04d3886d72a5836bf707",
+      "filename": "2025-2026__Fall__FAT__A1__Vellore__836bf707.pdf",
+      "local_path": "papers/BACHE101__Chemical_Engineering_Thermodynamics/2025-2026__Fall__FAT__A1__Vellore__836bf707.pdf",
+      "subject_raw": "Chemical Engineering Thermodynamics [BACHE101]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 767071,
+      "sha256": "21c111a729e901c676e86242db2240d18190086f936008221907317f672a873c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763452327038-pfmo0wqedm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763452327038-pfmo0wqedm.jpg"
+    }
+  ]
+}

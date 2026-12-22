@@ -1,0 +1,122 @@
+{
+  "course_code": "BAITE201",
+  "course_title": "Operating System Principles",
+  "course_folder": "BAITE201__Operating_System_Principles",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 5558868,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Operating System Principles [BAITE201]"
+  ],
+  "years": {
+    "2026-2027": 5
+  },
+  "semesters": {
+    "Fall Semester": 5
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "G1": 3,
+    "G2": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6b1447ed90bd6d99c1cfe058",
+      "filename": "2026-2027__Fall__CAT-1__G1__Vellore__c1cfe058.pdf",
+      "local_path": "papers/BAITE201__Operating_System_Principles/2026-2027__Fall__CAT-1__G1__Vellore__c1cfe058.pdf",
+      "subject_raw": "Operating System Principles [BAITE201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1888517,
+      "sha256": "62f3bcd3d7d70166b5f84f8d3c69d9d5583614db24e457a5fe114b4d965676ed",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796491245140-b8mx2rf8nyl.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796491245140-b8mx2rf8nyl.jpg"
+    },
+    {
+      "_id": "6b1447c0a2b61c01dc363f3c",
+      "filename": "2026-2027__Fall__CAT-1__G2__Vellore__dc363f3c.pdf",
+      "local_path": "papers/BAITE201__Operating_System_Principles/2026-2027__Fall__CAT-1__G2__Vellore__dc363f3c.pdf",
+      "subject_raw": "Operating System Principles [BAITE201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1754649,
+      "sha256": "b287e861ec90153314a1e21a10d9f345aedbf02e30635ce2082facff0457ff78",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796491200276-9v6uosfazp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796491200276-9v6uosfazp.jpg"
+    },
+    {
+      "_id": "6b14481da2b61c01dc363f52",
+      "filename": "2026-2027__Fall__CAT-2__G1__Vellore__dc363f52.pdf",
+      "local_path": "papers/BAITE201__Operating_System_Principles/2026-2027__Fall__CAT-2__G1__Vellore__dc363f52.pdf",
+      "subject_raw": "Operating System Principles [BAITE201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1201402,
+      "sha256": "5c248ce178af3fec10250f1944c351689d84bf1a82ec6188091ae5de119290b3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796491292839-372sbmhfjwv.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796491292839-372sbmhfjwv.jpg"
+    },
+    {
+      "_id": "6b14458690bd6d99c1cfe026",
+      "filename": "2026-2027__Fall__CAT-2__G2__Vellore__c1cfe026.pdf",
+      "local_path": "papers/BAITE201__Operating_System_Principles/2026-2027__Fall__CAT-2__G2__Vellore__c1cfe026.pdf",
+      "subject_raw": "Operating System Principles [BAITE201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 219817,
+      "sha256": "79730efd248a76dc0ae4291c0a59fcef926aac9553d83f3f1038a621727bb4e1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796490630397-amf2l5emov.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796490630397-amf2l5emov.jpg"
+    },
+    {
+      "_id": "6b14486f6a75d858041d4055",
+      "filename": "2026-2027__Fall__FAT__G1__Vellore_AK__041d4055.pdf",
+      "local_path": "papers/BAITE201__Operating_System_Principles/2026-2027__Fall__FAT__G1__Vellore_AK__041d4055.pdf",
+      "subject_raw": "Operating System Principles [BAITE201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 494483,
+      "sha256": "041e20957ae397e00a593ff274bde934b53e4c65462a201c8194d5c4ab368a7c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796491375164-tvhq61o06c.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796491375164-tvhq61o06c.jpg"
+    }
+  ]
+}

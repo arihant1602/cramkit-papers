@@ -1,0 +1,124 @@
+{
+  "course_code": "BACSE201",
+  "course_title": "Models of Computation",
+  "course_folder": "BACSE201__Models_of_Computation",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 3734137,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Models of Computation [BACSE201]"
+  ],
+  "years": {
+    "2025-2026": 1,
+    "2026-2027": 4
+  },
+  "semesters": {
+    "Fall Semester": 5
+  },
+  "exams": {
+    "CAT-1": 3,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 2,
+    "A2": 3
+  },
+  "campuses": {
+    "Chennai": 2,
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6a7c606d969f9b3206325f9d",
+      "filename": "2025-2026__Fall__CAT-1__A2__Chennai__06325f9d.pdf",
+      "local_path": "papers/BACSE201__Models_of_Computation/2025-2026__Fall__CAT-1__A2__Chennai__06325f9d.pdf",
+      "subject_raw": "Models of Computation [BACSE201]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Chennai",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1501273,
+      "sha256": "94ec385f449d8a0ac79e0fbb6e3c1569380bbfa6bda03a375cb134fe97c25aab",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786360032874-qupyqiae9ug.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786360032874-qupyqiae9ug.jpg"
+    },
+    {
+      "_id": "6a7c5fba969f9b3206325dcc",
+      "filename": "2026-2027__Fall__CAT-1__A1__Chennai__06325dcc.pdf",
+      "local_path": "papers/BACSE201__Models_of_Computation/2026-2027__Fall__CAT-1__A1__Chennai__06325dcc.pdf",
+      "subject_raw": "Models of Computation [BACSE201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Chennai",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 906725,
+      "sha256": "816b11b36e0a9292470d14124478bdad3496511c888392f7fadbfac358970673",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786360002776-5j71lm2tt2w.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786360002776-5j71lm2tt2w.jpg"
+    },
+    {
+      "_id": "6a7ecdff5ef6f438a56c7aa0",
+      "filename": "2026-2027__Fall__CAT-1__A2__Vellore__a56c7aa0.pdf",
+      "local_path": "papers/BACSE201__Models_of_Computation/2026-2027__Fall__CAT-1__A2__Vellore__a56c7aa0.pdf",
+      "subject_raw": "Models of Computation [BACSE201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 250398,
+      "sha256": "c08c987572492b8cf0c93898367bbe913203554e2a5a3abdbd7d6bbc80f5c579",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786642344664-0m1w4sk35erq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786642344664-0m1w4sk35erq.jpg"
+    },
+    {
+      "_id": "6abcc934b3af9188435d5661",
+      "filename": "2026-2027__Fall__CAT-2__A2__Vellore__435d5661.pdf",
+      "local_path": "papers/BACSE201__Models_of_Computation/2026-2027__Fall__CAT-2__A2__Vellore__435d5661.pdf",
+      "subject_raw": "Models of Computation [BACSE201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 311677,
+      "sha256": "bbc77770f34f64638b703dbf7953f3b04801473942e7e018cba369c09fd8416b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790757172103-98h34blnt2h.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790757172103-98h34blnt2h.jpg"
+    },
+    {
+      "_id": "6af57b24ab711d28702bf3e0",
+      "filename": "2026-2027__Fall__FAT__A1__Vellore__702bf3e0.pdf",
+      "local_path": "papers/BACSE201__Models_of_Computation/2026-2027__Fall__FAT__A1__Vellore__702bf3e0.pdf",
+      "subject_raw": "Models of Computation [BACSE201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 764064,
+      "sha256": "3b6d5536e417d834b1e931e83148946d6dac359167e9ed09ffdacdc751010844",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794471530686-uwnep056mtj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794471530686-uwnep056mtj.jpg"
+    }
+  ]
+}

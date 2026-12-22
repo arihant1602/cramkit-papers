@@ -1,0 +1,47 @@
+{
+  "course_code": "BCLE211L",
+  "course_title": "Urban Planning and Development",
+  "course_folder": "BCLE211L__Urban_Planning_and_Development",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 984305,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Urban Planning and Development [BCLE211L]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "69eb5764c8d8a9e502ab5e03",
+      "filename": "2025-2026__Winter__FAT__A1__Vellore__02ab5e03.pdf",
+      "local_path": "papers/BCLE211L__Urban_Planning_and_Development/2025-2026__Winter__FAT__A1__Vellore__02ab5e03.pdf",
+      "subject_raw": "Urban Planning and Development [BCLE211L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 984305,
+      "sha256": "ebb6012a984653fff128de53b811685997f59625f832e3f31ce62b4b9eeda312",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777031011789-o3xodm2pdl.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777031011789-o3xodm2pdl.jpg"
+    }
+  ]
+}

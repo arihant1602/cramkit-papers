@@ -1,0 +1,66 @@
+{
+  "course_code": "BAHUM106",
+  "course_title": "Microeconomics",
+  "course_folder": "BAHUM106__Microeconomics",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 361376,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Microeconomics [BAHUM106]"
+  ],
+  "years": {
+    "2026-2027": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 2
+  },
+  "slots": {
+    "C2": 1,
+    "G1": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6a7f4555d9bf5745a0cc0b4c",
+      "filename": "2026-2027__Fall__CAT-1__C2__Vellore__a0cc0b4c.pdf",
+      "local_path": "papers/BAHUM106__Microeconomics/2026-2027__Fall__CAT-1__C2__Vellore__a0cc0b4c.pdf",
+      "subject_raw": "Microeconomics [BAHUM106]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 164593,
+      "sha256": "04c9339aae213210eccaaa447f05ca0d6a8d3593f19f536f1210d2d068563c37",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786725717467-3c7q0pvxz3z.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786725717467-3c7q0pvxz3z.jpg"
+    },
+    {
+      "_id": "6a81518ba107bf59c15e3fdf",
+      "filename": "2026-2027__Fall__CAT-1__G1__Vellore__c15e3fdf.pdf",
+      "local_path": "papers/BAHUM106__Microeconomics/2026-2027__Fall__CAT-1__G1__Vellore__c15e3fdf.pdf",
+      "subject_raw": "Microeconomics [BAHUM106]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 196783,
+      "sha256": "2b3d6ef34ab767e039bb39e64387ef4db2e0de34c8fafdc1b8bfdce9413838a1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786859915322-7j41m81unet.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786859915322-7j41m81unet.jpg"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "course_code": "BARB101L",
+  "course_title": "Arabic",
+  "course_folder": "BARB101L__Arabic",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2119362,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Arabic [BARB101L]"
+  ],
+  "years": {
+    "2024-2025": 1,
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "A2": 1,
+    "B2": 1,
+    "C2": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68a9569b9d03f9d0d58fbbc3",
+      "filename": "2024-2025__Winter__CAT-1__A2__Vellore__d58fbbc3.pdf",
+      "local_path": "papers/BARB101L__Arabic/2024-2025__Winter__CAT-1__A2__Vellore__d58fbbc3.pdf",
+      "subject_raw": "Arabic [BARB101L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 545902,
+      "sha256": "2adbf69b65a008aef1b5669cc3f18f33dae864163d89b0c267fe1806252c9bbc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/shli7thq5v1sufazl8hg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/shli7thq5v1sufazl8hg.jpg"
+    },
+    {
+      "_id": "699b54867ba6c1be1a63977c",
+      "filename": "2025-2026__Winter__CAT-1__C2__Vellore__1a63977c.pdf",
+      "local_path": "papers/BARB101L__Arabic/2025-2026__Winter__CAT-1__C2__Vellore__1a63977c.pdf",
+      "subject_raw": "Arabic [BARB101L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 251171,
+      "sha256": "7d17fdfe1dca9a51eeebff9458010e7d3a982769a465bda75eccb226701e0582",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769683838514-zqrxslwe3z.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769683838514-zqrxslwe3z.jpg"
+    },
+    {
+      "_id": "692bd11a66ef517360d1203c",
+      "filename": "2025-2026__Fall__FAT__B2__Vellore__60d1203c.pdf",
+      "local_path": "papers/BARB101L__Arabic/2025-2026__Fall__FAT__B2__Vellore__60d1203c.pdf",
+      "subject_raw": "Arabic [BARB101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1322289,
+      "sha256": "2f6df4e657173eb056cc10a46461af0c0cbbfa03924a4875157c5d10b385d8c0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764408901927-yuegah7v2qh.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764408901927-yuegah7v2qh.jpg"
+    }
+  ]
+}

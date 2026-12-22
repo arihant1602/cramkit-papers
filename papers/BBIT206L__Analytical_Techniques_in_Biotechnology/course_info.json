@@ -1,0 +1,143 @@
+{
+  "course_code": "BBIT206L",
+  "course_title": "Analytical Techniques in Biotechnology",
+  "course_folder": "BBIT206L__Analytical_Techniques_in_Biotechnology",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 5023798,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Analytical Techniques in Biotechnology [BBIT206L]"
+  ],
+  "years": {
+    "2025-2026": 5,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 5
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "A1": 3,
+    "A2": 2,
+    "F1": 1
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "69ea47daa76ee96607458cc2",
+      "filename": "2025-2026__Winter__CAT-1__A1__Vellore__07458cc2.pdf",
+      "local_path": "papers/BBIT206L__Analytical_Techniques_in_Biotechnology/2025-2026__Winter__CAT-1__A1__Vellore__07458cc2.pdf",
+      "subject_raw": "Analytical Techniques in Biotechnology [BBIT206L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 534754,
+      "sha256": "29faa82b3acb6b1efbcb8e8861d8f1d5432430b0c81d306a3e70b3b65e516e6b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776953663652-i36vyoexze8.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776953663652-i36vyoexze8.jpg"
+    },
+    {
+      "_id": "6a037dbd7a26819d848e5ace",
+      "filename": "2025-2026__Winter__CAT-2__A1__Vellore__848e5ace.pdf",
+      "local_path": "papers/BBIT206L__Analytical_Techniques_in_Biotechnology/2025-2026__Winter__CAT-2__A1__Vellore__848e5ace.pdf",
+      "subject_raw": "Analytical Techniques in Biotechnology [BBIT206L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1134986,
+      "sha256": "356b2b269836624d96a6a18b53cff3c26f44c72f5dc9aad2d267fa4c643f9074",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778161288866-0a1ql9g9270y.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778161288866-0a1ql9g9270y.jpg"
+    },
+    {
+      "_id": "69ea48530e2ad63a284e33f5",
+      "filename": "2025-2026__Winter__CAT-2__A2__Vellore__284e33f5.pdf",
+      "local_path": "papers/BBIT206L__Analytical_Techniques_in_Biotechnology/2025-2026__Winter__CAT-2__A2__Vellore__284e33f5.pdf",
+      "subject_raw": "Analytical Techniques in Biotechnology [BBIT206L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 867575,
+      "sha256": "1cc3473b546b3d8c8d2320b3d7c32a657e5a4eb19e1e7d1a5819f884cd237fbd",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776953648835-vjoydic2fx.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776953648835-vjoydic2fx.jpg"
+    },
+    {
+      "_id": "6a037f146d0c899a009eaa21",
+      "filename": "2025-2026__Winter__FAT__A1__Vellore__009eaa21.pdf",
+      "local_path": "papers/BBIT206L__Analytical_Techniques_in_Biotechnology/2025-2026__Winter__FAT__A1__Vellore__009eaa21.pdf",
+      "subject_raw": "Analytical Techniques in Biotechnology [BBIT206L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1263728,
+      "sha256": "eefbf191c520c7e1809bd62971c5756e5b7844a6c759a5fe719441e84b37d2af",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778161369346-cns3zewnko6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778161369346-cns3zewnko6.jpg"
+    },
+    {
+      "_id": "69ea0311f34f13e88263438a",
+      "filename": "2025-2026__Winter__FAT__A2__Vellore__8263438a.pdf",
+      "local_path": "papers/BBIT206L__Analytical_Techniques_in_Biotechnology/2025-2026__Winter__FAT__A2__Vellore__8263438a.pdf",
+      "subject_raw": "Analytical Techniques in Biotechnology [BBIT206L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 994038,
+      "sha256": "9cde94d1a5da936ec07b28e1821d2c780f913f15e5972c4eb5602a799740e6a7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776941077224-xphe0szjo5.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776941077224-xphe0szjo5.jpg"
+    },
+    {
+      "_id": "6ab7bf740817999ef0dc563a",
+      "filename": "2026-2027__Fall__CAT-1__F1__Vellore__f0dc563a.pdf",
+      "local_path": "papers/BBIT206L__Analytical_Techniques_in_Biotechnology/2026-2027__Fall__CAT-1__F1__Vellore__f0dc563a.pdf",
+      "subject_raw": "Analytical Techniques in Biotechnology [BBIT206L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 228717,
+      "sha256": "d914415c57c58c4dfef5a9aaa43e8ec6231400d4e03f3d6e754380ecc78ad15c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1788190655224-6gucpuk6y6w.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1788190655224-6gucpuk6y6w.jpg"
+    }
+  ]
+}

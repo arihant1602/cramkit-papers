@@ -1,0 +1,141 @@
+{
+  "course_code": "BCHE203L",
+  "course_title": "Chemical Process Calculations",
+  "course_folder": "BCHE203L__Chemical_Process_Calculations",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 4234718,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Chemical Process Calculations [BCHE203L]"
+  ],
+  "years": {
+    "2024-2025": 4,
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 6
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2,
+    "FAT": 3
+  },
+  "slots": {
+    "A1": 5,
+    "A2": 1
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "6891c5d5f6766a56a03f5c85",
+      "filename": "2024-2025__Fall__CAT-1__A1__Vellore__a03f5c85.pdf",
+      "local_path": "papers/BCHE203L__Chemical_Process_Calculations/2024-2025__Fall__CAT-1__A1__Vellore__a03f5c85.pdf",
+      "subject_raw": "Chemical Process Calculations [BCHE203L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 174659,
+      "sha256": "149d17396b69dfd27725f3c14de1bfed4dfee6c9ccaa9a4f942d91f83f230ef6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/cvmhinmnzldljlz3m3wp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/cvmhinmnzldljlz3m3wp.jpg"
+    },
+    {
+      "_id": "6891c312f6766a56a03f5c19",
+      "filename": "2024-2025__Fall__CAT-2__A1__Vellore__a03f5c19.pdf",
+      "local_path": "papers/BCHE203L__Chemical_Process_Calculations/2024-2025__Fall__CAT-2__A1__Vellore__a03f5c19.pdf",
+      "subject_raw": "Chemical Process Calculations [BCHE203L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 886193,
+      "sha256": "0c9dd26118fef7410708eecf6421f847b4bfe70efa056378b7dfd9292051af40",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/xoiscdqs7a0t9n22uqes.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/xoiscdqs7a0t9n22uqes.jpg"
+    },
+    {
+      "_id": "6891bdf5f6766a56a03f5b39",
+      "filename": "2024-2025__Fall__FAT__A1__Vellore__a03f5b39.pdf",
+      "local_path": "papers/BCHE203L__Chemical_Process_Calculations/2024-2025__Fall__FAT__A1__Vellore__a03f5b39.pdf",
+      "subject_raw": "Chemical Process Calculations [BCHE203L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1880373,
+      "sha256": "74c1ab48d30c596879a1bece8ce36d5705cbc8099950c992473a6fc3295dc16c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/rdpwev83dpmqcxp3o4ze.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/rdpwev83dpmqcxp3o4ze.jpg"
+    },
+    {
+      "_id": "6891c495f6766a56a03f5c59",
+      "filename": "2024-2025__Fall__FAT__A2__Vellore__a03f5c59.pdf",
+      "local_path": "papers/BCHE203L__Chemical_Process_Calculations/2024-2025__Fall__FAT__A2__Vellore__a03f5c59.pdf",
+      "subject_raw": "Chemical Process Calculations [BCHE203L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 320545,
+      "sha256": "4d0712cdca56a39191d57115846174eae99d801e3142992af6526d1a768355fa",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/krzhsq76hxm3we92okc3.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/krzhsq76hxm3we92okc3.jpg"
+    },
+    {
+      "_id": "699f21c837b548064ea4c4a5",
+      "filename": "2025-2026__Fall__CAT-2__A1__Vellore__4ea4c4a5.pdf",
+      "local_path": "papers/BCHE203L__Chemical_Process_Calculations/2025-2026__Fall__CAT-2__A1__Vellore__4ea4c4a5.pdf",
+      "subject_raw": "Chemical Process Calculations [BCHE203L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 161500,
+      "sha256": "18f5741ecbf5ed2a12030829fac5e5cffe8bd9d24f09f62af66fd6f9511ab4cf",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1761336069865-e4jgtcwpcug.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1761336069865-e4jgtcwpcug.jpg"
+    },
+    {
+      "_id": "691b64ece1b8d32bd89b652d",
+      "filename": "2025-2026__Fall__FAT__A1__Vellore__d89b652d.pdf",
+      "local_path": "papers/BCHE203L__Chemical_Process_Calculations/2025-2026__Fall__FAT__A1__Vellore__d89b652d.pdf",
+      "subject_raw": "Chemical Process Calculations [BCHE203L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 811448,
+      "sha256": "6dd427772d4b20011c24fd78a9251d211118e0741c9562f052aaa3ca3655f176",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763388639436-8u59l0k41cs.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763388639436-8u59l0k41cs.jpg"
+    }
+  ]
+}

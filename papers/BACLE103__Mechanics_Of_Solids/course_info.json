@@ -1,0 +1,47 @@
+{
+  "course_code": "BACLE103",
+  "course_title": "Mechanics Of Solids",
+  "course_folder": "BACLE103__Mechanics_Of_Solids",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 714314,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Mechanics Of Solids [BACLE103]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-2": 1
+  },
+  "slots": {
+    "A1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "69fb1fd492fafe5eec99747d",
+      "filename": "2025-2026__Winter__CAT-2__A1__Vellore__ec99747d.pdf",
+      "local_path": "papers/BACLE103__Mechanics_Of_Solids/2025-2026__Winter__CAT-2__A1__Vellore__ec99747d.pdf",
+      "subject_raw": "Mechanics Of Solids [BACLE103]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 714314,
+      "sha256": "d151a95fad4b99989650e768517bf62690da2962915f6d76175f8851525c4832",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777921679352-fj9eovjcvnd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777921679352-fj9eovjcvnd.jpg"
+    }
+  ]
+}

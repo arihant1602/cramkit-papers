@@ -1,0 +1,122 @@
+{
+  "course_code": "BBIT209L",
+  "course_title": "Molecular Biology",
+  "course_folder": "BBIT209L__Molecular_Biology",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 2284955,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Molecular Biology [BBIT209L]"
+  ],
+  "years": {
+    "2025-2026": 5
+  },
+  "semesters": {
+    "Winter Semester": 5
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "B1": 3,
+    "B2": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "699bdfd2665222fde7ffe543",
+      "filename": "2025-2026__Winter__CAT-1__B1__Vellore__e7ffe543.pdf",
+      "local_path": "papers/BBIT209L__Molecular_Biology/2025-2026__Winter__CAT-1__B1__Vellore__e7ffe543.pdf",
+      "subject_raw": "Molecular Biology [BBIT209L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 98584,
+      "sha256": "2d5b89aa2cc3999b35bf9c574c9b4000df312c81bede6158134f658f580947de",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769970267403-hrbsu64888d.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769970267403-hrbsu64888d.jpg"
+    },
+    {
+      "_id": "699bdf35665222fde7ffe51c",
+      "filename": "2025-2026__Winter__CAT-1__B2__Vellore__e7ffe51c.pdf",
+      "local_path": "papers/BBIT209L__Molecular_Biology/2025-2026__Winter__CAT-1__B2__Vellore__e7ffe51c.pdf",
+      "subject_raw": "Molecular Biology [BBIT209L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 117253,
+      "sha256": "aeebc36a3b0482e3d376c03f9d2ba8e7c388bad0834b1dc0a070134a86128521",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769970156231-1ahhlbzdosq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769970156231-1ahhlbzdosq.jpg"
+    },
+    {
+      "_id": "69b9697d12f64c24cd2cadd9",
+      "filename": "2025-2026__Winter__CAT-2__B1__Vellore__cd2cadd9.pdf",
+      "local_path": "papers/BBIT209L__Molecular_Biology/2025-2026__Winter__CAT-2__B1__Vellore__cd2cadd9.pdf",
+      "subject_raw": "Molecular Biology [BBIT209L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 215680,
+      "sha256": "3d84b08b2082fc91f8c535f7b6a0f806b2b6ff2c6c4153f13fce13e0e24190b1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773752680186-nlfrjskjc3m.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773752680186-nlfrjskjc3m.jpg"
+    },
+    {
+      "_id": "6891d6ccf6766a56a03f5f4c",
+      "filename": "2025-2026__Winter__FAT__B1__Vellore__a03f5f4c.pdf",
+      "local_path": "papers/BBIT209L__Molecular_Biology/2025-2026__Winter__FAT__B1__Vellore__a03f5f4c.pdf",
+      "subject_raw": "Molecular Biology [BBIT209L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 781270,
+      "sha256": "289e28ef99cf1651a4ebb52306639d88aa7ddede9df9f18c798875c6101355c5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ywms0h2lhjgrfxhd6ptl.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ywms0h2lhjgrfxhd6ptl.jpg"
+    },
+    {
+      "_id": "69fb8725dc28f2d3d200a028",
+      "filename": "2025-2026__Winter__FAT__B2__Vellore__d200a028.pdf",
+      "local_path": "papers/BBIT209L__Molecular_Biology/2025-2026__Winter__FAT__B2__Vellore__d200a028.pdf",
+      "subject_raw": "Molecular Biology [BBIT209L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1072168,
+      "sha256": "fda3e31867bd8a68b4ef1ce54d08e798205c2bf38e033b45905bc5476f32dcf0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777975965980-v4dn0x8oyw.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777975965980-v4dn0x8oyw.jpg"
+    }
+  ]
+}

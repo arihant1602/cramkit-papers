@@ -1,0 +1,104 @@
+{
+  "course_code": "BACHE202",
+  "course_title": "Heat Transfer",
+  "course_folder": "BACHE202__Heat_Transfer",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 3858340,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Heat Transfer [BACHE202]"
+  ],
+  "years": {
+    "2026-2027": 4
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 3,
+    "B2": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6a845e4dc248c05e5777672d",
+      "filename": "2026-2027__Fall__CAT-1__B1__Vellore__5777672d.pdf",
+      "local_path": "papers/BACHE202__Heat_Transfer/2026-2027__Fall__CAT-1__B1__Vellore__5777672d.pdf",
+      "subject_raw": "Heat Transfer [BACHE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 470760,
+      "sha256": "46081dc835727bb9c66363b9a877eb3ac4289fd5d464bea759b17d9fe44f5781",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786901590700-cy11nzg7h0o.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786901590700-cy11nzg7h0o.jpg"
+    },
+    {
+      "_id": "6af2a7e0b942f854a72f3dc2",
+      "filename": "2026-2027__Fall__CAT-2__B1__Vellore__a72f3dc2.pdf",
+      "local_path": "papers/BACHE202__Heat_Transfer/2026-2027__Fall__CAT-2__B1__Vellore__a72f3dc2.pdf",
+      "subject_raw": "Heat Transfer [BACHE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 483308,
+      "sha256": "1138f1c5bff49f8db2b29c85f53bbc435e7d3b44073bf68af09479256eacde12",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791316039720-rg9gh9c7tu.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791316039720-rg9gh9c7tu.jpg"
+    },
+    {
+      "_id": "6af2a8a6997722cacbd21a14",
+      "filename": "2026-2027__Fall__CAT-2__B2__Vellore__cbd21a14.pdf",
+      "local_path": "papers/BACHE202__Heat_Transfer/2026-2027__Fall__CAT-2__B2__Vellore__cbd21a14.pdf",
+      "subject_raw": "Heat Transfer [BACHE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1303844,
+      "sha256": "c13193262829adc77bcef8e24ced719280d3c2b0653c286aed6574a134622080",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791565835938-lzza150ddg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791565835938-lzza150ddg.jpg"
+    },
+    {
+      "_id": "6b07f06deb023ef428b1eac2",
+      "filename": "2026-2027__Fall__FAT__B1__Vellore__28b1eac2.pdf",
+      "local_path": "papers/BACHE202__Heat_Transfer/2026-2027__Fall__FAT__B1__Vellore__28b1eac2.pdf",
+      "subject_raw": "Heat Transfer [BACHE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1600428,
+      "sha256": "f5ed69c4852ee52aa4370c310b59207534f2b14af765e82ead1c76a5db6883d9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795632540809-gmgkl4ti814.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795632540809-gmgkl4ti814.jpg"
+    }
+  ]
+}

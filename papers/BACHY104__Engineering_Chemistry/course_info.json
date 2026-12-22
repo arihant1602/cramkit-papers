@@ -1,0 +1,103 @@
+{
+  "course_code": "BACHY104",
+  "course_title": "Engineering Chemistry",
+  "course_folder": "BACHY104__Engineering_Chemistry",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 2848613,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Engineering Chemistry [BACHY104]"
+  ],
+  "years": {
+    "2025-2026": 4
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 4
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "68a6198b23b1cce003ff0064",
+      "filename": "2025-2026__Fall__CAT-1__C1__Vellore__03ff0064.pdf",
+      "local_path": "papers/BACHY104__Engineering_Chemistry/2025-2026__Fall__CAT-1__C1__Vellore__03ff0064.pdf",
+      "subject_raw": "Engineering Chemistry [BACHY104]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 558434,
+      "sha256": "fc1245900ccd86d14af670e3bd73d2864f82b02569b62dd5a20c621b9cac80e5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/avhzrakjbv0cruxj517c.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/avhzrakjbv0cruxj517c.jpg"
+    },
+    {
+      "_id": "690daaaa7bb26b680cc54332",
+      "filename": "2025-2026__Fall__CAT-1__C1__Vellore_AK__0cc54332.pdf",
+      "local_path": "papers/BACHY104__Engineering_Chemistry/2025-2026__Fall__CAT-1__C1__Vellore_AK__0cc54332.pdf",
+      "subject_raw": "Engineering Chemistry [BACHY104]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 189952,
+      "sha256": "9ecb08f7001008ac55a184951d46a32ff6c28bae21271f1a5fbee604cf52cd82",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1762365232219-aaylb2onv2d.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1762365232219-aaylb2onv2d.jpg"
+    },
+    {
+      "_id": "68e5dfb7d21dd6ca3554e57d",
+      "filename": "2025-2026__Fall__CAT-2__C1__Vellore__3554e57d.pdf",
+      "local_path": "papers/BACHY104__Engineering_Chemistry/2025-2026__Fall__CAT-2__C1__Vellore__3554e57d.pdf",
+      "subject_raw": "Engineering Chemistry [BACHY104]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1419183,
+      "sha256": "28a44daf58ab77368475717f0a414006088f03c34790a31835b71556139457de",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759892465814-tuagdskx6p.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759892465814-tuagdskx6p.jpg"
+    },
+    {
+      "_id": "6922de33b14cc2affc6d3468",
+      "filename": "2025-2026__Fall__FAT__C1__Vellore__fc6d3468.pdf",
+      "local_path": "papers/BACHY104__Engineering_Chemistry/2025-2026__Fall__FAT__C1__Vellore__fc6d3468.pdf",
+      "subject_raw": "Engineering Chemistry [BACHY104]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 681044,
+      "sha256": "c1712fe0e69fdde2c4d36ed60cd98703fc98d2f469e6ca811ca3efca3899d4f1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763789739573-6x1e041odm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763789739573-6x1e041odm.jpg"
+    }
+  ]
+}

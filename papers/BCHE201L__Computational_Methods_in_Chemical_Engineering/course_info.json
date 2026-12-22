@@ -1,0 +1,141 @@
+{
+  "course_code": "BCHE201L",
+  "course_title": "Computational Methods in Chemical Engineering",
+  "course_folder": "BCHE201L__Computational_Methods_in_Chemical_Engineering",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 2583260,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Computational Methods in Chemical Engineering [BCHE201L]"
+  ],
+  "years": {
+    "2025-2026": 6
+  },
+  "semesters": {
+    "Fall Semester": 5,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "C2": 3,
+    "D1": 3
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "699f7a1763a8ceb32ea6bfdb",
+      "filename": "2025-2026__Fall__CAT-1__C2__Vellore__2ea6bfdb.pdf",
+      "local_path": "papers/BCHE201L__Computational_Methods_in_Chemical_Engineering/2025-2026__Fall__CAT-1__C2__Vellore__2ea6bfdb.pdf",
+      "subject_raw": "Computational Methods in Chemical Engineering [BCHE201L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 397431,
+      "sha256": "cbdcaf8671cce729ccc35a311979a0b172623571c6fe9e28312d9ca8a2bcb0fd",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1765243862661-hltyyc57kzw.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1765243862661-hltyyc57kzw.jpg"
+    },
+    {
+      "_id": "699f7a96859afe845316c586",
+      "filename": "2025-2026__Winter__CAT-1__D1__Vellore__5316c586.pdf",
+      "local_path": "papers/BCHE201L__Computational_Methods_in_Chemical_Engineering/2025-2026__Winter__CAT-1__D1__Vellore__5316c586.pdf",
+      "subject_raw": "Computational Methods in Chemical Engineering [BCHE201L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 183445,
+      "sha256": "5251991e9ee3d05b88d752cb9541b0ded128e7a301f3edb6de3666eed1f0435c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1765243934701-jp3r8z37h2b.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1765243934701-jp3r8z37h2b.jpg"
+    },
+    {
+      "_id": "68e681780b6b42862dca83bd",
+      "filename": "2025-2026__Fall__CAT-2__C2__Vellore__2dca83bd.pdf",
+      "local_path": "papers/BCHE201L__Computational_Methods_in_Chemical_Engineering/2025-2026__Fall__CAT-2__C2__Vellore__2dca83bd.pdf",
+      "subject_raw": "Computational Methods in Chemical Engineering [BCHE201L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 78647,
+      "sha256": "bf253e0533e97632ad733c8f5b5f953a9b079bcee49c4c8f927ed9fd70764a4b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759936272371-vgiz9jwcnzb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759936272371-vgiz9jwcnzb.jpg"
+    },
+    {
+      "_id": "690ce635f1c012d971084aef",
+      "filename": "2025-2026__Fall__CAT-2__D1__Vellore__71084aef.pdf",
+      "local_path": "papers/BCHE201L__Computational_Methods_in_Chemical_Engineering/2025-2026__Fall__CAT-2__D1__Vellore__71084aef.pdf",
+      "subject_raw": "Computational Methods in Chemical Engineering [BCHE201L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 184161,
+      "sha256": "75869d38c9315d78b588b480d2f155a73eb64a10c09945c8b626768935fd7663",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1761335975222-uabe6ylq0s.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1761335975222-uabe6ylq0s.jpg"
+    },
+    {
+      "_id": "692495030868daf1af6925b6",
+      "filename": "2025-2026__Fall__FAT__C2__Vellore__af6925b6.pdf",
+      "local_path": "papers/BCHE201L__Computational_Methods_in_Chemical_Engineering/2025-2026__Fall__FAT__C2__Vellore__af6925b6.pdf",
+      "subject_raw": "Computational Methods in Chemical Engineering [BCHE201L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 576159,
+      "sha256": "b2db2179613bc14982621325599e175e2f1631373f3bd399c3f5e38c17190a94",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764002657618-31l2b6gzdht.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764002657618-31l2b6gzdht.jpg"
+    },
+    {
+      "_id": "6979fde9724632db4656f1db",
+      "filename": "2025-2026__Fall__FAT__D1__Vellore__4656f1db.pdf",
+      "local_path": "papers/BCHE201L__Computational_Methods_in_Chemical_Engineering/2025-2026__Fall__FAT__D1__Vellore__4656f1db.pdf",
+      "subject_raw": "Computational Methods in Chemical Engineering [BCHE201L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1163417,
+      "sha256": "0dc8de40d25aeb4e32c863b6b92ceffe9dd47d5a95340502db7f0147330b0407",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764918068974-x0xjz4gvcs.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764918068974-x0xjz4gvcs.jpg"
+    }
+  ]
+}

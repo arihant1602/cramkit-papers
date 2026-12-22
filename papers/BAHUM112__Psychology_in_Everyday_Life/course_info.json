@@ -1,0 +1,66 @@
+{
+  "course_code": "BAHUM112",
+  "course_title": "Psychology in Everyday Life",
+  "course_folder": "BAHUM112__Psychology_in_Everyday_Life",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 1564427,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Psychology in Everyday Life [BAHUM112]"
+  ],
+  "years": {
+    "2026-2027": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1
+  },
+  "slots": {
+    "C2": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6a80690eda0171a207fc17e6",
+      "filename": "2026-2027__Fall__CAT-1__C2__Vellore__07fc17e6.pdf",
+      "local_path": "papers/BAHUM112__Psychology_in_Everyday_Life/2026-2027__Fall__CAT-1__C2__Vellore__07fc17e6.pdf",
+      "subject_raw": "Psychology in Everyday Life [BAHUM112]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 173349,
+      "sha256": "9f461ac1f684ee4197170e881f9b18ef6e6101d0688663eef2b716e5fbe6ab94",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786780602324-hh03gu3yq1s.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786780602324-hh03gu3yq1s.jpg"
+    },
+    {
+      "_id": "6afed2ccca24ec9762531676",
+      "filename": "2026-2027__Fall__CAT-2__C2__Vellore__62531676.pdf",
+      "local_path": "papers/BAHUM112__Psychology_in_Everyday_Life/2026-2027__Fall__CAT-2__C2__Vellore__62531676.pdf",
+      "subject_raw": "Psychology in Everyday Life [BAHUM112]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1391078,
+      "sha256": "e40cc87934fd14e27f5f0461fd9569a097e8247c5e10e848efdc1373e51cc49c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795039052321-npbed2ad5fk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795039052321-npbed2ad5fk.jpg"
+    }
+  ]
+}

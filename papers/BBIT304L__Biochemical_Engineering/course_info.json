@@ -1,0 +1,47 @@
+{
+  "course_code": "BBIT304L",
+  "course_title": "Biochemical Engineering",
+  "course_folder": "BBIT304L__Biochemical_Engineering",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 193186,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Biochemical Engineering [BBIT304L]"
+  ],
+  "years": {
+    "2024-2025": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "G1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "692d0ef1863bedf082242434",
+      "filename": "2024-2025__Fall__FAT__G1__Vellore__82242434.pdf",
+      "local_path": "papers/BBIT304L__Biochemical_Engineering/2024-2025__Fall__FAT__G1__Vellore__82242434.pdf",
+      "subject_raw": "Biochemical Engineering [BBIT304L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 193186,
+      "sha256": "9ac3ee346b009d53fa8ad280b95f7387e1f23bbd373eac90a84c988c4e752361",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764542805322-nrnzmodydkj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764542805322-nrnzmodydkj.jpg"
+    }
+  ]
+}

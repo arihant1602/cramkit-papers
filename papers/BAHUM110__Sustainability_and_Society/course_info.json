@@ -1,0 +1,122 @@
+{
+  "course_code": "BAHUM110",
+  "course_title": "Sustainability and Society",
+  "course_folder": "BAHUM110__Sustainability_and_Society",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 1606419,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Sustainability and Society [BAHUM110]"
+  ],
+  "years": {
+    "2026-2027": 5
+  },
+  "semesters": {
+    "Fall Semester": 5
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "C1": 3,
+    "G1": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6ab7bf170817999ef0dc55dc",
+      "filename": "2026-2027__Fall__CAT-1__C1__Vellore__f0dc55dc.pdf",
+      "local_path": "papers/BAHUM110__Sustainability_and_Society/2026-2027__Fall__CAT-1__C1__Vellore__f0dc55dc.pdf",
+      "subject_raw": "Sustainability and Society [BAHUM110]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 96356,
+      "sha256": "5ce2e13148dede7f31f660c86b2d31dbc7bd1d0679daf95f50d6288b7c8811be",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1787922522620-lqxhtrsunxg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1787922522620-lqxhtrsunxg.jpg"
+    },
+    {
+      "_id": "6a845d4ada48481fce9aa4cb",
+      "filename": "2026-2027__Fall__CAT-1__G1__Vellore__ce9aa4cb.pdf",
+      "local_path": "papers/BAHUM110__Sustainability_and_Society/2026-2027__Fall__CAT-1__G1__Vellore__ce9aa4cb.pdf",
+      "subject_raw": "Sustainability and Society [BAHUM110]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 133244,
+      "sha256": "6025c54cbad7c9e0b1adcb3572a75f2e2724146d5ca122adec192979339d2e11",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786860278779-ig4f7m248kp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786860278779-ig4f7m248kp.jpg"
+    },
+    {
+      "_id": "6afc68efefd236c8a48f3245",
+      "filename": "2026-2027__Fall__CAT-2__C1__Vellore__a48f3245.pdf",
+      "local_path": "papers/BAHUM110__Sustainability_and_Society/2026-2027__Fall__CAT-2__C1__Vellore__a48f3245.pdf",
+      "subject_raw": "Sustainability and Society [BAHUM110]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 253391,
+      "sha256": "4fdd6c230d999d5f5d77f052b44c6a85eac0de4ff874ac34917e4eeed41a83b6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794835831335-ry3lus2phwe.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794835831335-ry3lus2phwe.jpg"
+    },
+    {
+      "_id": "6afdf07477c67ccd177a4ed2",
+      "filename": "2026-2027__Fall__FAT__C1__Vellore__177a4ed2.pdf",
+      "local_path": "papers/BAHUM110__Sustainability_and_Society/2026-2027__Fall__FAT__C1__Vellore__177a4ed2.pdf",
+      "subject_raw": "Sustainability and Society [BAHUM110]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 288843,
+      "sha256": "d450c3d256946da5774df2f060452d6149c98a8ef193f1c2510d6d97554b07ed",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795009927448-jl0psarxqo9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795009927448-jl0psarxqo9.jpg"
+    },
+    {
+      "_id": "6b0d3d3978fa2d61cd6c96f9",
+      "filename": "2026-2027__Fall__FAT__G1__Vellore__cd6c96f9.pdf",
+      "local_path": "papers/BAHUM110__Sustainability_and_Society/2026-2027__Fall__FAT__G1__Vellore__cd6c96f9.pdf",
+      "subject_raw": "Sustainability and Society [BAHUM110]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 834585,
+      "sha256": "cc321d2daff1169cea691ddaa532b3ed1da863f15bf85b45b936c1d2fd1ba1b1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796029752582-1hv1r8do5zr.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796029752582-1hv1r8do5zr.jpg"
+    }
+  ]
+}

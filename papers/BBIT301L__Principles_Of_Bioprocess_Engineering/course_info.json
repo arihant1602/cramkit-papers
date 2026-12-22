@@ -1,0 +1,109 @@
+{
+  "course_code": "BBIT301L",
+  "course_title": "Principles Of Bioprocess Engineering",
+  "course_folder": "BBIT301L__Principles_Of_Bioprocess_Engineering",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 1335405,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "AI in Biology [BBIT301L]",
+    "Principles Of Bioprocess Engineering [BBIT301L]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2025-2026": 1,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 3,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 3
+  },
+  "slots": {
+    "A1": 1,
+    "C2": 1,
+    "E1": 1,
+    "E2": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "69fb8714dc28f2d3d200a016",
+      "filename": "2025-2026__Winter__FAT__C2__Vellore__d200a016.pdf",
+      "local_path": "papers/BBIT301L__Principles_Of_Bioprocess_Engineering/2025-2026__Winter__FAT__C2__Vellore__d200a016.pdf",
+      "subject_raw": "AI in Biology [BBIT301L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 624146,
+      "sha256": "08785463db0c873e28fac6dcb5184fbec30911652685be06e561a56170a62e0c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777972101502-e3wmxjkh4y.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777972101502-e3wmxjkh4y.jpg"
+    },
+    {
+      "_id": "6891ccf2f6766a56a03f5da0",
+      "filename": "2024-2025__Fall__FAT__E1__Vellore__a03f5da0.pdf",
+      "local_path": "papers/BBIT301L__Principles_Of_Bioprocess_Engineering/2024-2025__Fall__FAT__E1__Vellore__a03f5da0.pdf",
+      "subject_raw": "Principles Of Bioprocess Engineering [BBIT301L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 302307,
+      "sha256": "4b470e9ebaa3ca2b38f12e3d5b3ce8d9378e799ff0ae9b6094718bc91e20aae5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/znyxgpakot1pbmxuyvgm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/znyxgpakot1pbmxuyvgm.jpg"
+    },
+    {
+      "_id": "6891cc5af6766a56a03f5d89",
+      "filename": "2024-2025__Fall__FAT__E2__Vellore__a03f5d89.pdf",
+      "local_path": "papers/BBIT301L__Principles_Of_Bioprocess_Engineering/2024-2025__Fall__FAT__E2__Vellore__a03f5d89.pdf",
+      "subject_raw": "Principles Of Bioprocess Engineering [BBIT301L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 205142,
+      "sha256": "70faa9fdecc56e49dc36f5dae9605bb0446c8795aee99c632871f23821cc2d9c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/mcczrbd54nxewg3vr5fs.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/mcczrbd54nxewg3vr5fs.jpg"
+    },
+    {
+      "_id": "6a7ad263a940561be8028125",
+      "filename": "2026-2027__Fall__CAT-1__A1__Vellore__e8028125.pdf",
+      "local_path": "papers/BBIT301L__Principles_Of_Bioprocess_Engineering/2026-2027__Fall__CAT-1__A1__Vellore__e8028125.pdf",
+      "subject_raw": "Principles Of Bioprocess Engineering [BBIT301L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 203810,
+      "sha256": "5e89b0681085ee9b07b4907c2fd2fd40277aca2e77e0335e61e02ab8365eb173",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786280064585-agkeasun2na.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786280064585-agkeasun2na.jpg"
+    }
+  ]
+}

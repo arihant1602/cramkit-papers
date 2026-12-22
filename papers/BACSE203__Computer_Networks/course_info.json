@@ -1,0 +1,140 @@
+{
+  "course_code": "BACSE203",
+  "course_title": "Computer Networks",
+  "course_folder": "BACSE203__Computer_Networks",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 8786501,
+  "answer_key_count": 4,
+  "raw_subjects": [
+    " Computer Networks [BACSE203]"
+  ],
+  "years": {
+    "2026-2027": 6
+  },
+  "semesters": {
+    "Fall Semester": 6
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "B1": 3,
+    "B2": 3
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "6a7adb52e4d45b082e9c2996",
+      "filename": "2026-2027__Fall__CAT-1__B1__Vellore_AK__2e9c2996.pdf",
+      "local_path": "papers/BACSE203__Computer_Networks/2026-2027__Fall__CAT-1__B1__Vellore_AK__2e9c2996.pdf",
+      "subject_raw": " Computer Networks [BACSE203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 709157,
+      "sha256": "4730bcf3c91226769f2b790452cbad0e6f8a9cdb9fdcc7265c0add4ea64405bf",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1787323764039-unbi6qqbx1q.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1787323764039-unbi6qqbx1q.jpg"
+    },
+    {
+      "_id": "6a7c178accaf5e013b9ba8a3",
+      "filename": "2026-2027__Fall__CAT-1__B2__Vellore_AK__3b9ba8a3.pdf",
+      "local_path": "papers/BACSE203__Computer_Networks/2026-2027__Fall__CAT-1__B2__Vellore_AK__3b9ba8a3.pdf",
+      "subject_raw": " Computer Networks [BACSE203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 1025380,
+      "sha256": "feeb50ba742dad2967ad22e88c3b5e98f2dc5c8bebbf1d524be066d2da62a41d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786941303312-66m27t0fwqq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786941303312-66m27t0fwqq.jpg"
+    },
+    {
+      "_id": "6af55dff5e05bf28c32f9ecd",
+      "filename": "2026-2027__Fall__CAT-2__B1__Vellore_AK__c32f9ecd.pdf",
+      "local_path": "papers/BACSE203__Computer_Networks/2026-2027__Fall__CAT-2__B1__Vellore_AK__c32f9ecd.pdf",
+      "subject_raw": " Computer Networks [BACSE203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 723633,
+      "sha256": "2523f970508eb12de44fde52f3ec0aeefa7f22dba78eb291836ba8cfd5e25c90",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794394095262-tmt0fop8gj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794394095262-tmt0fop8gj.jpg"
+    },
+    {
+      "_id": "6af871166af1c01e0114c140",
+      "filename": "2026-2027__Fall__CAT-2__B2__Vellore_AK__0114c140.pdf",
+      "local_path": "papers/BACSE203__Computer_Networks/2026-2027__Fall__CAT-2__B2__Vellore_AK__0114c140.pdf",
+      "subject_raw": " Computer Networks [BACSE203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 291058,
+      "sha256": "2d447f7fb605cb6c46a2d228f39ba6b8952fba15be207f051d16990e94d39f67",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794998081791-sfrcc5heidd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794998081791-sfrcc5heidd.jpg"
+    },
+    {
+      "_id": "6af81f919c65d3715bf4f818",
+      "filename": "2026-2027__Fall__FAT__B1__Vellore__5bf4f818.pdf",
+      "local_path": "papers/BACSE203__Computer_Networks/2026-2027__Fall__FAT__B1__Vellore__5bf4f818.pdf",
+      "subject_raw": " Computer Networks [BACSE203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3883878,
+      "sha256": "a85c8d002539ef82994af0b292a3c038f4cdc6d18b6f3dca76fb96d5a3087fed",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794645905030-6bv9131tw1.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794645905030-6bv9131tw1.jpg"
+    },
+    {
+      "_id": "6afded9d77c67ccd177a4b53",
+      "filename": "2026-2027__Fall__FAT__B2__Vellore__177a4b53.pdf",
+      "local_path": "papers/BACSE203__Computer_Networks/2026-2027__Fall__FAT__B2__Vellore__177a4b53.pdf",
+      "subject_raw": " Computer Networks [BACSE203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2153395,
+      "sha256": "d24e85a3763d78a9d48a933b5a72b9090ff09e9bae92824814d73063326b09a6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794946777293-3w9irsk9a64.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794946777293-3w9irsk9a64.jpg"
+    }
+  ]
+}

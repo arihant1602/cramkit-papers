@@ -1,0 +1,47 @@
+{
+  "course_code": "BBIT327L",
+  "course_title": "Data Analytics In Bioinformatics",
+  "course_folder": "BBIT327L__Data_Analytics_In_Bioinformatics",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 732735,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Data Analytics In Bioinformatics  [BBIT327L]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "691c6cdebcb52aa88d60b697",
+      "filename": "2025-2026__Fall__FAT__A1__Vellore__8d60b697.pdf",
+      "local_path": "papers/BBIT327L__Data_Analytics_In_Bioinformatics/2025-2026__Fall__FAT__A1__Vellore__8d60b697.pdf",
+      "subject_raw": "Data Analytics In Bioinformatics  [BBIT327L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 732735,
+      "sha256": "be80de3858729b597434b570286dad2d9f8af8cb0f25164194ff7a0098bf7949",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763466984625-qxkt8ojsn1.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763466984625-qxkt8ojsn1.jpg"
+    }
+  ]
+}

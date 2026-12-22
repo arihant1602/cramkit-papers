@@ -1,0 +1,47 @@
+{
+  "course_code": "BAPHY108",
+  "course_title": "Semiconductor Physics",
+  "course_folder": "BAPHY108__Semiconductor_Physics",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 352804,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Semiconductor Physics [BAPHY108]"
+  ],
+  "years": {
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "G1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "6b0f10c53fa05b79bd26f700",
+      "filename": "2026-2027__Fall__FAT__G1__Vellore__bd26f700.pdf",
+      "local_path": "papers/BAPHY108__Semiconductor_Physics/2026-2027__Fall__FAT__G1__Vellore__bd26f700.pdf",
+      "subject_raw": "Semiconductor Physics [BAPHY108]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 352804,
+      "sha256": "12851b460431adf049a1e6fc9ee6c033945a3f211013eceaf7b0dfb6454de834",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795731886562-zy6q3s652k.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795731886562-zy6q3s652k.jpg"
+    }
+  ]
+}

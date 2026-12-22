@@ -1,0 +1,47 @@
+{
+  "course_code": "BAMEE201",
+  "course_title": "Mechanics of Materials",
+  "course_folder": "BAMEE201__Mechanics_of_Materials",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 1039856,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Mechanics of Materials  [BAMEE201]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "69ef37dd3420566c7335093d",
+      "filename": "2025-2026__Winter__FAT__C1__Vellore__7335093d.pdf",
+      "local_path": "papers/BAMEE201__Mechanics_of_Materials/2025-2026__Winter__FAT__C1__Vellore__7335093d.pdf",
+      "subject_raw": "Mechanics of Materials  [BAMEE201]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1039856,
+      "sha256": "c6748ed486afc9aef31c96e5c409b9d12623cd22827685476144be35bf8a1f75",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777278268950-lbzh0rt2s7m.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777278268950-lbzh0rt2s7m.jpg"
+    }
+  ]
+}

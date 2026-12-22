@@ -1,0 +1,85 @@
+{
+  "course_code": "BACHY103",
+  "course_title": "Chemistry for Civil Engineers",
+  "course_folder": "BACHY103__Chemistry_for_Civil_Engineers",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2659055,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Chemistry for Civil Engineers [BACHY103]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "E1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69fb1dcd16777f92c88b10ba",
+      "filename": "2025-2026__Fall__CAT-1__E1__Vellore__c88b10ba.pdf",
+      "local_path": "papers/BACHY103__Chemistry_for_Civil_Engineers/2025-2026__Fall__CAT-1__E1__Vellore__c88b10ba.pdf",
+      "subject_raw": "Chemistry for Civil Engineers [BACHY103]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 537491,
+      "sha256": "70e1aed151403fa868053786ba2c8c4eef34a4428420887f2333107f46000532",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777921338185-g8ce1myu4ss.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777921338185-g8ce1myu4ss.jpg"
+    },
+    {
+      "_id": "69fb1d85c3fdb93249f85602",
+      "filename": "2025-2026__Fall__CAT-2__E1__Vellore__49f85602.pdf",
+      "local_path": "papers/BACHY103__Chemistry_for_Civil_Engineers/2025-2026__Fall__CAT-2__E1__Vellore__49f85602.pdf",
+      "subject_raw": "Chemistry for Civil Engineers [BACHY103]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 574008,
+      "sha256": "0e4544c14fb5d92d3faf6952ae650204acbc9ddfcc61dcc2b84df4db833fe86b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777921303097-8pmmgbge8bq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777921303097-8pmmgbge8bq.jpg"
+    },
+    {
+      "_id": "6b0e885fc69a0008f49e6b6d",
+      "filename": "2025-2026__Fall__FAT__E1__Vellore__f49e6b6d.pdf",
+      "local_path": "papers/BACHY103__Chemistry_for_Civil_Engineers/2025-2026__Fall__FAT__E1__Vellore__f49e6b6d.pdf",
+      "subject_raw": "Chemistry for Civil Engineers [BACHY103]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1547556,
+      "sha256": "d6116c91c62b101b842808ccd933cec2c4e4aa40299eef6b483dd1ba889112a3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795700991303-usmrn6gubp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795700991303-usmrn6gubp.jpg"
+    }
+  ]
+}

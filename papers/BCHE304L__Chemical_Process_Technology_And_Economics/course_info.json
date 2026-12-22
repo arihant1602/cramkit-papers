@@ -1,0 +1,160 @@
+{
+  "course_code": "BCHE304L",
+  "course_title": "Chemical Process Technology And Economics",
+  "course_folder": "BCHE304L__Chemical_Process_Technology_And_Economics",
+  "paper_count": 7,
+  "downloaded_count": 7,
+  "total_size_bytes": 3518488,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Chemical Process Technology And Economics [BCHE304L]"
+  ],
+  "years": {
+    "2023-2024": 1,
+    "2024-2025": 2,
+    "2025-2026": 4
+  },
+  "semesters": {
+    "Fall Semester": 7
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 3,
+    "FAT": 3
+  },
+  "slots": {
+    "C1": 6,
+    "C2": 1
+  },
+  "campuses": {
+    "Vellore": 7
+  },
+  "papers": [
+    {
+      "_id": "692767d0b7e0362eb046f9e3",
+      "filename": "2023-2024__Fall__FAT__C1__Vellore__b046f9e3.pdf",
+      "local_path": "papers/BCHE304L__Chemical_Process_Technology_And_Economics/2023-2024__Fall__FAT__C1__Vellore__b046f9e3.pdf",
+      "subject_raw": "Chemical Process Technology And Economics [BCHE304L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1031840,
+      "sha256": "4343ff9fc458944380cfbd95f74972862438b3dae78be0f02e5e7807ebd84138",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764190054728-qevglmy4zwj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764190054728-qevglmy4zwj.jpg"
+    },
+    {
+      "_id": "6928589ddb183d11651fdc26",
+      "filename": "2024-2025__Fall__CAT-2__C1__Vellore__651fdc26.pdf",
+      "local_path": "papers/BCHE304L__Chemical_Process_Technology_And_Economics/2024-2025__Fall__CAT-2__C1__Vellore__651fdc26.pdf",
+      "subject_raw": "Chemical Process Technology And Economics [BCHE304L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 423616,
+      "sha256": "679a7b1d7b860b8ce1710eb93e9d40a569f9cad9d3ca706c94d1a5c2b9571d0e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764251772776-jx2q1yoan4.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764251772776-jx2q1yoan4.jpg"
+    },
+    {
+      "_id": "692854c5db183d11651fdbfc",
+      "filename": "2024-2025__Fall__FAT__C1__Vellore__651fdbfc.pdf",
+      "local_path": "papers/BCHE304L__Chemical_Process_Technology_And_Economics/2024-2025__Fall__FAT__C1__Vellore__651fdbfc.pdf",
+      "subject_raw": "Chemical Process Technology And Economics [BCHE304L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 390657,
+      "sha256": "ec3fe9eebfcdbaf247fa55c80062f5fcd63a20d305385fbb8383237dda852689",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764250653773-m6ijs5brios.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764250653773-m6ijs5brios.jpg"
+    },
+    {
+      "_id": "69285434c845b24a4e99dc9c",
+      "filename": "2025-2026__Fall__CAT-1__C1__Vellore__4e99dc9c.pdf",
+      "local_path": "papers/BCHE304L__Chemical_Process_Technology_And_Economics/2025-2026__Fall__CAT-1__C1__Vellore__4e99dc9c.pdf",
+      "subject_raw": "Chemical Process Technology And Economics [BCHE304L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 126727,
+      "sha256": "59f97c76826259ad34a2f39e9108811635f30c4138e62f47ea76d343a5259627",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764250630042-j2mv9bsbkxs.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764250630042-j2mv9bsbkxs.jpg"
+    },
+    {
+      "_id": "692854b4db183d11651fdbf6",
+      "filename": "2025-2026__Fall__CAT-2__C1__Vellore__651fdbf6.pdf",
+      "local_path": "papers/BCHE304L__Chemical_Process_Technology_And_Economics/2025-2026__Fall__CAT-2__C1__Vellore__651fdbf6.pdf",
+      "subject_raw": "Chemical Process Technology And Economics [BCHE304L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 205628,
+      "sha256": "9d5db122ceea96e654a93936ad0ac050e220a40f175c3901c7007d34fa8b6fc5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764250695306-amlznpgn5kb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764250695306-amlznpgn5kb.jpg"
+    },
+    {
+      "_id": "69285567067fdf1f1d8db03f",
+      "filename": "2025-2026__Fall__CAT-2__C2__Vellore__1d8db03f.pdf",
+      "local_path": "papers/BCHE304L__Chemical_Process_Technology_And_Economics/2025-2026__Fall__CAT-2__C2__Vellore__1d8db03f.pdf",
+      "subject_raw": "Chemical Process Technology And Economics [BCHE304L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 215327,
+      "sha256": "a779b85b01d90c59badf8a450f6ad75f9947773818502235d02e5b3d46afd582",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764250925051-1zhvx382j86.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764250925051-1zhvx382j86.jpg"
+    },
+    {
+      "_id": "699f76a763a8ceb32ea6bf5c",
+      "filename": "2025-2026__Fall__FAT__C1__Vellore__2ea6bf5c.pdf",
+      "local_path": "papers/BCHE304L__Chemical_Process_Technology_And_Economics/2025-2026__Fall__FAT__C1__Vellore__2ea6bf5c.pdf",
+      "subject_raw": "Chemical Process Technology And Economics [BCHE304L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1124693,
+      "sha256": "8d23f448d1240219c93ea8f04fba15d50204e41544201e08845fe14604835209",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764338389693-6jg88xfm91n.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764338389693-6jg88xfm91n.jpg"
+    }
+  ]
+}
