@@ -1,0 +1,47 @@
+{
+  "course_code": "BMEE208L",
+  "course_title": "Industrial Engineering",
+  "course_folder": "BMEE208L__Industrial_Engineering",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 2848764,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Industrial Engineering [BMEE208L]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "E1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "69fb21790a6472ffbf931e34",
+      "filename": "2025-2026__Winter__FAT__E1__Vellore__bf931e34.pdf",
+      "local_path": "papers/BMEE208L__Industrial_Engineering/2025-2026__Winter__FAT__E1__Vellore__bf931e34.pdf",
+      "subject_raw": "Industrial Engineering [BMEE208L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2848764,
+      "sha256": "ad5384bb752ce500f867cc73c8296f0432a82826b23f82df22b8e8a4b427e210",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777961874436-itf7gi3b2qt.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777961874436-itf7gi3b2qt.jpg"
+    }
+  ]
+}

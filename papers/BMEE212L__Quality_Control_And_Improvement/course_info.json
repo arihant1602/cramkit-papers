@@ -1,0 +1,124 @@
+{
+  "course_code": "BMEE212L",
+  "course_title": "Quality Control And Improvement",
+  "course_folder": "BMEE212L__Quality_Control_And_Improvement",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 3286271,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Quality Control And Improvement [BMEE212L]"
+  ],
+  "years": {
+    "2024-2025": 4,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 2,
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "B2": 3,
+    "C2": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "692ff7d39ab6275e5eb6fa9e",
+      "filename": "2024-2025__Winter__CAT-1__B2__Vellore__5eb6fa9e.pdf",
+      "local_path": "papers/BMEE212L__Quality_Control_And_Improvement/2024-2025__Winter__CAT-1__B2__Vellore__5eb6fa9e.pdf",
+      "subject_raw": "Quality Control And Improvement [BMEE212L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 271312,
+      "sha256": "4a93fe01e6a429398afec9209cd29a25ad8bb75f009d9944d44a6d6bdd09470c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764747446697-j255zql7a2c.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764747446697-j255zql7a2c.jpg"
+    },
+    {
+      "_id": "692ff5c1573d17fe15b2dce4",
+      "filename": "2024-2025__Winter__CAT-2__B2__Vellore__15b2dce4.pdf",
+      "local_path": "papers/BMEE212L__Quality_Control_And_Improvement/2024-2025__Winter__CAT-2__B2__Vellore__15b2dce4.pdf",
+      "subject_raw": "Quality Control And Improvement [BMEE212L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 278371,
+      "sha256": "bb3aa56b50baa028f2c05a4b2cd6089b0c14d66bf7626e3f410aa72f541a5927",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764747460212-xudkj658m6m.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764747460212-xudkj658m6m.jpg"
+    },
+    {
+      "_id": "6891c8a9f6766a56a03f5cf5",
+      "filename": "2024-2025__Fall__CAT-2__C2__Vellore__a03f5cf5.pdf",
+      "local_path": "papers/BMEE212L__Quality_Control_And_Improvement/2024-2025__Fall__CAT-2__C2__Vellore__a03f5cf5.pdf",
+      "subject_raw": "Quality Control And Improvement [BMEE212L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 366057,
+      "sha256": "d30b642608238e727f5071a6881c99c1fef6b7dc6406668ebfaf7b4960937d0b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/cvpfe8bb37tv86pwys0y.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/cvpfe8bb37tv86pwys0y.jpg"
+    },
+    {
+      "_id": "6891cc15f6766a56a03f5d7c",
+      "filename": "2024-2025__Fall__FAT__C2__Vellore__a03f5d7c.pdf",
+      "local_path": "papers/BMEE212L__Quality_Control_And_Improvement/2024-2025__Fall__FAT__C2__Vellore__a03f5d7c.pdf",
+      "subject_raw": "Quality Control And Improvement [BMEE212L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 539763,
+      "sha256": "f530db403470c58b790f4ecb46dde793a2fde5f056bee4fddb196bcab163b618",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/evomgbsbkraumd3seldk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/evomgbsbkraumd3seldk.jpg"
+    },
+    {
+      "_id": "692ff5dc573d17fe15b2dcea",
+      "filename": "2025-2026__Winter__FAT__B2__Vellore__15b2dcea.pdf",
+      "local_path": "papers/BMEE212L__Quality_Control_And_Improvement/2025-2026__Winter__FAT__B2__Vellore__15b2dcea.pdf",
+      "subject_raw": "Quality Control And Improvement [BMEE212L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1830768,
+      "sha256": "8d53c0ea6c0ed5c78f60794861fa02fe255659f58b37bffdcc338f65c64fc5e9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764747429518-jqyd20swr3m.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764747429518-jqyd20swr3m.jpg"
+    }
+  ]
+}

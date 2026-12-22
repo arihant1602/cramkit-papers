@@ -1,0 +1,162 @@
+{
+  "course_code": "BMEE303L",
+  "course_title": "Thermal Engineering Systems",
+  "course_folder": "BMEE303L__Thermal_Engineering_Systems",
+  "paper_count": 7,
+  "downloaded_count": 7,
+  "total_size_bytes": 4274844,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Thermal Engineering Systems [BMEE303L]"
+  ],
+  "years": {
+    "2024-2025": 4,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 4,
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 3
+  },
+  "slots": {
+    "B1": 3,
+    "B2": 1,
+    "C1": 2,
+    "C2": 1
+  },
+  "campuses": {
+    "Vellore": 7
+  },
+  "papers": [
+    {
+      "_id": "6891c430f6766a56a03f5c49",
+      "filename": "2024-2025__Fall__CAT-1__B1__Vellore__a03f5c49.pdf",
+      "local_path": "papers/BMEE303L__Thermal_Engineering_Systems/2024-2025__Fall__CAT-1__B1__Vellore__a03f5c49.pdf",
+      "subject_raw": "Thermal Engineering Systems [BMEE303L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 518871,
+      "sha256": "130132ef4c43c8f9a695d10981b9d951a9820d0061ddd0bca7c54d121185e9ae",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/lcnonhxmneemccrzqvzq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/lcnonhxmneemccrzqvzq.jpg"
+    },
+    {
+      "_id": "6891c1baf6766a56a03f5bde",
+      "filename": "2024-2025__Fall__CAT-2__B1__Vellore__a03f5bde.pdf",
+      "local_path": "papers/BMEE303L__Thermal_Engineering_Systems/2024-2025__Fall__CAT-2__B1__Vellore__a03f5bde.pdf",
+      "subject_raw": "Thermal Engineering Systems [BMEE303L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 807175,
+      "sha256": "13f8b3da7fc7d1c7e5cea125b0e66b7737860bcc880250663eee3f1b690902fc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/gdskcepfm4xzrfzqjlsb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/gdskcepfm4xzrfzqjlsb.jpg"
+    },
+    {
+      "_id": "6891bbbaf6766a56a03f5ae1",
+      "filename": "2024-2025__Fall__FAT__B1__Vellore__a03f5ae1.pdf",
+      "local_path": "papers/BMEE303L__Thermal_Engineering_Systems/2024-2025__Fall__FAT__B1__Vellore__a03f5ae1.pdf",
+      "subject_raw": "Thermal Engineering Systems [BMEE303L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1240593,
+      "sha256": "1a57883824b456a45fb97d346b275d6316349cfa0418ea758afd4981f0c36975",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/u6nxwjwjejz0uvxdvnqc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/u6nxwjwjejz0uvxdvnqc.jpg"
+    },
+    {
+      "_id": "6891c4def6766a56a03f5c64",
+      "filename": "2024-2025__Fall__FAT__B2__Vellore__a03f5c64.pdf",
+      "local_path": "papers/BMEE303L__Thermal_Engineering_Systems/2024-2025__Fall__FAT__B2__Vellore__a03f5c64.pdf",
+      "subject_raw": "Thermal Engineering Systems [BMEE303L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 232170,
+      "sha256": "9c982e4815848b5bdd081567ffd2f9ca389c31b18dd33cf0b2ae7c4e1f7fd99f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/evk0f9fv2sqaqeewmpr3.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/evk0f9fv2sqaqeewmpr3.jpg"
+    },
+    {
+      "_id": "699b51b06ab160d4d028e8e8",
+      "filename": "2025-2026__Winter__CAT-1__C1__Vellore__d028e8e8.pdf",
+      "local_path": "papers/BMEE303L__Thermal_Engineering_Systems/2025-2026__Winter__CAT-1__C1__Vellore__d028e8e8.pdf",
+      "subject_raw": "Thermal Engineering Systems [BMEE303L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 243371,
+      "sha256": "152faa3c4815bccb3ecfca0e97027b52df64b566b5387b0d6798e7cbe949fb27",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769669873482-ommq5j99bl7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769669873482-ommq5j99bl7.jpg"
+    },
+    {
+      "_id": "69cb72b1f5d7743093ffb512",
+      "filename": "2025-2026__Winter__CAT-2__C2__Vellore__93ffb512.pdf",
+      "local_path": "papers/BMEE303L__Thermal_Engineering_Systems/2025-2026__Winter__CAT-2__C2__Vellore__93ffb512.pdf",
+      "subject_raw": "Thermal Engineering Systems [BMEE303L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 806763,
+      "sha256": "dcec20358b06a61bab9c82d3abcd5a2824a6ec92699cdaf508a0974c9cc57da6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774159748040-cvyiqwftyim.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774159748040-cvyiqwftyim.jpg"
+    },
+    {
+      "_id": "69f19246b8cbb86a2f8e3fb6",
+      "filename": "2025-2026__Winter__FAT__C1__Vellore__2f8e3fb6.pdf",
+      "local_path": "papers/BMEE303L__Thermal_Engineering_Systems/2025-2026__Winter__FAT__C1__Vellore__2f8e3fb6.pdf",
+      "subject_raw": "Thermal Engineering Systems [BMEE303L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 425901,
+      "sha256": "d99d62434572d334897c325bb618851ad360166a8d500a1dc994fefd43073ba5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777308757946-3fvhw9dme3.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777308757946-3fvhw9dme3.jpg"
+    }
+  ]
+}

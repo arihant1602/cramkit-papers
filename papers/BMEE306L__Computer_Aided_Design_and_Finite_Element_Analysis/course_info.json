@@ -1,0 +1,162 @@
+{
+  "course_code": "BMEE306L",
+  "course_title": "Computer Aided Design & Finite Element Analysis",
+  "course_folder": "BMEE306L__Computer_Aided_Design_and_Finite_Element_Analysis",
+  "paper_count": 7,
+  "downloaded_count": 7,
+  "total_size_bytes": 8612209,
+  "answer_key_count": 2,
+  "raw_subjects": [
+    "Computer Aided Design & Finite Element Analysis [BMEE306L]",
+    "Computer Aided Design And Finite Element Analysis [BMEE306L]"
+  ],
+  "years": {
+    "2024-2025": 5,
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 6
+  },
+  "exams": {
+    "CAT-1": 3,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "C2": 2,
+    "G1": 2,
+    "G2": 3
+  },
+  "campuses": {
+    "Vellore": 7
+  },
+  "papers": [
+    {
+      "_id": "68a6fc11ec8c571861b62793",
+      "filename": "2024-2025__Winter__CAT-1__G2__Vellore_AK__61b62793.pdf",
+      "local_path": "papers/BMEE306L__Computer_Aided_Design_and_Finite_Element_Analysis/2024-2025__Winter__CAT-1__G2__Vellore_AK__61b62793.pdf",
+      "subject_raw": "Computer Aided Design & Finite Element Analysis [BMEE306L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 3896997,
+      "sha256": "51e7cf75deadcf7740b85d3f14543c31136a2e8384e4cca57281853970d4f3fc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/seueacsnsg4lyyz7xec3.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/seueacsnsg4lyyz7xec3.jpg"
+    },
+    {
+      "_id": "68a70154c2da53078ab49795",
+      "filename": "2024-2025__Winter__CAT-2__G1__Vellore_AK__8ab49795.pdf",
+      "local_path": "papers/BMEE306L__Computer_Aided_Design_and_Finite_Element_Analysis/2024-2025__Winter__CAT-2__G1__Vellore_AK__8ab49795.pdf",
+      "subject_raw": "Computer Aided Design & Finite Element Analysis [BMEE306L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 1589250,
+      "sha256": "edea8d58b5722d1ddfee7aa8a90a262f8c8093effc370a85419d09a3f2a0c5c9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/pi7k9kyabvcgqnapmlpx.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/pi7k9kyabvcgqnapmlpx.jpg"
+    },
+    {
+      "_id": "69b96c7a1349286306c41f8e",
+      "filename": "2025-2026__Winter__CAT-2__C2__Vellore__06c41f8e.pdf",
+      "local_path": "papers/BMEE306L__Computer_Aided_Design_and_Finite_Element_Analysis/2025-2026__Winter__CAT-2__C2__Vellore__06c41f8e.pdf",
+      "subject_raw": "Computer Aided Design & Finite Element Analysis [BMEE306L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 201939,
+      "sha256": "f8b055cc3abdc9104406878b8c9fa2a9724ced9c9be1ee0ea8e921e2fdb33d68",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773752313808-afscq088e54.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773752313808-afscq088e54.jpg"
+    },
+    {
+      "_id": "69f238f9ed9671517b9686f2",
+      "filename": "2025-2026__Winter__FAT__C2__Vellore__7b9686f2.pdf",
+      "local_path": "papers/BMEE306L__Computer_Aided_Design_and_Finite_Element_Analysis/2025-2026__Winter__FAT__C2__Vellore__7b9686f2.pdf",
+      "subject_raw": "Computer Aided Design & Finite Element Analysis [BMEE306L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1457805,
+      "sha256": "ace5b2df92c259b24dd78c07286bf8ac2e2f2c0d6b71b578e5681bd0ab3356c8",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777449825636-t5ahz1o5r6j.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777449825636-t5ahz1o5r6j.jpg"
+    },
+    {
+      "_id": "68a701acc2da53078ab497b9",
+      "filename": "2024-2025__Winter__CAT-1__G1__Vellore__8ab497b9.pdf",
+      "local_path": "papers/BMEE306L__Computer_Aided_Design_and_Finite_Element_Analysis/2024-2025__Winter__CAT-1__G1__Vellore__8ab497b9.pdf",
+      "subject_raw": "Computer Aided Design And Finite Element Analysis [BMEE306L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 751890,
+      "sha256": "35e8fa8e8b33f0686715b7396a517b7c80e89c4b5b8ae609f85778cda68ab88d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ldmuhciaixklfjd0gwev.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ldmuhciaixklfjd0gwev.jpg"
+    },
+    {
+      "_id": "68a8d2e8fc8f49521d6dae67",
+      "filename": "2024-2025__Winter__CAT-1__G2__Vellore__1d6dae67.pdf",
+      "local_path": "papers/BMEE306L__Computer_Aided_Design_and_Finite_Element_Analysis/2024-2025__Winter__CAT-1__G2__Vellore__1d6dae67.pdf",
+      "subject_raw": "Computer Aided Design And Finite Element Analysis [BMEE306L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 320340,
+      "sha256": "0b1e4e1818ecc0733e8bed898881db7bd441100eee04b903d161183b38c26358",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/oqng3q75vyxrvwo6ihfw.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/oqng3q75vyxrvwo6ihfw.jpg"
+    },
+    {
+      "_id": "68a8d8b6fc8f49521d6dafca",
+      "filename": "2024-2025__Fall__FAT__G2__Vellore__1d6dafca.pdf",
+      "local_path": "papers/BMEE306L__Computer_Aided_Design_and_Finite_Element_Analysis/2024-2025__Fall__FAT__G2__Vellore__1d6dafca.pdf",
+      "subject_raw": "Computer Aided Design And Finite Element Analysis [BMEE306L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 393988,
+      "sha256": "d2ca2866ec8495d79a51e25a736a9f757dd4f646ffef9c5f2593a9871869545e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/vce6es8olx0la48sqmru.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/vce6es8olx0la48sqmru.jpg"
+    }
+  ]
+}

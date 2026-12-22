@@ -1,0 +1,161 @@
+{
+  "course_code": "BMEE304L",
+  "course_title": "Metal Forming And Machining",
+  "course_folder": "BMEE304L__Metal_Forming_And_Machining",
+  "paper_count": 7,
+  "downloaded_count": 7,
+  "total_size_bytes": 6545186,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Metal Forming And Machining [BMEE304L]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 2,
+    "2026-2027": 2
+  },
+  "semesters": {
+    "Fall Semester": 7
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 3
+  },
+  "slots": {
+    "B1": 2,
+    "D1": 4,
+    "D2": 1
+  },
+  "campuses": {
+    "Vellore": 7
+  },
+  "papers": [
+    {
+      "_id": "6891bf80f6766a56a03f5b7c",
+      "filename": "2024-2025__Fall__CAT-1__D1__Vellore__a03f5b7c.pdf",
+      "local_path": "papers/BMEE304L__Metal_Forming_And_Machining/2024-2025__Fall__CAT-1__D1__Vellore__a03f5b7c.pdf",
+      "subject_raw": "Metal Forming And Machining [BMEE304L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 332458,
+      "sha256": "c124c2ddbec27f521a9ba8f715e313f5df514f5b2864fbbed401d736d81cda5a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ainx6pchle12yxpudfbk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ainx6pchle12yxpudfbk.jpg"
+    },
+    {
+      "_id": "68a4f090aec7471376a3bd4e",
+      "filename": "2024-2025__Fall__CAT-2__D2__Vellore_AK__76a3bd4e.pdf",
+      "local_path": "papers/BMEE304L__Metal_Forming_And_Machining/2024-2025__Fall__CAT-2__D2__Vellore_AK__76a3bd4e.pdf",
+      "subject_raw": "Metal Forming And Machining [BMEE304L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 739044,
+      "sha256": "edd4e3618157b2d78d0fe062124b96269ebdcced74aef31ecadab591e8989291",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ai3n9cyd2eniefbkuthr.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ai3n9cyd2eniefbkuthr.jpg"
+    },
+    {
+      "_id": "6922da96fcc365af688dc1bc",
+      "filename": "2024-2025__Fall__FAT__D1__Vellore__688dc1bc.pdf",
+      "local_path": "papers/BMEE304L__Metal_Forming_And_Machining/2024-2025__Fall__FAT__D1__Vellore__688dc1bc.pdf",
+      "subject_raw": "Metal Forming And Machining [BMEE304L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2201735,
+      "sha256": "e78bacd0e034b56a5229bbdf5523d32ef9a756a3ddd2699b321506d81d6bc693",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763655961173-wv0d71snkzn.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763655961173-wv0d71snkzn.jpg"
+    },
+    {
+      "_id": "68a37bd7c490ccf62dda6fcd",
+      "filename": "2025-2026__Fall__CAT-1__B1__Vellore__2dda6fcd.pdf",
+      "local_path": "papers/BMEE304L__Metal_Forming_And_Machining/2025-2026__Fall__CAT-1__B1__Vellore__2dda6fcd.pdf",
+      "subject_raw": "Metal Forming And Machining [BMEE304L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 380289,
+      "sha256": "6906ec272805bbbd735d6ad1f04a3589c0875dc8bb5d0bc98240c88b3aaa8592",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/elpt7phvkxz1zu2q0mur.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/elpt7phvkxz1zu2q0mur.jpg"
+    },
+    {
+      "_id": "6929e05ea398e6c776624894",
+      "filename": "2025-2026__Fall__FAT__B1__Vellore__76624894.pdf",
+      "local_path": "papers/BMEE304L__Metal_Forming_And_Machining/2025-2026__Fall__FAT__B1__Vellore__76624894.pdf",
+      "subject_raw": "Metal Forming And Machining [BMEE304L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 333120,
+      "sha256": "12f369d3082be89a48d7c2ebf8b1c8d435ac75bd5601ab1e0a3810da5ae7725b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764352039446-euv99sx4oc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764352039446-euv99sx4oc.jpg"
+    },
+    {
+      "_id": "6af3fea70c1755538ca3c5d3",
+      "filename": "2026-2027__Fall__CAT-2__D1__Vellore__8ca3c5d3.pdf",
+      "local_path": "papers/BMEE304L__Metal_Forming_And_Machining/2026-2027__Fall__CAT-2__D1__Vellore__8ca3c5d3.pdf",
+      "subject_raw": "Metal Forming And Machining [BMEE304L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1082582,
+      "sha256": "14a83fba1de8e977bbc2c4ddf37451db42d4bd175daecb7f4d1d8e8b3a402422",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1793708303285-vo3d9h55x3p.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1793708303285-vo3d9h55x3p.jpg"
+    },
+    {
+      "_id": "6b01b30df0ea61917752b292",
+      "filename": "2026-2027__Fall__FAT__D1__Vellore__7752b292.pdf",
+      "local_path": "papers/BMEE304L__Metal_Forming_And_Machining/2026-2027__Fall__FAT__D1__Vellore__7752b292.pdf",
+      "subject_raw": "Metal Forming And Machining [BMEE304L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1475958,
+      "sha256": "036349aec3c9410083bc99362a829b0439c6feb0f7a7e9836eff3adebffb49b4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795253993330-vqbtq0aijd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795253993330-vqbtq0aijd.jpg"
+    }
+  ]
+}

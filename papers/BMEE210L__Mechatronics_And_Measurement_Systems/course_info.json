@@ -1,0 +1,160 @@
+{
+  "course_code": "BMEE210L",
+  "course_title": "Mechatronics And Measurement Systems",
+  "course_folder": "BMEE210L__Mechatronics_And_Measurement_Systems",
+  "paper_count": 7,
+  "downloaded_count": 7,
+  "total_size_bytes": 3756372,
+  "answer_key_count": 2,
+  "raw_subjects": [
+    "Mechatronics And Measurement Systems [BMEE210L]"
+  ],
+  "years": {
+    "2024-2025": 6,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 7
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 3,
+    "FAT": 2
+  },
+  "slots": {
+    "C1": 1,
+    "E1": 4,
+    "E2": 2
+  },
+  "campuses": {
+    "Vellore": 7
+  },
+  "papers": [
+    {
+      "_id": "6891c508f6766a56a03f5c68",
+      "filename": "2024-2025__Fall__CAT-1__E1__Vellore__a03f5c68.pdf",
+      "local_path": "papers/BMEE210L__Mechatronics_And_Measurement_Systems/2024-2025__Fall__CAT-1__E1__Vellore__a03f5c68.pdf",
+      "subject_raw": "Mechatronics And Measurement Systems [BMEE210L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 376683,
+      "sha256": "6c35b7bcee2fb390e2e28d82e6f944906fa3ea479b54bbdf4077697b740e976e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/l4hwcxpba7zyz550s9mf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/l4hwcxpba7zyz550s9mf.jpg"
+    },
+    {
+      "_id": "68a72060bdefee371c337018",
+      "filename": "2024-2025__Fall__CAT-1__E1__Vellore_AK__1c337018.pdf",
+      "local_path": "papers/BMEE210L__Mechatronics_And_Measurement_Systems/2024-2025__Fall__CAT-1__E1__Vellore_AK__1c337018.pdf",
+      "subject_raw": "Mechatronics And Measurement Systems [BMEE210L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 644694,
+      "sha256": "7bb179f9ce5ce8df5a65a422f54bedad4e551bffd1235d6fecfef0e51ee6e700",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/hqcl3cwju5npjuxs305d.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/hqcl3cwju5npjuxs305d.jpg"
+    },
+    {
+      "_id": "6891c36ef6766a56a03f5c29",
+      "filename": "2024-2025__Fall__CAT-2__E1__Vellore__a03f5c29.pdf",
+      "local_path": "papers/BMEE210L__Mechatronics_And_Measurement_Systems/2024-2025__Fall__CAT-2__E1__Vellore__a03f5c29.pdf",
+      "subject_raw": "Mechatronics And Measurement Systems [BMEE210L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 736231,
+      "sha256": "9215dbbfb2669c648229dce89c6242553eeba1a25abcc0630418e1164d4e9f49",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/itmfvefybsrz8heqfkdo.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/itmfvefybsrz8heqfkdo.jpg"
+    },
+    {
+      "_id": "6891bd46f6766a56a03f5b21",
+      "filename": "2024-2025__Fall__CAT-2__E2__Vellore__a03f5b21.pdf",
+      "local_path": "papers/BMEE210L__Mechatronics_And_Measurement_Systems/2024-2025__Fall__CAT-2__E2__Vellore__a03f5b21.pdf",
+      "subject_raw": "Mechatronics And Measurement Systems [BMEE210L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 140936,
+      "sha256": "6af1ca3bf2547caa898ff3460fbb7e5d7e74d816647bcd4645824d3c90c19bb4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/xhmahi8rvbntpmfarrfy.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/xhmahi8rvbntpmfarrfy.jpg"
+    },
+    {
+      "_id": "68a4f01baec7471376a3bcd0",
+      "filename": "2024-2025__Fall__CAT-2__E2__Vellore_AK__76a3bcd0.pdf",
+      "local_path": "papers/BMEE210L__Mechatronics_And_Measurement_Systems/2024-2025__Fall__CAT-2__E2__Vellore_AK__76a3bcd0.pdf",
+      "subject_raw": "Mechatronics And Measurement Systems [BMEE210L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 674729,
+      "sha256": "938ebb6f155f533e7a380f8c8d56406ed9ecd18778cdb6f380bce59315da37ce",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/cundayu3dkrfvmuozc4o.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/cundayu3dkrfvmuozc4o.jpg"
+    },
+    {
+      "_id": "6929af28c46028a1ea82b760",
+      "filename": "2024-2025__Fall__FAT__E1__Vellore__ea82b760.pdf",
+      "local_path": "papers/BMEE210L__Mechatronics_And_Measurement_Systems/2024-2025__Fall__FAT__E1__Vellore__ea82b760.pdf",
+      "subject_raw": "Mechatronics And Measurement Systems [BMEE210L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 963543,
+      "sha256": "9d3acbded21263e3e75f933d6e4a09de9072f5a203cd9d09923d196fa6ce1b20",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764316624104-71pixsbdxjm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764316624104-71pixsbdxjm.jpg"
+    },
+    {
+      "_id": "6929df40af0c9957a09a5475",
+      "filename": "2025-2026__Fall__FAT__C1__Vellore__a09a5475.pdf",
+      "local_path": "papers/BMEE210L__Mechatronics_And_Measurement_Systems/2025-2026__Fall__FAT__C1__Vellore__a09a5475.pdf",
+      "subject_raw": "Mechatronics And Measurement Systems [BMEE210L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 219556,
+      "sha256": "f3c983bda8329ad79cdc65b431220ea9ac87729a947aa079cf5bb73a40731f22",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764351735541-b2u8m0gg7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764351735541-b2u8m0gg7.jpg"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "course_code": "BMEE325L",
+  "course_title": "Internal Combustion Engines",
+  "course_folder": "BMEE325L__Internal_Combustion_Engines",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 468986,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Internal Combustion Engines [BMEE325L]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "CAT-2": 1
+  },
+  "slots": {
+    "D1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "6929af91c46028a1ea82b779",
+      "filename": "2025-2026__Fall__CAT-2__D1__Vellore__ea82b779.pdf",
+      "local_path": "papers/BMEE325L__Internal_Combustion_Engines/2025-2026__Fall__CAT-2__D1__Vellore__ea82b779.pdf",
+      "subject_raw": "Internal Combustion Engines [BMEE325L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 468986,
+      "sha256": "afe0e91e37f0e866a4dcc9a635dcbf43ed6ada8d00f3d96159659be16da339a6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764332986694-qh55gbht7hb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764332986694-qh55gbht7hb.jpg"
+    }
+  ]
+}

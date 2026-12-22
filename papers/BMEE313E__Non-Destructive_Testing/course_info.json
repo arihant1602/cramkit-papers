@@ -1,0 +1,106 @@
+{
+  "course_code": "BMEE313E",
+  "course_title": "Non-Destructive Testing",
+  "course_folder": "BMEE313E__Non-Destructive_Testing",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 2330846,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Non-Destructive Testing [BMEE313E]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 2,
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 1,
+    "A2": 3
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "68a70089c2da53078ab49762",
+      "filename": "2024-2025__Winter__CAT-1__A2__Vellore_AK__8ab49762.pdf",
+      "local_path": "papers/BMEE313E__Non-Destructive_Testing/2024-2025__Winter__CAT-1__A2__Vellore_AK__8ab49762.pdf",
+      "subject_raw": "Non-Destructive Testing [BMEE313E]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 923212,
+      "sha256": "137d08131af463839334f4bb9c4f96700261acf92282514c8ba40d74b4b5078b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/br1888bp7wrwu9tzdzvu.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/br1888bp7wrwu9tzdzvu.jpg"
+    },
+    {
+      "_id": "68a7004dc2da53078ab49739",
+      "filename": "2024-2025__Winter__CAT-2__A2__Vellore__8ab49739.pdf",
+      "local_path": "papers/BMEE313E__Non-Destructive_Testing/2024-2025__Winter__CAT-2__A2__Vellore__8ab49739.pdf",
+      "subject_raw": "Non-Destructive Testing [BMEE313E]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 356640,
+      "sha256": "cf040e48c4246db01b8177d4e6b65913abb1eb2be4a35d6249d4b0dc9257be73",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/uzki7vl51wwgdzoykl8i.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/uzki7vl51wwgdzoykl8i.jpg"
+    },
+    {
+      "_id": "68a7842e86660554ffa78e3f",
+      "filename": "2024-2025__Fall__FAT__A2__Vellore__ffa78e3f.pdf",
+      "local_path": "papers/BMEE313E__Non-Destructive_Testing/2024-2025__Fall__FAT__A2__Vellore__ffa78e3f.pdf",
+      "subject_raw": "Non-Destructive Testing [BMEE313E]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 294214,
+      "sha256": "631dc6f2e18e5d5498ec10ec4f2c5dfe40e8ec3f8508cde62939ed84289d2957",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/rxfpoaxexuhqgsb7yria.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/rxfpoaxexuhqgsb7yria.jpg"
+    },
+    {
+      "_id": "68e25eca5124b05236155141",
+      "filename": "2025-2026__Fall__CAT-1__A1__Vellore__36155141.pdf",
+      "local_path": "papers/BMEE313E__Non-Destructive_Testing/2025-2026__Fall__CAT-1__A1__Vellore__36155141.pdf",
+      "subject_raw": "Non-Destructive Testing [BMEE313E]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 756780,
+      "sha256": "e0c118e3ddd4f218a39e0160e75fb3e862bc0ffcb43ea5386e8d5f4b9ac97d35",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759665321056-y16zzxiap4b.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759665321056-y16zzxiap4b.jpg"
+    }
+  ]
+}

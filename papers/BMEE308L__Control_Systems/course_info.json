@@ -1,0 +1,85 @@
+{
+  "course_code": "BMEE308L",
+  "course_title": "Control Systems",
+  "course_folder": "BMEE308L__Control_Systems",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 745909,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Control Systems [BMEE308L]"
+  ],
+  "years": {
+    "2024-2025": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "F1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891cf19f6766a56a03f5df7",
+      "filename": "2024-2025__Fall__CAT-1__F1__Vellore__a03f5df7.pdf",
+      "local_path": "papers/BMEE308L__Control_Systems/2024-2025__Fall__CAT-1__F1__Vellore__a03f5df7.pdf",
+      "subject_raw": "Control Systems [BMEE308L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 218588,
+      "sha256": "88f0f76faa6b2930998b6515a6347f6cdb835662496e3489054a74014171a158",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/pyg8ndxf4cnjv9knj6g1.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/pyg8ndxf4cnjv9knj6g1.jpg"
+    },
+    {
+      "_id": "6891c6daf6766a56a03f5cae",
+      "filename": "2024-2025__Fall__CAT-2__F1__Vellore__a03f5cae.pdf",
+      "local_path": "papers/BMEE308L__Control_Systems/2024-2025__Fall__CAT-2__F1__Vellore__a03f5cae.pdf",
+      "subject_raw": "Control Systems [BMEE308L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 211604,
+      "sha256": "914861ece2a16650a30795a3dd477dd9d97f94dce33470b7ba3483c560f20334",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/y8xxuq2bfgpjvj6ff9vg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/y8xxuq2bfgpjvj6ff9vg.jpg"
+    },
+    {
+      "_id": "6891c855f6766a56a03f5ce8",
+      "filename": "2024-2025__Fall__FAT__F1__Vellore__a03f5ce8.pdf",
+      "local_path": "papers/BMEE308L__Control_Systems/2024-2025__Fall__FAT__F1__Vellore__a03f5ce8.pdf",
+      "subject_raw": "Control Systems [BMEE308L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 315717,
+      "sha256": "4cc0d2acca7efccfb2411147fe9a3237693c3b60dd12b6df31614ccf4ab259fe",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/xvjnpkc8dwk1inoadzf6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/xvjnpkc8dwk1inoadzf6.jpg"
+    }
+  ]
+}
