@@ -1,0 +1,4 @@
+# R2 uploader and its keys: kept locally in case the PDFs move off GitHub
+r2/
+.env
+__pycache__/
