@@ -1,0 +1,47 @@
+{
+  "course_code": "BMEE352E",
+  "course_title": "Product Design Engineering Ii",
+  "course_folder": "BMEE352E__Product_Design_Engineering_Ii",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 232990,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Product Design Engineering Ii [BMEE352E]"
+  ],
+  "years": {
+    "2023-2024": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "TAA1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "6891cac4f6766a56a03f5d43",
+      "filename": "2023-2024__Winter__CAT-1__TAA1__Vellore__a03f5d43.pdf",
+      "local_path": "papers/BMEE352E__Product_Design_Engineering_Ii/2023-2024__Winter__CAT-1__TAA1__Vellore__a03f5d43.pdf",
+      "subject_raw": "Product Design Engineering Ii [BMEE352E]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "TAA1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 232990,
+      "sha256": "b2bece8dab5f2271b0d8c55ba27e96e605e76d4edebe8f686a172a7e95bbd217",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/a5vuh0lxdfyqvwkjspx7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/a5vuh0lxdfyqvwkjspx7.jpg"
+    }
+  ]
+}

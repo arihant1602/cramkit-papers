@@ -1,0 +1,85 @@
+{
+  "course_code": "BMEE326L",
+  "course_title": "Power Plant Engineering",
+  "course_folder": "BMEE326L__Power_Plant_Engineering",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 5518998,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Power Plant Engineering [BMEE326L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "E2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68a7830986660554ffa78d80",
+      "filename": "2025-2026__Fall__CAT-1__E2__Vellore__ffa78d80.pdf",
+      "local_path": "papers/BMEE326L__Power_Plant_Engineering/2025-2026__Fall__CAT-1__E2__Vellore__ffa78d80.pdf",
+      "subject_raw": "Power Plant Engineering [BMEE326L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3515822,
+      "sha256": "bdc4d4bab3f2722eb6ecbc6af63a40c35cfcb8cc55ef2f67c92af74db00bd2a1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/qaqtwtniiavnhxqg1bfu.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/qaqtwtniiavnhxqg1bfu.jpg"
+    },
+    {
+      "_id": "68e8b2823cdd2ddbd59ee34c",
+      "filename": "2025-2026__Fall__CAT-2__E2__Vellore__d59ee34c.pdf",
+      "local_path": "papers/BMEE326L__Power_Plant_Engineering/2025-2026__Fall__CAT-2__E2__Vellore__d59ee34c.pdf",
+      "subject_raw": "Power Plant Engineering [BMEE326L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 123036,
+      "sha256": "91f7c1f904036ba349cad5eab68d83c3a8391b4e8d92e21d1bd617a803bd9aa8",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760079171248-7ddzk2k0s96.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760079171248-7ddzk2k0s96.jpg"
+    },
+    {
+      "_id": "6929aefae0cfcd7c1b78de03",
+      "filename": "2025-2026__Fall__FAT__E2__Vellore__1b78de03.pdf",
+      "local_path": "papers/BMEE326L__Power_Plant_Engineering/2025-2026__Fall__FAT__E2__Vellore__1b78de03.pdf",
+      "subject_raw": "Power Plant Engineering [BMEE326L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1880140,
+      "sha256": "c9d871e4db65286c47e4cf93a2c1f654000817d998dc93a6fb75dc3f390d0b0a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764316430468-1h3pvxm196g.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764316430468-1h3pvxm196g.jpg"
+    }
+  ]
+}

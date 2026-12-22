@@ -1,0 +1,85 @@
+{
+  "course_code": "BMEE411L",
+  "course_title": "Society 5.0",
+  "course_folder": "BMEE411L__Society_5.0",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 6862104,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Society 5.0 [BMEE411L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "B2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68a4ee8baec7471376a3bc2f",
+      "filename": "2025-2026__Fall__CAT-1__B2__Vellore__76a3bc2f.pdf",
+      "local_path": "papers/BMEE411L__Society_5.0/2025-2026__Fall__CAT-1__B2__Vellore__76a3bc2f.pdf",
+      "subject_raw": "Society 5.0 [BMEE411L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3638624,
+      "sha256": "dd18b90cba476a90636d259da34f36bbffd2594e4223a63f430714c9512b1139",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ywsijkwziobjpzkyxchb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ywsijkwziobjpzkyxchb.jpg"
+    },
+    {
+      "_id": "68e35f2001777ad311a1cf31",
+      "filename": "2025-2026__Fall__CAT-2__B2__Vellore__11a1cf31.pdf",
+      "local_path": "papers/BMEE411L__Society_5.0/2025-2026__Fall__CAT-2__B2__Vellore__11a1cf31.pdf",
+      "subject_raw": "Society 5.0 [BMEE411L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 910460,
+      "sha256": "d95580823458cba4d443a1d7a9c81493c981db09c8f631951270ae2c32fc4b99",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759731204275-2lbm1kd1lr.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759731204275-2lbm1kd1lr.jpg"
+    },
+    {
+      "_id": "691ef635d414f76e8ceebcc9",
+      "filename": "2025-2026__Fall__FAT__B2__Vellore__8ceebcc9.pdf",
+      "local_path": "papers/BMEE411L__Society_5.0/2025-2026__Fall__FAT__B2__Vellore__8ceebcc9.pdf",
+      "subject_raw": "Society 5.0 [BMEE411L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2313020,
+      "sha256": "511d10e23305f2f59218b38a9637a73f3f4f7ffdedad11ea53fa64efc64b1094",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763626093181-zvu2uwdhx.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763626093181-zvu2uwdhx.jpg"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "course_code": "BMEE414L",
+  "course_title": "Vehicle Body And Aerodynamics Engineering",
+  "course_folder": "BMEE414L__Vehicle_Body_And_Aerodynamics_Engineering",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 7834165,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Vehicle Body And Aerodynamics Engineering [BMEE414L]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3,
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 3
+  },
+  "slots": {
+    "A2": 2,
+    "F2": 3
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6922de80b14cc2affc6d3477",
+      "filename": "2024-2025__Winter__FAT__A2__Vellore__fc6d3477.pdf",
+      "local_path": "papers/BMEE414L__Vehicle_Body_And_Aerodynamics_Engineering/2024-2025__Winter__FAT__A2__Vellore__fc6d3477.pdf",
+      "subject_raw": "Vehicle Body And Aerodynamics Engineering [BMEE414L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 292657,
+      "sha256": "a064697b4aa3742be4952a6415f452eb31e7c83cd3137699b91c7e32b3cc2081",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763803021906-485u3ln6y9m.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763803021906-485u3ln6y9m.jpg"
+    },
+    {
+      "_id": "6922de95b14cc2affc6d347c",
+      "filename": "2024-2025__Winter__FAT__A2__Vellore_AK__fc6d347c.pdf",
+      "local_path": "papers/BMEE414L__Vehicle_Body_And_Aerodynamics_Engineering/2024-2025__Winter__FAT__A2__Vellore_AK__fc6d347c.pdf",
+      "subject_raw": "Vehicle Body And Aerodynamics Engineering [BMEE414L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 1090519,
+      "sha256": "53c8b301721c3301a89ae1054eb7e32b0b4056e2bafc58b037de543e4c7d1fd9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763803033485-n3n7rtc78o.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763803033485-n3n7rtc78o.jpg"
+    },
+    {
+      "_id": "68a881dc6a51f0413ee7dc47",
+      "filename": "2025-2026__Fall__CAT-1__F2__Vellore__3ee7dc47.pdf",
+      "local_path": "papers/BMEE414L__Vehicle_Body_And_Aerodynamics_Engineering/2025-2026__Fall__CAT-1__F2__Vellore__3ee7dc47.pdf",
+      "subject_raw": "Vehicle Body And Aerodynamics Engineering [BMEE414L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4016249,
+      "sha256": "b52bca317cab7b2f29ffe623e5644deb88f0e371a2ad287698a76641d767c444",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/gemdv020pu85q6jqofsm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/gemdv020pu85q6jqofsm.jpg"
+    },
+    {
+      "_id": "68e8b247538162a148c2068f",
+      "filename": "2025-2026__Fall__CAT-2__F2__Vellore__48c2068f.pdf",
+      "local_path": "papers/BMEE414L__Vehicle_Body_And_Aerodynamics_Engineering/2025-2026__Fall__CAT-2__F2__Vellore__48c2068f.pdf",
+      "subject_raw": "Vehicle Body And Aerodynamics Engineering [BMEE414L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 875349,
+      "sha256": "504bb193069cc505e904ace13db907a5da82196df6f6e06ec55e1b6ca6e246c6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760079156149-fev1qd0gyy.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760079156149-fev1qd0gyy.jpg"
+    },
+    {
+      "_id": "692ff509573d17fe15b2dccb",
+      "filename": "2025-2026__Fall__FAT__F2__Vellore__15b2dccb.pdf",
+      "local_path": "papers/BMEE414L__Vehicle_Body_And_Aerodynamics_Engineering/2025-2026__Fall__FAT__F2__Vellore__15b2dccb.pdf",
+      "subject_raw": "Vehicle Body And Aerodynamics Engineering [BMEE414L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1559391,
+      "sha256": "7462bb8de9eb47dc917ba7b8a55665f24fcda771a515bcd33a05f98e095abe03",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764657720888-u9xn5zuavaj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764657720888-u9xn5zuavaj.jpg"
+    }
+  ]
+}

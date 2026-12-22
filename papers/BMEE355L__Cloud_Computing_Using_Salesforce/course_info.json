@@ -1,0 +1,66 @@
+{
+  "course_code": "BMEE355L",
+  "course_title": "Cloud Computing Using Salesforce",
+  "course_folder": "BMEE355L__Cloud_Computing_Using_Salesforce",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 475645,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Cloud Computing Using Salesforce [BMEE355L]"
+  ],
+  "years": {
+    "2024-2025": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 2
+  },
+  "slots": {
+    "C1": 1,
+    "G1": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "68a7022dc2da53078ab497eb",
+      "filename": "2024-2025__Fall__CAT-1__C1__Vellore_AK__8ab497eb.pdf",
+      "local_path": "papers/BMEE355L__Cloud_Computing_Using_Salesforce/2024-2025__Fall__CAT-1__C1__Vellore_AK__8ab497eb.pdf",
+      "subject_raw": "Cloud Computing Using Salesforce [BMEE355L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 121388,
+      "sha256": "b74db02a2db1bc03e11174f65c5c3d755970f2ded63595ff1fd19048007d069b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/xdm6deh2x9z0f1fu7ytn.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/xdm6deh2x9z0f1fu7ytn.jpg"
+    },
+    {
+      "_id": "6891bba0f6766a56a03f5add",
+      "filename": "2024-2025__Fall__CAT-1__G1__Vellore__a03f5add.pdf",
+      "local_path": "papers/BMEE355L__Cloud_Computing_Using_Salesforce/2024-2025__Fall__CAT-1__G1__Vellore__a03f5add.pdf",
+      "subject_raw": "Cloud Computing Using Salesforce [BMEE355L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 354257,
+      "sha256": "fc31d2d3230542fa00f9eaaff2454d5bd4fdd02c4e767274c9941126b0439c62",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/wnofubgg69slbbl7syuq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/wnofubgg69slbbl7syuq.jpg"
+    }
+  ]
+}
