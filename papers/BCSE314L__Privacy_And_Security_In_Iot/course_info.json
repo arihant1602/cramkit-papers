@@ -1,0 +1,104 @@
+{
+  "course_code": "BCSE314L",
+  "course_title": "Privacy And Security In Iot",
+  "course_folder": "BCSE314L__Privacy_And_Security_In_Iot",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 4307737,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Privacy And Security In Iot [BCSE314L]"
+  ],
+  "years": {
+    "2025-2026": 4
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 3,
+    "A2": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "68a36781cb3d4f1ca6a9774d",
+      "filename": "2025-2026__Fall__CAT-1__A1__Vellore__a6a9774d.pdf",
+      "local_path": "papers/BCSE314L__Privacy_And_Security_In_Iot/2025-2026__Fall__CAT-1__A1__Vellore__a6a9774d.pdf",
+      "subject_raw": "Privacy And Security In Iot [BCSE314L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1471092,
+      "sha256": "d407d8a3f00aa478d3518619870c75a92a3d41362f5a976155511df7ba2dffc5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/urmgfk67lgca9pen2kvh.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/urmgfk67lgca9pen2kvh.jpg"
+    },
+    {
+      "_id": "68e24eefb651243d004196fa",
+      "filename": "2025-2026__Fall__CAT-2__A1__Vellore__004196fa.pdf",
+      "local_path": "papers/BCSE314L__Privacy_And_Security_In_Iot/2025-2026__Fall__CAT-2__A1__Vellore__004196fa.pdf",
+      "subject_raw": "Privacy And Security In Iot [BCSE314L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 295508,
+      "sha256": "0657e39b1af35fdbed2c981f2552caee2e34b42df53722aa6023d187ccc7a880",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759661659650-5chgfbtvzwd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759661659650-5chgfbtvzwd.jpg"
+    },
+    {
+      "_id": "68e25ea3b2e889e2fc45eb9f",
+      "filename": "2025-2026__Fall__CAT-2__A2__Vellore__fc45eb9f.pdf",
+      "local_path": "papers/BCSE314L__Privacy_And_Security_In_Iot/2025-2026__Fall__CAT-2__A2__Vellore__fc45eb9f.pdf",
+      "subject_raw": "Privacy And Security In Iot [BCSE314L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 308937,
+      "sha256": "a0191bdcf267d46425411d9365af981b7d6ec290021a57b833f5c29979e3b83a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759665593918-xf0xaktun0a.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759665593918-xf0xaktun0a.jpg"
+    },
+    {
+      "_id": "691ad05962a6e32c37d35366",
+      "filename": "2025-2026__Fall__FAT__A1__Vellore__37d35366.pdf",
+      "local_path": "papers/BCSE314L__Privacy_And_Security_In_Iot/2025-2026__Fall__FAT__A1__Vellore__37d35366.pdf",
+      "subject_raw": "Privacy And Security In Iot [BCSE314L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2232200,
+      "sha256": "976f13c5ef83d5ad15385798a1c41f3edd0a9e3108aa81e6c9af3e19650db698",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763364887115-b6g5amjifv.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763364887115-b6g5amjifv.jpg"
+    }
+  ]
+}

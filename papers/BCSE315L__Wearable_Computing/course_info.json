@@ -1,0 +1,123 @@
+{
+  "course_code": "BCSE315L",
+  "course_title": "Wearable Computing",
+  "course_folder": "BCSE315L__Wearable_Computing",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 1111989,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Wearable Computing [BCSE315L]"
+  ],
+  "years": {
+    "2025-2026": 5
+  },
+  "semesters": {
+    "Fall Semester": 2,
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "E1": 3,
+    "F1": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "69f8d00f995578f9d182fc86",
+      "filename": "2025-2026__Winter__CAT-1__E1__Vellore__d182fc86.pdf",
+      "local_path": "papers/BCSE315L__Wearable_Computing/2025-2026__Winter__CAT-1__E1__Vellore__d182fc86.pdf",
+      "subject_raw": "Wearable Computing [BCSE315L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 251803,
+      "sha256": "636410ed4f423154feee307cdba171ea7ae7499bcb742e5a0237b36eb788d7ef",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777725554756-ep8cqkn80np.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777725554756-ep8cqkn80np.jpg"
+    },
+    {
+      "_id": "68a8529aa9cac4309bdc5e18",
+      "filename": "2025-2026__Fall__CAT-1__F1__Vellore__9bdc5e18.pdf",
+      "local_path": "papers/BCSE315L__Wearable_Computing/2025-2026__Fall__CAT-1__F1__Vellore__9bdc5e18.pdf",
+      "subject_raw": "Wearable Computing [BCSE315L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 180882,
+      "sha256": "c5ed1f5e02f7836aeb0bdd77a9fcf14ffe311c5ba1d5cfaad9e2f47c035a626a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ujz4krjaxz281yktmzaj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ujz4krjaxz281yktmzaj.jpg"
+    },
+    {
+      "_id": "69fb1cc787050e2aec7d2411",
+      "filename": "2025-2026__Winter__CAT-2__E1__Vellore__ec7d2411.pdf",
+      "local_path": "papers/BCSE315L__Wearable_Computing/2025-2026__Winter__CAT-2__E1__Vellore__ec7d2411.pdf",
+      "subject_raw": "Wearable Computing [BCSE315L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 254739,
+      "sha256": "9982db1d44c84463f8510bd2ba9070902e6ec91e6eceafe4db1cbb50e06798ef",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777725536189-vknljyf12a.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777725536189-vknljyf12a.jpg"
+    },
+    {
+      "_id": "69f8d2915994c0c1fa3c171d",
+      "filename": "2025-2026__Winter__FAT__E1__Vellore__fa3c171d.pdf",
+      "local_path": "papers/BCSE315L__Wearable_Computing/2025-2026__Winter__FAT__E1__Vellore__fa3c171d.pdf",
+      "subject_raw": "Wearable Computing [BCSE315L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 213337,
+      "sha256": "33d95c744e17d7b496ba679503078f613757f458f986ddac97cc5db0946736a8",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777899255719-i9dycrzc96f.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777899255719-i9dycrzc96f.jpg"
+    },
+    {
+      "_id": "692e9bdf3a11dc3ab8346e26",
+      "filename": "2025-2026__Fall__FAT__F1__Vellore__b8346e26.pdf",
+      "local_path": "papers/BCSE315L__Wearable_Computing/2025-2026__Fall__FAT__F1__Vellore__b8346e26.pdf",
+      "subject_raw": "Wearable Computing [BCSE315L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 211228,
+      "sha256": "4a3df15a6cc429181103fbaf92f64d878e926ed159cb12584ce63218cb511f24",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764662120954-n21vbdk1jae.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764662120954-n21vbdk1jae.jpg"
+    }
+  ]
+}

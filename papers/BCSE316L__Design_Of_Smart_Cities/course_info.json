@@ -1,0 +1,124 @@
+{
+  "course_code": "BCSE316L",
+  "course_title": "Design Of Smart Cities",
+  "course_folder": "BCSE316L__Design_Of_Smart_Cities",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 5611782,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Design Of Smart Cities [BCSE316L]"
+  ],
+  "years": {
+    "2025-2026": 3,
+    "2026-2027": 2
+  },
+  "semesters": {
+    "Fall Semester": 5
+  },
+  "exams": {
+    "CAT-1": 4,
+    "FAT": 1
+  },
+  "slots": {
+    "D1": 2,
+    "D2": 1,
+    "G1": 1,
+    "G2": 1
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "68a56cb75906c7bea25baae0",
+      "filename": "2025-2026__Fall__CAT-1__D1__Vellore__a25baae0.pdf",
+      "local_path": "papers/BCSE316L__Design_Of_Smart_Cities/2025-2026__Fall__CAT-1__D1__Vellore__a25baae0.pdf",
+      "subject_raw": "Design Of Smart Cities [BCSE316L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 167402,
+      "sha256": "54a8b6ff8f2760fac8a65bcde8b2b8199161cc870dad5ef035467ef9f1c6b7de",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/p6ngjjyzt5vvnjkbbrbn.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/p6ngjjyzt5vvnjkbbrbn.jpg"
+    },
+    {
+      "_id": "68a5a7d36c96d7226b01845f",
+      "filename": "2025-2026__Fall__CAT-1__D2__Vellore__6b01845f.pdf",
+      "local_path": "papers/BCSE316L__Design_Of_Smart_Cities/2025-2026__Fall__CAT-1__D2__Vellore__6b01845f.pdf",
+      "subject_raw": "Design Of Smart Cities [BCSE316L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4238330,
+      "sha256": "d02ca34ffe122ff3067a89fbb45bba77d0f757087f8bcb0f04c22ac343640f38",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/vj3htqgd5gjmwafnj8o2.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/vj3htqgd5gjmwafnj8o2.jpg"
+    },
+    {
+      "_id": "692849335e244b0fcd4a4eb8",
+      "filename": "2025-2026__Fall__FAT__D1__Vellore__cd4a4eb8.pdf",
+      "local_path": "papers/BCSE316L__Design_Of_Smart_Cities/2025-2026__Fall__FAT__D1__Vellore__cd4a4eb8.pdf",
+      "subject_raw": "Design Of Smart Cities [BCSE316L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1026747,
+      "sha256": "df16795fa3cad15ac39c0a375b03664d73913e88bb9c0db69478e240334faf10",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764240135951-3jecwmp9frs.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764240135951-3jecwmp9frs.jpg"
+    },
+    {
+      "_id": "6a845d96da48481fce9aa51b",
+      "filename": "2026-2027__Fall__CAT-1__G1__Vellore__ce9aa51b.pdf",
+      "local_path": "papers/BCSE316L__Design_Of_Smart_Cities/2026-2027__Fall__CAT-1__G1__Vellore__ce9aa51b.pdf",
+      "subject_raw": "Design Of Smart Cities [BCSE316L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 47855,
+      "sha256": "82cb26132b73e42a2d8a9abb87921638e164528e3b3f38dd6b5d954b6e0c7c92",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786857229887-6pf44ftbwg7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786857229887-6pf44ftbwg7.jpg"
+    },
+    {
+      "_id": "6a8a83e387e28cf2b431b2ff",
+      "filename": "2026-2027__Fall__CAT-1__G2__Vellore__b431b2ff.pdf",
+      "local_path": "papers/BCSE316L__Design_Of_Smart_Cities/2026-2027__Fall__CAT-1__G2__Vellore__b431b2ff.pdf",
+      "subject_raw": "Design Of Smart Cities [BCSE316L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 131448,
+      "sha256": "bd77feccce5380eb61de4efe177395a139f2c48c57d92c767a5e081b7ef09694",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1787226464926-x2inl0crlwh.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1787226464926-x2inl0crlwh.jpg"
+    }
+  ]
+}
