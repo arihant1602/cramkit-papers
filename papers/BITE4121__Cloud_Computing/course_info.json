@@ -1,0 +1,47 @@
+{
+  "course_code": "BITE4121",
+  "course_title": "Cloud Computing",
+  "course_folder": "BITE4121__Cloud_Computing",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 163993,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Cloud Computing [BITE4121]"
+  ],
+  "years": {
+    "2024-2025": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "B1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "6891d41af6766a56a03f5ed3",
+      "filename": "2024-2025__Winter__CAT-1__B1__Vellore__a03f5ed3.pdf",
+      "local_path": "papers/BITE4121__Cloud_Computing/2024-2025__Winter__CAT-1__B1__Vellore__a03f5ed3.pdf",
+      "subject_raw": "Cloud Computing [BITE4121]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 163993,
+      "sha256": "d5f169e22472f9b3cbb6e2ea3a874bb85097f08af39738e40b8f13b0640efe30",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ewfyehljlt4vnnz4dfx7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ewfyehljlt4vnnz4dfx7.jpg"
+    }
+  ]
+}

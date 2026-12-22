@@ -1,0 +1,86 @@
+{
+  "course_code": "BITE312E",
+  "course_title": "Data Mining",
+  "course_folder": "BITE312E__Data_Mining",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1408700,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Data Mining [BITE312E]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 2,
+    "C2": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "697af626995a700e0edce752",
+      "filename": "2025-2026__Winter__CAT-1__C1__Vellore__0edce752.pdf",
+      "local_path": "papers/BITE312E__Data_Mining/2025-2026__Winter__CAT-1__C1__Vellore__0edce752.pdf",
+      "subject_raw": "Data Mining [BITE312E]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 308691,
+      "sha256": "d1a3a66b8615461384d66c9590ad015163d91b5e047f46f72238f2665c722c31",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769665525587-x1g8kv02qs.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769665525587-x1g8kv02qs.jpg"
+    },
+    {
+      "_id": "69b8f1dd2c9740e9f27116fe",
+      "filename": "2025-2026__Winter__CAT-2__C2__Vellore__f27116fe.pdf",
+      "local_path": "papers/BITE312E__Data_Mining/2025-2026__Winter__CAT-2__C2__Vellore__f27116fe.pdf",
+      "subject_raw": "Data Mining [BITE312E]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 612634,
+      "sha256": "0066b59ed03b596062555baa301913ff9e20f67903401b2edb71dc7853392a10",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773728132352-x7vj5fo88wn.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773728132352-x7vj5fo88wn.jpg"
+    },
+    {
+      "_id": "69f703a61ea6131fc60d2c70",
+      "filename": "2025-2026__Winter__FAT__C1__Vellore__c60d2c70.pdf",
+      "local_path": "papers/BITE312E__Data_Mining/2025-2026__Winter__FAT__C1__Vellore__c60d2c70.pdf",
+      "subject_raw": "Data Mining [BITE312E]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 487375,
+      "sha256": "9302a05b3532261760b9fbedd3e6b10be9b4fd800ebdcfd0ddf9eef95dda683c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777353193944-02ga43etvp0f.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777353193944-02ga43etvp0f.jpg"
+    }
+  ]
+}

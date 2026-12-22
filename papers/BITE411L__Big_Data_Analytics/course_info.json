@@ -1,0 +1,144 @@
+{
+  "course_code": "BITE411L",
+  "course_title": "Big Data Analytics",
+  "course_folder": "BITE411L__Big_Data_Analytics",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 5175016,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Big Data Analytics [BITE411L]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2025-2026": 4
+  },
+  "semesters": {
+    "Fall Semester": 3,
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 3,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 1,
+    "F1": 1,
+    "F2": 1,
+    "G2": 3
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "68a71fc8bdefee371c336f7a",
+      "filename": "2024-2025__Winter__CAT-1__F1__Vellore__1c336f7a.pdf",
+      "local_path": "papers/BITE411L__Big_Data_Analytics/2024-2025__Winter__CAT-1__F1__Vellore__1c336f7a.pdf",
+      "subject_raw": "Big Data Analytics [BITE411L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 519564,
+      "sha256": "e950b2c2606bdeae392382d18a12bc2035d2f62871cafca1e984237ef6af856a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/xpc7oy27s6troboumox3.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/xpc7oy27s6troboumox3.jpg"
+    },
+    {
+      "_id": "68a71e48bdefee371c336e1e",
+      "filename": "2024-2025__Winter__CAT-2__F2__Vellore__1c336e1e.pdf",
+      "local_path": "papers/BITE411L__Big_Data_Analytics/2024-2025__Winter__CAT-2__F2__Vellore__1c336e1e.pdf",
+      "subject_raw": "Big Data Analytics [BITE411L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 944403,
+      "sha256": "11733be3da16bcea63b93e991eafcf1b7e064da385364968063c1dcfa45f8d58",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/jvggaxobuccm0mrjjpaw.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/jvggaxobuccm0mrjjpaw.jpg"
+    },
+    {
+      "_id": "6979fc578bbe89a480e5a922",
+      "filename": "2025-2026__Winter__CAT-1__A1__Vellore__80e5a922.pdf",
+      "local_path": "papers/BITE411L__Big_Data_Analytics/2025-2026__Winter__CAT-1__A1__Vellore__80e5a922.pdf",
+      "subject_raw": "Big Data Analytics [BITE411L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 139195,
+      "sha256": "8681f6ff326aab1fdbd26bc462ea0ddf5b6bdc6484eb48308d60bae741305bde",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769578980668-zcrssokwt3.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769578980668-zcrssokwt3.jpg"
+    },
+    {
+      "_id": "68e10b76388df8e05376c447",
+      "filename": "2025-2026__Fall__CAT-1__G2__Vellore__5376c447.pdf",
+      "local_path": "papers/BITE411L__Big_Data_Analytics/2025-2026__Fall__CAT-1__G2__Vellore__5376c447.pdf",
+      "subject_raw": "Big Data Analytics [BITE411L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1174310,
+      "sha256": "f0f9c0a5adc309030467535562b33a647fd24a82d1727d4bf8e6528e5c840c8e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759574611302-1od8itue4o7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759574611302-1od8itue4o7.jpg"
+    },
+    {
+      "_id": "699b3f13a523c0b81eae4314",
+      "filename": "2025-2026__Fall__CAT-2__G2__Vellore__1eae4314.pdf",
+      "local_path": "papers/BITE411L__Big_Data_Analytics/2025-2026__Fall__CAT-2__G2__Vellore__1eae4314.pdf",
+      "subject_raw": "Big Data Analytics [BITE411L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 956592,
+      "sha256": "bbbf2d8a6a57829a49b4d5f6b9d561e720ae9e34ce79cd34704b4df6137b0779",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1766292565000-tsaskb211kg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1766292565000-tsaskb211kg.jpg"
+    },
+    {
+      "_id": "6979fe31724632db4656f214",
+      "filename": "2025-2026__Fall__FAT__G2__Vellore__4656f214.pdf",
+      "local_path": "papers/BITE411L__Big_Data_Analytics/2025-2026__Fall__FAT__G2__Vellore__4656f214.pdf",
+      "subject_raw": "Big Data Analytics [BITE411L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1440952,
+      "sha256": "2c24c6daa27b0a8491946186e8408e7d9717b8ede58c141377079fc0394ac65e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1765000333401-ggsb5esrpp5.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1765000333401-ggsb5esrpp5.jpg"
+    }
+  ]
+}

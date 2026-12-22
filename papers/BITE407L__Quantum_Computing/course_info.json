@@ -1,0 +1,86 @@
+{
+  "course_code": "BITE407L",
+  "course_title": "Quantum Computing",
+  "course_folder": "BITE407L__Quantum_Computing",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2716803,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Quantum Computing [BITE407L]"
+  ],
+  "years": {
+    "2025-2026": 2,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6979fc2e8bbe89a480e5a8fc",
+      "filename": "2025-2026__Winter__CAT-1__B1__Vellore__80e5a8fc.pdf",
+      "local_path": "papers/BITE407L__Quantum_Computing/2025-2026__Winter__CAT-1__B1__Vellore__80e5a8fc.pdf",
+      "subject_raw": "Quantum Computing [BITE407L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 149663,
+      "sha256": "38749cf387991906f67c1832518e9fe086b2833a92e6bd57946d0a83d84bcfb9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769580607225-24x3ljloihk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769580607225-24x3ljloihk.jpg"
+    },
+    {
+      "_id": "6a7c5e81969f9b3206325bbd",
+      "filename": "2025-2026__Winter__CAT-2__B1__Vellore__06325bbd.pdf",
+      "local_path": "papers/BITE407L__Quantum_Computing/2025-2026__Winter__CAT-2__B1__Vellore__06325bbd.pdf",
+      "subject_raw": "Quantum Computing [BITE407L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 510242,
+      "sha256": "059a958fbf60370ea1c7dc9ae8dc7c0c929e7f9d0bcc6f4fe7da8c63f3ecd6aa",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786350082558-wbmpn116d7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786350082558-wbmpn116d7.jpg"
+    },
+    {
+      "_id": "6a7c5eac969f9b3206325bf8",
+      "filename": "2026-2027__Winter__FAT__B1__Vellore__06325bf8.pdf",
+      "local_path": "papers/BITE407L__Quantum_Computing/2026-2027__Winter__FAT__B1__Vellore__06325bf8.pdf",
+      "subject_raw": "Quantum Computing [BITE407L]",
+      "year": "2026-2027",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2056898,
+      "sha256": "4f2a005c94e9bc2583e1a0fd743a84d27f73fdcbebae8a5bd206f8ad81ad2387",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786350096579-x3pseet7x0q.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786350096579-x3pseet7x0q.jpg"
+    }
+  ]
+}

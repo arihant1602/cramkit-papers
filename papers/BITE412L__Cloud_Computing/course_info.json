@@ -1,0 +1,89 @@
+{
+  "course_code": "BITE412L",
+  "course_title": "Cloud Computing",
+  "course_folder": "BITE412L__Cloud_Computing",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1745367,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Cloud Computing [BITE412L]"
+  ],
+  "years": {
+    "2024-2025": 1,
+    "2025-2026": 1,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "A2": 1,
+    "B1": 1,
+    "B2": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891d496f6766a56a03f5eea",
+      "filename": "2024-2025__Winter__CAT-1__B2__Vellore__a03f5eea.pdf",
+      "local_path": "papers/BITE412L__Cloud_Computing/2024-2025__Winter__CAT-1__B2__Vellore__a03f5eea.pdf",
+      "subject_raw": "Cloud Computing [BITE412L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 123252,
+      "sha256": "19f9decb772643213cc3e726bbd92dacffd82b17f24a1f7a8b0b04da273f1d7d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/gtaeszrqncxh0oeugofy.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/gtaeszrqncxh0oeugofy.jpg"
+    },
+    {
+      "_id": "6891d568f6766a56a03f5f11",
+      "filename": "2025-2026__Winter__FAT__B1__Vellore__a03f5f11.pdf",
+      "local_path": "papers/BITE412L__Cloud_Computing/2025-2026__Winter__FAT__B1__Vellore__a03f5f11.pdf",
+      "subject_raw": "Cloud Computing [BITE412L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 693943,
+      "sha256": "ec66f08950f2c768c30a80e7680f1e8ae81452bdfbab21cf411f6ee0e325e799",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/u2otmrebkfabp76c0wzr.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/u2otmrebkfabp76c0wzr.jpg"
+    },
+    {
+      "_id": "6b07f1c1adb383d86462dbaa",
+      "filename": "2026-2027__Fall__FAT__A2__Vellore__6462dbaa.pdf",
+      "local_path": "papers/BITE412L__Cloud_Computing/2026-2027__Fall__FAT__A2__Vellore__6462dbaa.pdf",
+      "subject_raw": "Cloud Computing [BITE412L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 928172,
+      "sha256": "a8028d583749928b4f6792b3afaf702b03920ed297c674d8c78962cfe744769a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795679525054-e2xwzims1lg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795679525054-e2xwzims1lg.jpg"
+    }
+  ]
+}

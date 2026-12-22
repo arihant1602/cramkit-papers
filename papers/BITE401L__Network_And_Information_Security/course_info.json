@@ -1,0 +1,107 @@
+{
+  "course_code": "BITE401L",
+  "course_title": "Network And Information Security",
+  "course_folder": "BITE401L__Network_And_Information_Security",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 2955334,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Information Technology [BITE401L]",
+    "Network And Information Security [BITE401L]"
+  ],
+  "years": {
+    "2024-2025": 1,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 2,
+    "D1": 1,
+    "D2": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "68a46541a29605176d231b67",
+      "filename": "2024-2025__Winter__CAT-1__C1__Vellore__6d231b67.pdf",
+      "local_path": "papers/BITE401L__Network_And_Information_Security/2024-2025__Winter__CAT-1__C1__Vellore__6d231b67.pdf",
+      "subject_raw": "Information Technology [BITE401L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 283644,
+      "sha256": "d896cc8d7141234d21c32c8c54f409d46b5e2a9fc3f85e7f5776eef663d56030",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/e9ddhwx9rqay4n77ogh6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/e9ddhwx9rqay4n77ogh6.jpg"
+    },
+    {
+      "_id": "69d40c4784adc21b1a23dc64",
+      "filename": "2025-2026__Winter__CAT-2__D2__Vellore__1a23dc64.pdf",
+      "local_path": "papers/BITE401L__Network_And_Information_Security/2025-2026__Winter__CAT-2__D2__Vellore__1a23dc64.pdf",
+      "subject_raw": "Information Technology [BITE401L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1210518,
+      "sha256": "80ecc29f3fa89902f4c92e269522249ed05e9687b538c3e3c1c711b48ddb2f3c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1775503017305-9pwm3ltgmap.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1775503017305-9pwm3ltgmap.jpg"
+    },
+    {
+      "_id": "699bd5e28f21813ebec10294",
+      "filename": "2025-2026__Winter__CAT-1__D1__Vellore__bec10294.pdf",
+      "local_path": "papers/BITE401L__Network_And_Information_Security/2025-2026__Winter__CAT-1__D1__Vellore__bec10294.pdf",
+      "subject_raw": "Network And Information Security [BITE401L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 209370,
+      "sha256": "4b707e8b3ca79be53ab47c4ff784116e4eeae1283ea68f595af5f5a9be8f8090",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769753309311-7skh3vb2l1w.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769753309311-7skh3vb2l1w.jpg"
+    },
+    {
+      "_id": "6891d604f6766a56a03f5f2a",
+      "filename": "2025-2026__Winter__FAT__C1__Vellore__a03f5f2a.pdf",
+      "local_path": "papers/BITE401L__Network_And_Information_Security/2025-2026__Winter__FAT__C1__Vellore__a03f5f2a.pdf",
+      "subject_raw": "Network And Information Security [BITE401L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1251802,
+      "sha256": "efd758135e12d39cf264dd57d33c85192ce73f6f123ecaf5e8ef86d2634a4fd6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ci70qis06u5dzehtn2am.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ci70qis06u5dzehtn2am.jpg"
+    }
+  ]
+}

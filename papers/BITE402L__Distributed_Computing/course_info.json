@@ -1,0 +1,47 @@
+{
+  "course_code": "BITE402L",
+  "course_title": "Distributed Computing",
+  "course_folder": "BITE402L__Distributed_Computing",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 252364,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Distributed Computing [BITE402L]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "A1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "69789b606693e647bd028f25",
+      "filename": "2025-2026__Winter__CAT-1__A1__Vellore__bd028f25.pdf",
+      "local_path": "papers/BITE402L__Distributed_Computing/2025-2026__Winter__CAT-1__A1__Vellore__bd028f25.pdf",
+      "subject_raw": "Distributed Computing [BITE402L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 252364,
+      "sha256": "b6ca6f25e3b5f47bb6eb16296f84e3ba471737eeb669ae3f31f6cdac5b5ad1ed",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769509565759-2u3ucuk414k.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769509565759-2u3ucuk414k.jpg"
+    }
+  ]
+}
