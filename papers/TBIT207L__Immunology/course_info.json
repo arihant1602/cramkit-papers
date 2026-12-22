@@ -1,0 +1,86 @@
+{
+  "course_code": "TBIT207L",
+  "course_title": "Immunology",
+  "course_folder": "TBIT207L__Immunology",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 632333,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Immunology [TBIT207L]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891dbbbf6766a56a03f601c",
+      "filename": "2024-2025__Winter__CAT-1__A1__Vellore__a03f601c.pdf",
+      "local_path": "papers/TBIT207L__Immunology/2024-2025__Winter__CAT-1__A1__Vellore__a03f601c.pdf",
+      "subject_raw": "Immunology [TBIT207L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 188873,
+      "sha256": "76de43d53884efb7f95a8e3d985d5f8d28b0aec27fc9a4c9e848a156ede4d182",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/kedo0tjichjgdqtldqcr.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/kedo0tjichjgdqtldqcr.jpg"
+    },
+    {
+      "_id": "6891dbdff6766a56a03f6024",
+      "filename": "2024-2025__Winter__CAT-2__A1__Vellore__a03f6024.pdf",
+      "local_path": "papers/TBIT207L__Immunology/2024-2025__Winter__CAT-2__A1__Vellore__a03f6024.pdf",
+      "subject_raw": "Immunology [TBIT207L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 227919,
+      "sha256": "27f230ad8c8a5b1bf5d55df47eb3a1650b05642f753b7c83795b221b247e15fb",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/jvgbtxkhlzbzdtzjnnoy.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/jvgbtxkhlzbzdtzjnnoy.jpg"
+    },
+    {
+      "_id": "6891dbc8f6766a56a03f601f",
+      "filename": "2025-2026__Winter__FAT__A1__Vellore__a03f601f.pdf",
+      "local_path": "papers/TBIT207L__Immunology/2025-2026__Winter__FAT__A1__Vellore__a03f601f.pdf",
+      "subject_raw": "Immunology [TBIT207L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 215541,
+      "sha256": "ac13f15b203cdbd0aa6cf0120e1140feb2e61f564f92d3a7cd5e6498e9f8062c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/srjuti4q1yzclpakfsuq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/srjuti4q1yzclpakfsuq.jpg"
+    }
+  ]
+}

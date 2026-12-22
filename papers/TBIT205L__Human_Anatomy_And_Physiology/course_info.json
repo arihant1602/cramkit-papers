@@ -1,0 +1,86 @@
+{
+  "course_code": "TBIT205L",
+  "course_title": "Human Anatomy And Physiology",
+  "course_folder": "TBIT205L__Human_Anatomy_And_Physiology",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 840344,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Human Anatomy And Physiology [TBIT205L]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891dbbff6766a56a03f601d",
+      "filename": "2024-2025__Winter__CAT-1__C1__Vellore__a03f601d.pdf",
+      "local_path": "papers/TBIT205L__Human_Anatomy_And_Physiology/2024-2025__Winter__CAT-1__C1__Vellore__a03f601d.pdf",
+      "subject_raw": "Human Anatomy And Physiology [TBIT205L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 205043,
+      "sha256": "8a685dbf665106cb15135fe62407a416a9ba30275915a9644ed3e16ddf291838",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/x0jll4rrbzp80hobswdf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/x0jll4rrbzp80hobswdf.jpg"
+    },
+    {
+      "_id": "6891dbaff6766a56a03f6019",
+      "filename": "2024-2025__Winter__CAT-2__C1__Vellore__a03f6019.pdf",
+      "local_path": "papers/TBIT205L__Human_Anatomy_And_Physiology/2024-2025__Winter__CAT-2__C1__Vellore__a03f6019.pdf",
+      "subject_raw": "Human Anatomy And Physiology [TBIT205L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 341277,
+      "sha256": "52200a1386696d02dcc9e319badf3f1a0994b11bc7201cde06f7e8ebc3c46ac3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/etg8axoxgntzgk2n72za.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/etg8axoxgntzgk2n72za.jpg"
+    },
+    {
+      "_id": "6891dbaaf6766a56a03f6018",
+      "filename": "2025-2026__Winter__FAT__C1__Vellore__a03f6018.pdf",
+      "local_path": "papers/TBIT205L__Human_Anatomy_And_Physiology/2025-2026__Winter__FAT__C1__Vellore__a03f6018.pdf",
+      "subject_raw": "Human Anatomy And Physiology [TBIT205L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 294024,
+      "sha256": "a6b64bfe393a34893ee90034d3bef089f9fee28a25725e11ab24c6555133272c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/a4go9sc2yxey4x7elvwq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/a4go9sc2yxey4x7elvwq.jpg"
+    }
+  ]
+}

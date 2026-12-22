@@ -1,0 +1,142 @@
+{
+  "course_code": "TBIT206L",
+  "course_title": "Fundamentals Of Chemical Engineering",
+  "course_folder": "TBIT206L__Fundamentals_Of_Chemical_Engineering",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 3268503,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Fundamentals Of Chemical Engineering [TBIT206L]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2025-2026": 4
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 5
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "A1": 3,
+    "B1": 3
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "6891dbb7f6766a56a03f601b",
+      "filename": "2024-2025__Winter__CAT-1__B1__Vellore__a03f601b.pdf",
+      "local_path": "papers/TBIT206L__Fundamentals_Of_Chemical_Engineering/2024-2025__Winter__CAT-1__B1__Vellore__a03f601b.pdf",
+      "subject_raw": "Fundamentals Of Chemical Engineering [TBIT206L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 328310,
+      "sha256": "517490eca9a06c92c87c19b4436a2876eaacaeca1bc8caeb50980415649526fc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/igsrnrokesmg5vrf9oxo.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/igsrnrokesmg5vrf9oxo.jpg"
+    },
+    {
+      "_id": "6891dbeff6766a56a03f6027",
+      "filename": "2024-2025__Winter__CAT-2__B1__Vellore__a03f6027.pdf",
+      "local_path": "papers/TBIT206L__Fundamentals_Of_Chemical_Engineering/2024-2025__Winter__CAT-2__B1__Vellore__a03f6027.pdf",
+      "subject_raw": "Fundamentals Of Chemical Engineering [TBIT206L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 422982,
+      "sha256": "6972b0fb8ccd9c3fe8f07e61eef92e872d23128009500041c193d2fa36bd8947",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/vhoqmyrzsysip2q1ahcp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/vhoqmyrzsysip2q1ahcp.jpg"
+    },
+    {
+      "_id": "6a761fac14a32ec42e78f9bf",
+      "filename": "2025-2026__Winter__CAT-1__A1__Vellore__2e78f9bf.pdf",
+      "local_path": "papers/TBIT206L__Fundamentals_Of_Chemical_Engineering/2025-2026__Winter__CAT-1__A1__Vellore__2e78f9bf.pdf",
+      "subject_raw": "Fundamentals Of Chemical Engineering [TBIT206L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 429417,
+      "sha256": "16fc304d52a870f4642fbff20224e28f757ad372c0a59050b3a8356a180831af",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1785157322836-tmliwe9whwp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1785157322836-tmliwe9whwp.jpg"
+    },
+    {
+      "_id": "6a761fd679d7ad8d97945697",
+      "filename": "2025-2026__Winter__CAT-2__A1__Vellore__97945697.pdf",
+      "local_path": "papers/TBIT206L__Fundamentals_Of_Chemical_Engineering/2025-2026__Winter__CAT-2__A1__Vellore__97945697.pdf",
+      "subject_raw": "Fundamentals Of Chemical Engineering [TBIT206L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 671789,
+      "sha256": "35166635412ffd92adc569f86d7e1c5e5d83959bf7a7c0d869a9527eef011440",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1785157353479-f65m7ost8rj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1785157353479-f65m7ost8rj.jpg"
+    },
+    {
+      "_id": "6a761ffa79d7ad8d979456c1",
+      "filename": "2025-2026__Winter__FAT__A1__Vellore__979456c1.pdf",
+      "local_path": "papers/TBIT206L__Fundamentals_Of_Chemical_Engineering/2025-2026__Winter__FAT__A1__Vellore__979456c1.pdf",
+      "subject_raw": "Fundamentals Of Chemical Engineering [TBIT206L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 951427,
+      "sha256": "4441b77e7c8d67992008170fc6696c96d9e4b3f972f19a2e24d0ee2b910b4cc0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1785157382189-tcc3cziekx9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1785157382189-tcc3cziekx9.jpg"
+    },
+    {
+      "_id": "6891dbd6f6766a56a03f6022",
+      "filename": "2025-2026__Fall__FAT__B1__Vellore__a03f6022.pdf",
+      "local_path": "papers/TBIT206L__Fundamentals_Of_Chemical_Engineering/2025-2026__Fall__FAT__B1__Vellore__a03f6022.pdf",
+      "subject_raw": "Fundamentals Of Chemical Engineering [TBIT206L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 464578,
+      "sha256": "32409e244118f4e18b4d23698fd3467352d563d6c9d01da79836dfafc279eaae",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ccjmmmcx30yrqxrrt6jk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ccjmmmcx30yrqxrrt6jk.jpg"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "course_code": "MAEDS503",
+  "course_title": "Embedded Programming",
+  "course_folder": "MAEDS503__Embedded_Programming",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 2214718,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Embedded Programming [MAEDS503]"
+  ],
+  "years": {
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "E2": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "699f7d8b859afe845316c5cc",
+      "filename": "2025-2026__Fall__CAT-1__E2__Vellore_AK__5316c5cc.pdf",
+      "local_path": "papers/MAEDS503__Embedded_Programming/2025-2026__Fall__CAT-1__E2__Vellore_AK__5316c5cc.pdf",
+      "subject_raw": "Embedded Programming [MAEDS503]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 879576,
+      "sha256": "cd5fc070fa678ddc874c2b014811bf09638d244ce60607d6121ffe9342828699",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1771822185031-5gwh11s37su.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1771822185031-5gwh11s37su.jpg"
+    },
+    {
+      "_id": "699f7834027e4f44f431fc21",
+      "filename": "2025-2026__Fall__FAT__E2__Vellore__f431fc21.pdf",
+      "local_path": "papers/MAEDS503__Embedded_Programming/2025-2026__Fall__FAT__E2__Vellore__f431fc21.pdf",
+      "subject_raw": "Embedded Programming [MAEDS503]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1335142,
+      "sha256": "c1b1588b990bf19ea5a8e6e0c6f81d103026c8c1dd1b750e3682bd874abf7570",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1771822199218-2hrwts5jzc1.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1771822199218-2hrwts5jzc1.jpg"
+    }
+  ]
+}

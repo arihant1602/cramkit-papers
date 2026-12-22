@@ -1,0 +1,89 @@
+{
+  "course_code": "MAT3003",
+  "course_title": "Complex Variables And Partial Differential Equations",
+  "course_folder": "MAT3003__Complex_Variables_And_Partial_Differential_Equations",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 492309,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Complex Variables And Partial Differential Equations [MAT3003]"
+  ],
+  "years": {
+    "2019-2020": 1,
+    "2020-2021": 1,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 2,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1
+  },
+  "slots": {
+    "A1": 1,
+    "A2": 1,
+    "E2": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891bdbbf6766a56a03f5b2f",
+      "filename": "2019-2020__Fall__CAT-1__A2__Vellore__a03f5b2f.pdf",
+      "local_path": "papers/MAT3003__Complex_Variables_And_Partial_Differential_Equations/2019-2020__Fall__CAT-1__A2__Vellore__a03f5b2f.pdf",
+      "subject_raw": "Complex Variables And Partial Differential Equations [MAT3003]",
+      "year": "2019-2020",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 128603,
+      "sha256": "0d01c1ba4eb2b338333fab90af62bcbae1f8f139ed092d73103b3d45da664374",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/hbier0c8afk0bjhmoaer.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/hbier0c8afk0bjhmoaer.jpg"
+    },
+    {
+      "_id": "6891bf9bf6766a56a03f5b81",
+      "filename": "2020-2021__Winter__CAT-1__A1__Vellore__a03f5b81.pdf",
+      "local_path": "papers/MAT3003__Complex_Variables_And_Partial_Differential_Equations/2020-2021__Winter__CAT-1__A1__Vellore__a03f5b81.pdf",
+      "subject_raw": "Complex Variables And Partial Differential Equations [MAT3003]",
+      "year": "2020-2021",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 131034,
+      "sha256": "60555b313ca4678989e281a345e6d4f4fa1611690058fc4771679deab82980a2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/wfwz6dountofnmahdz4l.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/wfwz6dountofnmahdz4l.jpg"
+    },
+    {
+      "_id": "6abfdf5e1c580e4446b363bb",
+      "filename": "2026-2027__Fall__CAT-2__E2__Vellore__46b363bb.pdf",
+      "local_path": "papers/MAT3003__Complex_Variables_And_Partial_Differential_Equations/2026-2027__Fall__CAT-2__E2__Vellore__46b363bb.pdf",
+      "subject_raw": "Complex Variables And Partial Differential Equations [MAT3003]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 232672,
+      "sha256": "14b10e5a9d966b3f3e81f102ab6a07e47566034abfb4cd33f3bf608054cb9946",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790959454710-8i5l1tk9zpd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790959454710-8i5l1tk9zpd.jpg"
+    }
+  ]
+}

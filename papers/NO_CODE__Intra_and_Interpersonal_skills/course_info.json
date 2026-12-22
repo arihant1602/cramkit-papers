@@ -1,0 +1,85 @@
+{
+  "course_code": null,
+  "course_title": "Intra and Interpersonal skills []",
+  "course_folder": "NO_CODE__Intra_and_Interpersonal_skills",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1499053,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Intra and Interpersonal skills []"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "F2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69ba42175dfa809ddf18bf72",
+      "filename": "2025-2026__Winter__CAT-1__F2__Vellore__df18bf72.pdf",
+      "local_path": "papers/NO_CODE__Intra_and_Interpersonal_skills/2025-2026__Winter__CAT-1__F2__Vellore__df18bf72.pdf",
+      "subject_raw": "Intra and Interpersonal skills []",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 445630,
+      "sha256": "73797484f0945ec2d307d94f781d94fd9191e33e7b02339afe291952d88e86fb",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773555070000-j087b4htu.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773555070000-j087b4htu.jpg"
+    },
+    {
+      "_id": "69ceac12888958e38ff08f98",
+      "filename": "2025-2026__Winter__CAT-2__F2__Vellore__8ff08f98.pdf",
+      "local_path": "papers/NO_CODE__Intra_and_Interpersonal_skills/2025-2026__Winter__CAT-2__F2__Vellore__8ff08f98.pdf",
+      "subject_raw": "Intra and Interpersonal skills []",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 427751,
+      "sha256": "ce5c15231fffc1fe2dd6366206f660a3cf884fd51ab4865ea06214d5a42462c0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774362784441-vb7behskxv7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774362784441-vb7behskxv7.jpg"
+    },
+    {
+      "_id": "6a340abb01dfe44667df8b74",
+      "filename": "2025-2026__Winter__FAT__F2__Vellore__67df8b74.pdf",
+      "local_path": "papers/NO_CODE__Intra_and_Interpersonal_skills/2025-2026__Winter__FAT__F2__Vellore__67df8b74.pdf",
+      "subject_raw": "Intra and Interpersonal skills []",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 625672,
+      "sha256": "6446b9cb972030d6f12fc3081b8b75f33afddb9304efd49afb6d305fc6abd6e7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778823905985-fxchyh79jf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778823905985-fxchyh79jf.jpg"
+    }
+  ]
+}

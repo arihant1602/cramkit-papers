@@ -1,0 +1,47 @@
+{
+  "course_code": "TBIT106L",
+  "course_title": "Biochemistry",
+  "course_folder": "TBIT106L__Biochemistry",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 200782,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Biochemistry [TBIT106L]"
+  ],
+  "years": {
+    "2023-2024": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "68a36a37f1bbfd887c99d455",
+      "filename": "2023-2024__Fall__FAT__C1__Vellore__7c99d455.pdf",
+      "local_path": "papers/TBIT106L__Biochemistry/2023-2024__Fall__FAT__C1__Vellore__7c99d455.pdf",
+      "subject_raw": "Biochemistry [TBIT106L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 200782,
+      "sha256": "e82aac047125cdb01c2fbecb7b6c8ab831195dccfc7b2180d4536ada6dee7761",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/tz9vualtxmw8siiga0sj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/tz9vualtxmw8siiga0sj.jpg"
+    }
+  ]
+}

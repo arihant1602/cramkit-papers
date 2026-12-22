@@ -1,0 +1,47 @@
+{
+  "course_code": null,
+  "course_title": "Theory of Computation",
+  "course_folder": "NO_CODE__Theory_of_Computation",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 162318,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Theory of Computation"
+  ],
+  "years": {
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "B2": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "6a79d3b193b656aed57d41ef",
+      "filename": "2026-2027__Fall__CAT-1__B2__Vellore__d57d41ef.pdf",
+      "local_path": "papers/NO_CODE__Theory_of_Computation/2026-2027__Fall__CAT-1__B2__Vellore__d57d41ef.pdf",
+      "subject_raw": "Theory of Computation",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 162318,
+      "sha256": "378c60de4bd8b2296e61810fedf6c99c0f039c3d2426c2d2e7b06a4d9c7dd2ae",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786368945232-jgv7ccuwywl.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786368945232-jgv7ccuwywl.jpg"
+    }
+  ]
+}

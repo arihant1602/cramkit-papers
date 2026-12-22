@@ -1,0 +1,85 @@
+{
+  "course_code": "ISWE206L",
+  "course_title": "Web Technologies",
+  "course_folder": "ISWE206L__Web_Technologies",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 7027300,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Web Technologies [ISWE206L]"
+  ],
+  "years": {
+    "2024-2025": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891d054f6766a56a03f5e25",
+      "filename": "2024-2025__Fall__CAT-1__B1__Vellore__a03f5e25.pdf",
+      "local_path": "papers/ISWE206L__Web_Technologies/2024-2025__Fall__CAT-1__B1__Vellore__a03f5e25.pdf",
+      "subject_raw": "Web Technologies [ISWE206L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1779976,
+      "sha256": "3bc62c9f4c27fbb8e68f2d245c8ee4a0d4d3a24bf48751be48bc2088b17821b7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/vh31exkxtmrs7j3fjclg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/vh31exkxtmrs7j3fjclg.jpg"
+    },
+    {
+      "_id": "6891ce78f6766a56a03f5dde",
+      "filename": "2024-2025__Fall__CAT-2__B1__Vellore__a03f5dde.pdf",
+      "local_path": "papers/ISWE206L__Web_Technologies/2024-2025__Fall__CAT-2__B1__Vellore__a03f5dde.pdf",
+      "subject_raw": "Web Technologies [ISWE206L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1768168,
+      "sha256": "9af1396df48e6b56f5d764a1940504d70ff6d9757804562c4e73873f6ab413f4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/n3vbzjvnjpubyeableys.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/n3vbzjvnjpubyeableys.jpg"
+    },
+    {
+      "_id": "6891cc9ff6766a56a03f5d93",
+      "filename": "2024-2025__Fall__FAT__B1__Vellore__a03f5d93.pdf",
+      "local_path": "papers/ISWE206L__Web_Technologies/2024-2025__Fall__FAT__B1__Vellore__a03f5d93.pdf",
+      "subject_raw": "Web Technologies [ISWE206L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3479156,
+      "sha256": "e2bf66ccf44f43fec81ff7985f7b731921b0e361009b875da0f3f9c50aec3eec",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/uqzrhk9brx7xghbbrbpq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/uqzrhk9brx7xghbbrbpq.jpg"
+    }
+  ]
+}

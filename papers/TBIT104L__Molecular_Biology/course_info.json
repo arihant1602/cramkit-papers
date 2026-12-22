@@ -1,0 +1,47 @@
+{
+  "course_code": "TBIT104L",
+  "course_title": "Molecular Biology",
+  "course_folder": "TBIT104L__Molecular_Biology",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 213634,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Molecular Biology [TBIT104L]"
+  ],
+  "years": {
+    "2024-2025": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "68a36afef1bbfd887c99d475",
+      "filename": "2024-2025__Fall__FAT__A1__Vellore__7c99d475.pdf",
+      "local_path": "papers/TBIT104L__Molecular_Biology/2024-2025__Fall__FAT__A1__Vellore__7c99d475.pdf",
+      "subject_raw": "Molecular Biology [TBIT104L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 213634,
+      "sha256": "904a9a8fabfba38c178ff44b4d199131f92e8da0e1a92d9e759c3be36cbcab8e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ecj3sdnwc3glupxqv0es.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ecj3sdnwc3glupxqv0es.jpg"
+    }
+  ]
+}

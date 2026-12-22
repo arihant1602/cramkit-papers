@@ -1,0 +1,47 @@
+{
+  "course_code": "MDI4001",
+  "course_title": "Machine Learning for Data Science",
+  "course_folder": "MDI4001__Machine_Learning_for_Data_Science",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 1275217,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Machine Learning for Data Science [MDI4001]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "E1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "699bda518f21813ebec10389",
+      "filename": "2025-2026__Winter__CAT-1__E1__Vellore__bec10389.pdf",
+      "local_path": "papers/MDI4001__Machine_Learning_for_Data_Science/2025-2026__Winter__CAT-1__E1__Vellore__bec10389.pdf",
+      "subject_raw": "Machine Learning for Data Science [MDI4001]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1275217,
+      "sha256": "5d31cb56cc7bfb40a488d045cd44c0b475311b4868073062762ab9901ae624d3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769853434405-whmrknx39jh.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769853434405-whmrknx39jh.jpg"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "course_code": "TBIT203L",
+  "course_title": "Genetic Engineering",
+  "course_folder": "TBIT203L__Genetic_Engineering",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1006612,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Genetic Engineering [TBIT203L]"
+  ],
+  "years": {
+    "2024-2025": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "D1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891dc51f6766a56a03f6038",
+      "filename": "2024-2025__Fall__CAT-1__D1__Vellore__a03f6038.pdf",
+      "local_path": "papers/TBIT203L__Genetic_Engineering/2024-2025__Fall__CAT-1__D1__Vellore__a03f6038.pdf",
+      "subject_raw": "Genetic Engineering [TBIT203L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 223723,
+      "sha256": "7d1a24e8e51b15270b8e50ce57f026ac7154b1c996c71642deec9f1c1339a369",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/kxeoqqv2nkwtzbd3yspc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/kxeoqqv2nkwtzbd3yspc.jpg"
+    },
+    {
+      "_id": "6891dc83f6766a56a03f6042",
+      "filename": "2024-2025__Fall__CAT-2__D1__Vellore__a03f6042.pdf",
+      "local_path": "papers/TBIT203L__Genetic_Engineering/2024-2025__Fall__CAT-2__D1__Vellore__a03f6042.pdf",
+      "subject_raw": "Genetic Engineering [TBIT203L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 429425,
+      "sha256": "53e42c35cbf6313c8e7966cc373d7c4a44b691e372a9f904f501318c2dec5a6f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/nugwdhlmozcdcshqzjhz.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/nugwdhlmozcdcshqzjhz.jpg"
+    },
+    {
+      "_id": "6891dc22f6766a56a03f6030",
+      "filename": "2024-2025__Fall__FAT__D1__Vellore__a03f6030.pdf",
+      "local_path": "papers/TBIT203L__Genetic_Engineering/2024-2025__Fall__FAT__D1__Vellore__a03f6030.pdf",
+      "subject_raw": "Genetic Engineering [TBIT203L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 353464,
+      "sha256": "94020708c2776b7391f0d1ab8bf9becf88c0b20e0e4fe154a1ccce92cdee6fd0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ddk4hae25ays6mywtlk6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ddk4hae25ays6mywtlk6.jpg"
+    }
+  ]
+}

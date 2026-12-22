@@ -1,0 +1,145 @@
+{
+  "course_code": "MAT2001",
+  "course_title": "Statistics For Engineers",
+  "course_folder": "MAT2001__Statistics_For_Engineers",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 3059587,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Statistics For Engineers [MAT2001]"
+  ],
+  "years": {
+    "2019-2020": 5,
+    "2023-2024": 1
+  },
+  "semesters": {
+    "Fall Semester": 3,
+    "Summer Semester": 1,
+    "Winter Semester": 2
+  },
+  "exams": {
+    "FAT": 6
+  },
+  "slots": {
+    "B1": 1,
+    "B2": 1,
+    "D1": 1,
+    "D2": 1,
+    "E1": 1,
+    "E2": 1
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "6891d62af6766a56a03f5f31",
+      "filename": "2019-2020__Winter__FAT__B1__Vellore__a03f5f31.pdf",
+      "local_path": "papers/MAT2001__Statistics_For_Engineers/2019-2020__Winter__FAT__B1__Vellore__a03f5f31.pdf",
+      "subject_raw": "Statistics For Engineers [MAT2001]",
+      "year": "2019-2020",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 235515,
+      "sha256": "848ee845524e91c8a2a4515f6d287b37dca9a6021cd3dce84431615afbf3246f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/uxqyzkkp0fxxaxvi2x6d.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/uxqyzkkp0fxxaxvi2x6d.jpg"
+    },
+    {
+      "_id": "6891d6a3f6766a56a03f5f45",
+      "filename": "2019-2020__Fall__FAT__B2__Vellore__a03f5f45.pdf",
+      "local_path": "papers/MAT2001__Statistics_For_Engineers/2019-2020__Fall__FAT__B2__Vellore__a03f5f45.pdf",
+      "subject_raw": "Statistics For Engineers [MAT2001]",
+      "year": "2019-2020",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 427496,
+      "sha256": "ec5781260631cacc78d15123cc29b0c760cc0f6986a9694a18ff5746b70702dc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/cm1kdccykzeadk5lcs7n.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/cm1kdccykzeadk5lcs7n.jpg"
+    },
+    {
+      "_id": "6891d64ff6766a56a03f5f37",
+      "filename": "2019-2020__Winter__FAT__D1__Vellore__a03f5f37.pdf",
+      "local_path": "papers/MAT2001__Statistics_For_Engineers/2019-2020__Winter__FAT__D1__Vellore__a03f5f37.pdf",
+      "subject_raw": "Statistics For Engineers [MAT2001]",
+      "year": "2019-2020",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1278723,
+      "sha256": "64ecf119b836967ad3b2c82fbd50167db5ff14017af0ce1745b0efab6935c465",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/jxtykwoibcz7ghzpus8d.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/jxtykwoibcz7ghzpus8d.jpg"
+    },
+    {
+      "_id": "6891d65af6766a56a03f5f39",
+      "filename": "2019-2020__Fall__FAT__D2__Vellore__a03f5f39.pdf",
+      "local_path": "papers/MAT2001__Statistics_For_Engineers/2019-2020__Fall__FAT__D2__Vellore__a03f5f39.pdf",
+      "subject_raw": "Statistics For Engineers [MAT2001]",
+      "year": "2019-2020",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 306023,
+      "sha256": "899d2674a9f22dd0620e2567ff8024ee3c812fddf549b10471149456adab23e5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ifgpvo8widcu9osu3ga2.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ifgpvo8widcu9osu3ga2.jpg"
+    },
+    {
+      "_id": "6891d626f6766a56a03f5f30",
+      "filename": "2019-2020__Fall__FAT__E1__Vellore__a03f5f30.pdf",
+      "local_path": "papers/MAT2001__Statistics_For_Engineers/2019-2020__Fall__FAT__E1__Vellore__a03f5f30.pdf",
+      "subject_raw": "Statistics For Engineers [MAT2001]",
+      "year": "2019-2020",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 492235,
+      "sha256": "56a2d03441d62d8fd9256b3fdee6dda796eb233cbff47f43124cc72409c0b04c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/onrt7m8c15uqekgiyogu.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/onrt7m8c15uqekgiyogu.jpg"
+    },
+    {
+      "_id": "6891d6a8f6766a56a03f5f46",
+      "filename": "2023-2024__Summer__FAT__E2__Vellore__a03f5f46.pdf",
+      "local_path": "papers/MAT2001__Statistics_For_Engineers/2023-2024__Summer__FAT__E2__Vellore__a03f5f46.pdf",
+      "subject_raw": "Statistics For Engineers [MAT2001]",
+      "year": "2023-2024",
+      "semester": "Summer Semester",
+      "exam": "FAT",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 319595,
+      "sha256": "2bf6a4cb401f3e92c30996d2756f9514092960ae7be8b42dcbfda0667f7ae0f9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/jijwh6lwiqcxaxuyzwc6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/jijwh6lwiqcxaxuyzwc6.jpg"
+    }
+  ]
+}

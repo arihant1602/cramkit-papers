@@ -1,0 +1,104 @@
+{
+  "course_code": "TBIT301L",
+  "course_title": "Analytical Techniques",
+  "course_folder": "TBIT301L__Analytical_Techniques",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 1488960,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Analytical Techniques [TBIT301L]"
+  ],
+  "years": {
+    "2024-2025": 1,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 4
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "68a362651c9a4641a3bbae6a",
+      "filename": "2024-2025__Fall__CAT-1__A1__Vellore__a3bbae6a.pdf",
+      "local_path": "papers/TBIT301L__Analytical_Techniques/2024-2025__Fall__CAT-1__A1__Vellore__a3bbae6a.pdf",
+      "subject_raw": "Analytical Techniques [TBIT301L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 88354,
+      "sha256": "ebd2695c3c6f11282895a44bd6ce7936304f3e4614122b910587ecc0b75da8d3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/vtuaomjban1jly7xog81.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/vtuaomjban1jly7xog81.jpg"
+    },
+    {
+      "_id": "68a37bf4c490ccf62dda6fea",
+      "filename": "2025-2026__Fall__CAT-1__A1__Vellore__2dda6fea.pdf",
+      "local_path": "papers/TBIT301L__Analytical_Techniques/2025-2026__Fall__CAT-1__A1__Vellore__2dda6fea.pdf",
+      "subject_raw": "Analytical Techniques [TBIT301L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 279498,
+      "sha256": "67f543ce729c3bfc38ef7d0b0b2cb27f1f352907724af1765bedfc7eeaf9c9a0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/m6dzylgtpbk2yh6yvkzs.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/m6dzylgtpbk2yh6yvkzs.jpg"
+    },
+    {
+      "_id": "68e25ee3c08dda8083102f07",
+      "filename": "2025-2026__Fall__CAT-2__A1__Vellore__83102f07.pdf",
+      "local_path": "papers/TBIT301L__Analytical_Techniques/2025-2026__Fall__CAT-2__A1__Vellore__83102f07.pdf",
+      "subject_raw": "Analytical Techniques [TBIT301L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 476093,
+      "sha256": "fa37a0a1bc4d89ff38703419067642c63cd33665d30f0acbab1e665c86df78ed",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759665437681-p4ydek5lafj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759665437681-p4ydek5lafj.jpg"
+    },
+    {
+      "_id": "691b03e480241472d75597d7",
+      "filename": "2025-2026__Fall__FAT__A1__Vellore__d75597d7.pdf",
+      "local_path": "papers/TBIT301L__Analytical_Techniques/2025-2026__Fall__FAT__A1__Vellore__d75597d7.pdf",
+      "subject_raw": "Analytical Techniques [TBIT301L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 645015,
+      "sha256": "8eddf4f1da09e1a474f5a43b0a8b8f8a257c90d7eeeba7b5332cae1aa26e9c06",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763370186233-alanom8mcp6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763370186233-alanom8mcp6.jpg"
+    }
+  ]
+}

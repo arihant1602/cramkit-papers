@@ -1,0 +1,85 @@
+{
+  "course_code": "TBIT302L",
+  "course_title": "Bioprocess Engineering",
+  "course_folder": "TBIT302L__Bioprocess_Engineering",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1533945,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Bioprocess Engineering [TBIT302L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68e10a37bdce50df69bb9ab8",
+      "filename": "2025-2026__Fall__CAT-1__C1__Vellore__69bb9ab8.pdf",
+      "local_path": "papers/TBIT302L__Bioprocess_Engineering/2025-2026__Fall__CAT-1__C1__Vellore__69bb9ab8.pdf",
+      "subject_raw": "Bioprocess Engineering [TBIT302L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 262224,
+      "sha256": "b2ce92a00b096a8960e6e99aa6eb28c9ccb127cbeafb303f1e9d663e2a53008b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/owobhekot1jajhqvp6ss.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/owobhekot1jajhqvp6ss.jpg"
+    },
+    {
+      "_id": "68e55aee8ecd243cf83c9b2a",
+      "filename": "2025-2026__Fall__CAT-2__C1__Vellore__f83c9b2a.pdf",
+      "local_path": "papers/TBIT302L__Bioprocess_Engineering/2025-2026__Fall__CAT-2__C1__Vellore__f83c9b2a.pdf",
+      "subject_raw": "Bioprocess Engineering [TBIT302L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 552455,
+      "sha256": "8f643872e736c31b48502bec00f979ec366f8fe4981877b6cc588a2e76c929c6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759860483048-e0w682189d9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759860483048-e0w682189d9.jpg"
+    },
+    {
+      "_id": "6922deb5b14cc2affc6d3486",
+      "filename": "2025-2026__Fall__FAT__C1__Vellore__fc6d3486.pdf",
+      "local_path": "papers/TBIT302L__Bioprocess_Engineering/2025-2026__Fall__FAT__C1__Vellore__fc6d3486.pdf",
+      "subject_raw": "Bioprocess Engineering [TBIT302L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 719266,
+      "sha256": "bbd50db61aebf897210c78620cd3aef1b74bdd9b0b39c37c6810164b5ccb7b77",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763805632184-ncr9z03omg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763805632184-ncr9z03omg.jpg"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "course_code": "SWE2032",
+  "course_title": "Knowledge Engineering",
+  "course_folder": "SWE2032__Knowledge_Engineering",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2826448,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Knowledge Engineering [SWE2032]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69f2367bf3de82a87f445cc2",
+      "filename": "2025-2026__Winter__CAT-1__B1__Vellore__7f445cc2.pdf",
+      "local_path": "papers/SWE2032__Knowledge_Engineering/2025-2026__Winter__CAT-1__B1__Vellore__7f445cc2.pdf",
+      "subject_raw": "Knowledge Engineering [SWE2032]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 848987,
+      "sha256": "1e7c574e3b6ca74a5dcd58296c13b9531689f7380cfaf931c328ef7bed4fdbab",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777375538015-wfhtrfiil4.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777375538015-wfhtrfiil4.jpg"
+    },
+    {
+      "_id": "69f19109fbbf0828affef70a",
+      "filename": "2025-2026__Winter__CAT-2__B1__Vellore__affef70a.pdf",
+      "local_path": "papers/SWE2032__Knowledge_Engineering/2025-2026__Winter__CAT-2__B1__Vellore__affef70a.pdf",
+      "subject_raw": "Knowledge Engineering [SWE2032]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1590302,
+      "sha256": "c9becaf9dafa1ee3abc60489a81d100e208cf0c94c2fe10f07e5a1eaef3d2d16",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777375480927-sv8xofe7alh.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777375480927-sv8xofe7alh.jpg"
+    },
+    {
+      "_id": "69f190eafbbf0828affef6c7",
+      "filename": "2025-2026__Winter__FAT__B1__Vellore__affef6c7.pdf",
+      "local_path": "papers/SWE2032__Knowledge_Engineering/2025-2026__Winter__FAT__B1__Vellore__affef6c7.pdf",
+      "subject_raw": "Knowledge Engineering [SWE2032]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 387159,
+      "sha256": "dfe9c43107e0e9b87a3ba4194ce942d3e1bcbbfc83092e717718095220e52f19",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777375381795-fk53p4xj5b9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777375381795-fk53p4xj5b9.jpg"
+    }
+  ]
+}

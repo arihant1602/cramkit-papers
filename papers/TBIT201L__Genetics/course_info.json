@@ -1,0 +1,106 @@
+{
+  "course_code": "TBIT201L",
+  "course_title": "Genetics",
+  "course_folder": "TBIT201L__Genetics",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 1210788,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Genetics [TBIT201L]"
+  ],
+  "years": {
+    "2023-2024": 1,
+    "2024-2025": 2,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 3,
+    "BI": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6891dbe9f6766a56a03f6026",
+      "filename": "2023-2024__Fall__CAT-1__B1__Vellore__a03f6026.pdf",
+      "local_path": "papers/TBIT201L__Genetics/2023-2024__Fall__CAT-1__B1__Vellore__a03f6026.pdf",
+      "subject_raw": "Genetics [TBIT201L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 169050,
+      "sha256": "aeea1c220f7217fbd76e202941b6fca73533e427346db0d1690cc8a8236a1293",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ijp2waj2b7n91vuogm7k.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ijp2waj2b7n91vuogm7k.jpg"
+    },
+    {
+      "_id": "6891dc4df6766a56a03f6037",
+      "filename": "2024-2025__Fall__CAT-2__B1__Vellore__a03f6037.pdf",
+      "local_path": "papers/TBIT201L__Genetics/2024-2025__Fall__CAT-2__B1__Vellore__a03f6037.pdf",
+      "subject_raw": "Genetics [TBIT201L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 427529,
+      "sha256": "5b8e02437386f0a6da8697cc588b79989d40407cd6c5c9e37d9d112336de3144",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/s9ndzcxfkfgricdcttth.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/s9ndzcxfkfgricdcttth.jpg"
+    },
+    {
+      "_id": "6891dc56f6766a56a03f6039",
+      "filename": "2024-2025__Fall__FAT__B1__Vellore__a03f6039.pdf",
+      "local_path": "papers/TBIT201L__Genetics/2024-2025__Fall__FAT__B1__Vellore__a03f6039.pdf",
+      "subject_raw": "Genetics [TBIT201L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 503073,
+      "sha256": "cd38f01cb45508aab9c5b749707eaa81f1aaf758f000b4214e775c2b77e2f485",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/g0pwet3axnusipnjcjg8.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/g0pwet3axnusipnjcjg8.jpg"
+    },
+    {
+      "_id": "68a464fea29605176d231b3d",
+      "filename": "2025-2026__Fall__CAT-1__BI__Vellore__6d231b3d.pdf",
+      "local_path": "papers/TBIT201L__Genetics/2025-2026__Fall__CAT-1__BI__Vellore__6d231b3d.pdf",
+      "subject_raw": "Genetics [TBIT201L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "BI",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 111136,
+      "sha256": "dd57e51da47fcf0fad801e8872fdf8983f1b5a073e12f6ab888148c45c73bcba",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/nxbcy7sikk4qvewnlzil.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/nxbcy7sikk4qvewnlzil.jpg"
+    }
+  ]
+}

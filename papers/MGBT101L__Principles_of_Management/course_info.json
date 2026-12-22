@@ -1,0 +1,66 @@
+{
+  "course_code": "MGBT101L",
+  "course_title": "Principles of Management",
+  "course_folder": "MGBT101L__Principles_of_Management",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 4683826,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Principles of Management [MGBT101L]"
+  ],
+  "years": {
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1
+  },
+  "slots": {
+    "G2": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "699f8129f6484ee875f31f74",
+      "filename": "2025-2026__Winter__CAT-1__G2__Vellore__75f31f74.pdf",
+      "local_path": "papers/MGBT101L__Principles_of_Management/2025-2026__Winter__CAT-1__G2__Vellore__75f31f74.pdf",
+      "subject_raw": "Principles of Management [MGBT101L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3681420,
+      "sha256": "509f7adf0a33ee1ed56a0ee301d9fb834dd6b99e963a7223fae465050ab03738",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1770486470101-awst6owx9ok.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1770486470101-awst6owx9ok.jpg"
+    },
+    {
+      "_id": "69cea9f5888958e38ff08eeb",
+      "filename": "2025-2026__Winter__CAT-2__G2__Vellore__8ff08eeb.pdf",
+      "local_path": "papers/MGBT101L__Principles_of_Management/2025-2026__Winter__CAT-2__G2__Vellore__8ff08eeb.pdf",
+      "subject_raw": "Principles of Management [MGBT101L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1002406,
+      "sha256": "27f5ac0edd76f8e846a548e7c3f0ccf0182ab2b99c335a630ba7a3c8823ef97b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774245672152-w0a58o7oayd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774245672152-w0a58o7oayd.jpg"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "course_code": "TBIT204L",
+  "course_title": "Food Nutrition And Health",
+  "course_folder": "TBIT204L__Food_Nutrition_And_Health",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 976640,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Food Nutrition And Health [TBIT204L]"
+  ],
+  "years": {
+    "2024-2025": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "E1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891dc8df6766a56a03f6044",
+      "filename": "2024-2025__Fall__CAT-1__E1__Vellore__a03f6044.pdf",
+      "local_path": "papers/TBIT204L__Food_Nutrition_And_Health/2024-2025__Fall__CAT-1__E1__Vellore__a03f6044.pdf",
+      "subject_raw": "Food Nutrition And Health [TBIT204L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 256467,
+      "sha256": "60104f0959a76ae28554f51d7290967808f05fa32ed4020d7631d7f149a5b9fa",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/dmpsaov1z4kafsmc5awj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/dmpsaov1z4kafsmc5awj.jpg"
+    },
+    {
+      "_id": "6891dc5af6766a56a03f603a",
+      "filename": "2024-2025__Fall__CAT-2__E1__Vellore__a03f603a.pdf",
+      "local_path": "papers/TBIT204L__Food_Nutrition_And_Health/2024-2025__Fall__CAT-2__E1__Vellore__a03f603a.pdf",
+      "subject_raw": "Food Nutrition And Health [TBIT204L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 391918,
+      "sha256": "2284b8e582c948128093a83546946f7ed0b16bd665480b2495a8571e43286803",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/wqsgtw6x1iqycxnkhcrz.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/wqsgtw6x1iqycxnkhcrz.jpg"
+    },
+    {
+      "_id": "6891dc9ef6766a56a03f6047",
+      "filename": "2024-2025__Fall__FAT__E1__Vellore__a03f6047.pdf",
+      "local_path": "papers/TBIT204L__Food_Nutrition_And_Health/2024-2025__Fall__FAT__E1__Vellore__a03f6047.pdf",
+      "subject_raw": "Food Nutrition And Health [TBIT204L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 328255,
+      "sha256": "0a15bc2146df128f7d647072e0bd3c76462b5e2adca214bb4c52702fbb6bb933",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/idoxrswwylnizduqabfu.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/idoxrswwylnizduqabfu.jpg"
+    }
+  ]
+}

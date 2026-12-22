@@ -1,0 +1,47 @@
+{
+  "course_code": "TBIT103L",
+  "course_title": "Cell Biology",
+  "course_folder": "TBIT103L__Cell_Biology",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 274413,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Cell Biology [TBIT103L]"
+  ],
+  "years": {
+    "2023-2024": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "68a36a91cb3d4f1ca6a977e6",
+      "filename": "2023-2024__Fall__FAT__B1__Vellore__a6a977e6.pdf",
+      "local_path": "papers/TBIT103L__Cell_Biology/2023-2024__Fall__FAT__B1__Vellore__a6a977e6.pdf",
+      "subject_raw": "Cell Biology [TBIT103L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 274413,
+      "sha256": "69b25e74d18c2a0fbb998e9c839bdeea07c1a79f1c8952ab21f134655ecee382",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/tbjkr7ljdap29rjn8zan.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/tbjkr7ljdap29rjn8zan.jpg"
+    }
+  ]
+}

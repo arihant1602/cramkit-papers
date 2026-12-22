@@ -1,0 +1,86 @@
+{
+  "course_code": "TBIT213L",
+  "course_title": "FOOD BIOTECHNOLOGY",
+  "course_folder": "TBIT213L__FOOD_BIOTECHNOLOGY",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1453326,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "FOOD BIOTECHNOLOGY [TBIT213L]",
+    "Food Biotechnology [TBIT213L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "G2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69ceac41888958e38ff08fa2",
+      "filename": "2025-2026__Winter__CAT-2__G2__Vellore__8ff08fa2.pdf",
+      "local_path": "papers/TBIT213L__FOOD_BIOTECHNOLOGY/2025-2026__Winter__CAT-2__G2__Vellore__8ff08fa2.pdf",
+      "subject_raw": "FOOD BIOTECHNOLOGY [TBIT213L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 478794,
+      "sha256": "d147f0c4526f45e03bce290e4bde4f2283b9fc6895d1bd5cd1e6eee1eb479e37",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774362791821-0inut8buryli.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774362791821-0inut8buryli.jpg"
+    },
+    {
+      "_id": "6a340ab701dfe44667df8b43",
+      "filename": "2025-2026__Winter__FAT__G2__Vellore__67df8b43.pdf",
+      "local_path": "papers/TBIT213L__FOOD_BIOTECHNOLOGY/2025-2026__Winter__FAT__G2__Vellore__67df8b43.pdf",
+      "subject_raw": "FOOD BIOTECHNOLOGY [TBIT213L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 558244,
+      "sha256": "f1a435ebdae394f5871b119c220c3440b945b9ac29156f5c515e85e7436c26eb",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778823893420-tctje0iv9n9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778823893420-tctje0iv9n9.jpg"
+    },
+    {
+      "_id": "69ba42465dfa809ddf18bf7a",
+      "filename": "2025-2026__Winter__CAT-1__G2__Vellore__df18bf7a.pdf",
+      "local_path": "papers/TBIT213L__FOOD_BIOTECHNOLOGY/2025-2026__Winter__CAT-1__G2__Vellore__df18bf7a.pdf",
+      "subject_raw": "Food Biotechnology [TBIT213L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 416288,
+      "sha256": "0a464cc0df589c9e8ef0b0eedbe376575de09c39a951789636e35fd354a0b076",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773555079577-7i5snmzkipo.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773555079577-7i5snmzkipo.jpg"
+    }
+  ]
+}

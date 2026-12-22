@@ -1,0 +1,85 @@
+{
+  "course_code": "MGT3016",
+  "course_title": "Services Science and Service Operational Mgt",
+  "course_folder": "MGT3016__Services_Science_and_Service_Operational_Mgt",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 4335433,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Services Science and Service Operational Mgt [MGT3016]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "E2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "699d8936d9c2642e1160cfe9",
+      "filename": "2025-2026__Winter__CAT-1__E2__Vellore__1160cfe9.pdf",
+      "local_path": "papers/MGT3016__Services_Science_and_Service_Operational_Mgt/2025-2026__Winter__CAT-1__E2__Vellore__1160cfe9.pdf",
+      "subject_raw": "Services Science and Service Operational Mgt [MGT3016]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1112353,
+      "sha256": "943f939b517c84c83a77668a164b789b8c9e6b2d7b972ff5e36b81541f4b66e9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1770572628803-09czpye8r0ls.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1770572628803-09czpye8r0ls.jpg"
+    },
+    {
+      "_id": "69cbca455f3f79865d514a0d",
+      "filename": "2025-2026__Winter__CAT-2__E2__Vellore__5d514a0d.pdf",
+      "local_path": "papers/MGT3016__Services_Science_and_Service_Operational_Mgt/2025-2026__Winter__CAT-2__E2__Vellore__5d514a0d.pdf",
+      "subject_raw": "Services Science and Service Operational Mgt [MGT3016]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1559580,
+      "sha256": "ace4839f3a3ce89f41881ce64f23d47b15f14bdbe6ac9dedfba98e4dfb3f73ae",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773986696062-y136ws8nq4d.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773986696062-y136ws8nq4d.jpg"
+    },
+    {
+      "_id": "69fb210d0a6472ffbf931d77",
+      "filename": "2025-2026__Winter__FAT__E2__Vellore__bf931d77.pdf",
+      "local_path": "papers/MGT3016__Services_Science_and_Service_Operational_Mgt/2025-2026__Winter__FAT__E2__Vellore__bf931d77.pdf",
+      "subject_raw": "Services Science and Service Operational Mgt [MGT3016]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1663500,
+      "sha256": "1a76d912cb0aec89e9a985f392ee60e9f7a5b621e84b0689520c076dec599959",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777964547782-xnfrclxzwoa.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777964547782-xnfrclxzwoa.jpg"
+    }
+  ]
+}

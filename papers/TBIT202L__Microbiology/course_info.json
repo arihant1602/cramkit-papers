@@ -1,0 +1,105 @@
+{
+  "course_code": "TBIT202L",
+  "course_title": "Microbiology",
+  "course_folder": "TBIT202L__Microbiology",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 3033349,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Microbiology [TBIT202L]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 3,
+    "C2": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6891dc69f6766a56a03f603d",
+      "filename": "2024-2025__Fall__CAT-1__C1__Vellore__a03f603d.pdf",
+      "local_path": "papers/TBIT202L__Microbiology/2024-2025__Fall__CAT-1__C1__Vellore__a03f603d.pdf",
+      "subject_raw": "Microbiology [TBIT202L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 210916,
+      "sha256": "461b7f39ad8e6d777e9a0c90e3ba7eab218618c61502dc8230d270376596b169",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/qmcqu7xatrxhaglprjar.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/qmcqu7xatrxhaglprjar.jpg"
+    },
+    {
+      "_id": "6891dc65f6766a56a03f603c",
+      "filename": "2024-2025__Fall__CAT-2__C1__Vellore__a03f603c.pdf",
+      "local_path": "papers/TBIT202L__Microbiology/2024-2025__Fall__CAT-2__C1__Vellore__a03f603c.pdf",
+      "subject_raw": "Microbiology [TBIT202L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 410824,
+      "sha256": "df53b8ca9363e3c5f51adae2d29a3078166fdf03552fc7e545ea94352d3096ce",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/u17fiojupodmtcobknu2.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/u17fiojupodmtcobknu2.jpg"
+    },
+    {
+      "_id": "6891dc31f6766a56a03f6032",
+      "filename": "2024-2025__Fall__FAT__C1__Vellore__a03f6032.pdf",
+      "local_path": "papers/TBIT202L__Microbiology/2024-2025__Fall__FAT__C1__Vellore__a03f6032.pdf",
+      "subject_raw": "Microbiology [TBIT202L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 347452,
+      "sha256": "382bb89cdf6d689016e00306740d3673a851af601a2c07a4194306da99a2d38f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/usqtz01vnohqqsayezav.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/usqtz01vnohqqsayezav.jpg"
+    },
+    {
+      "_id": "68a4542f78c34901aef77533",
+      "filename": "2025-2026__Fall__CAT-1__C2__Vellore__aef77533.pdf",
+      "local_path": "papers/TBIT202L__Microbiology/2025-2026__Fall__CAT-1__C2__Vellore__aef77533.pdf",
+      "subject_raw": "Microbiology [TBIT202L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2064157,
+      "sha256": "1c9a11664493afc3112c0a65a32ed6eb97c1fd9253336390decb910ed03720a0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/nr7r8zbrqshefh7a5nkz.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/nr7r8zbrqshefh7a5nkz.jpg"
+    }
+  ]
+}

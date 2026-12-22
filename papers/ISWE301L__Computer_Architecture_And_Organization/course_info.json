@@ -1,0 +1,85 @@
+{
+  "course_code": "ISWE301L",
+  "course_title": "Computer Architecture And Organization",
+  "course_folder": "ISWE301L__Computer_Architecture_And_Organization",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 4974242,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Computer Architecture And Organization [ISWE301L]"
+  ],
+  "years": {
+    "2024-2025": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "D1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891d086f6766a56a03f5e2c",
+      "filename": "2024-2025__Fall__CAT-1__D1__Vellore__a03f5e2c.pdf",
+      "local_path": "papers/ISWE301L__Computer_Architecture_And_Organization/2024-2025__Fall__CAT-1__D1__Vellore__a03f5e2c.pdf",
+      "subject_raw": "Computer Architecture And Organization [ISWE301L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1455812,
+      "sha256": "b85c869c905956f6f569f292b70edc7db7cb2b428d93f6cc616d225b1b2a2fd4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776793541718-g77icq5dhg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776793541718-g77icq5dhg.jpg"
+    },
+    {
+      "_id": "6891c78af6766a56a03f5cc9",
+      "filename": "2024-2025__Fall__CAT-2__D1__Vellore__a03f5cc9.pdf",
+      "local_path": "papers/ISWE301L__Computer_Architecture_And_Organization/2024-2025__Fall__CAT-2__D1__Vellore__a03f5cc9.pdf",
+      "subject_raw": "Computer Architecture And Organization [ISWE301L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 911996,
+      "sha256": "cd26eca05bfa25bc01bdb5979f558275ff3c5a952e4b98fb0dcbcd62a0ff57e2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/lpue5hsdimfha1aa5jef.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/lpue5hsdimfha1aa5jef.jpg"
+    },
+    {
+      "_id": "6891ca5cf6766a56a03f5d31",
+      "filename": "2024-2025__Fall__FAT__D1__Vellore_AK__a03f5d31.pdf",
+      "local_path": "papers/ISWE301L__Computer_Architecture_And_Organization/2024-2025__Fall__FAT__D1__Vellore_AK__a03f5d31.pdf",
+      "subject_raw": "Computer Architecture And Organization [ISWE301L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 2606434,
+      "sha256": "87634d6603ba22876531152c0bdafab868ed00d0f3ab33513b21102ce4c02aaf",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ybsvueig0qj7gzvog7wd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ybsvueig0qj7gzvog7wd.jpg"
+    }
+  ]
+}
