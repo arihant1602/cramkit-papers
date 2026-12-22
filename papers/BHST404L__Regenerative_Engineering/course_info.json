@@ -1,0 +1,85 @@
+{
+  "course_code": "BHST404L",
+  "course_title": "Regenerative Engineering",
+  "course_folder": "BHST404L__Regenerative_Engineering",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2049705,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Regenerative Engineering [BHST404L]"
+  ],
+  "years": {
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "B2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6a7c5f30969f9b3206325ce6",
+      "filename": "2026-2027__Fall__CAT-1__B2__Vellore__06325ce6.pdf",
+      "local_path": "papers/BHST404L__Regenerative_Engineering/2026-2027__Fall__CAT-1__B2__Vellore__06325ce6.pdf",
+      "subject_raw": "Regenerative Engineering [BHST404L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 445808,
+      "sha256": "71c700fd437b3162c802f46377f4e6bb3f969d326bd7e927e1056af6420c0a82",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786355740374-7oosytjwtwo.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786355740374-7oosytjwtwo.jpg"
+    },
+    {
+      "_id": "6abb58947185153fa1df3917",
+      "filename": "2026-2027__Fall__CAT-2__B2__Vellore__a1df3917.pdf",
+      "local_path": "papers/BHST404L__Regenerative_Engineering/2026-2027__Fall__CAT-2__B2__Vellore__a1df3917.pdf",
+      "subject_raw": "Regenerative Engineering [BHST404L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 925833,
+      "sha256": "0e76787b7a49217fdddf7d63a63df749f0f16abe9155349d28ef8c9e24962add",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790578976698-scgzyif0djr.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790578976698-scgzyif0djr.jpg"
+    },
+    {
+      "_id": "6af9d8a8749982a98d07fb54",
+      "filename": "2026-2027__Fall__FAT__B2__Vellore__8d07fb54.pdf",
+      "local_path": "papers/BHST404L__Regenerative_Engineering/2026-2027__Fall__FAT__B2__Vellore__8d07fb54.pdf",
+      "subject_raw": "Regenerative Engineering [BHST404L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 678064,
+      "sha256": "f1c19376acee2546cc75fa8a0afe1e3f09b02208fa13c76ef14223bd13f02c90",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794724727299-xsfu0l831bb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794724727299-xsfu0l831bb.jpg"
+    }
+  ]
+}

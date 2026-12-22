@@ -1,0 +1,85 @@
+{
+  "course_code": "BHST414L",
+  "course_title": "Advanced AI and ML in Healthcare",
+  "course_folder": "BHST414L__Advanced_AI_and_ML_in_Healthcare",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2612760,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Advanced AI and ML in Healthcare [BHST414L]"
+  ],
+  "years": {
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "D2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6a7d6a5b17a5f9b942e73425",
+      "filename": "2026-2027__Fall__CAT-1__D2__Vellore__42e73425.pdf",
+      "local_path": "papers/BHST414L__Advanced_AI_and_ML_in_Healthcare/2026-2027__Fall__CAT-1__D2__Vellore__42e73425.pdf",
+      "subject_raw": "Advanced AI and ML in Healthcare [BHST414L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 750780,
+      "sha256": "892f073bb89600d4d63258a3e3a8bae8dda11faff2d8145379d6e9cbeeacebb0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786529341213-pol9g3rncc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786529341213-pol9g3rncc.jpg"
+    },
+    {
+      "_id": "6abcbd7001aeae870ae19f7d",
+      "filename": "2026-2027__Fall__CAT-2__D2__Vellore__0ae19f7d.pdf",
+      "local_path": "papers/BHST414L__Advanced_AI_and_ML_in_Healthcare/2026-2027__Fall__CAT-2__D2__Vellore__0ae19f7d.pdf",
+      "subject_raw": "Advanced AI and ML in Healthcare [BHST414L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 711668,
+      "sha256": "7ea25e3a136aafdb1845a451f3026d7c51a6775d0de11d9383d07388e9614c90",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790744177265-cmppe5tnxn7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790744177265-cmppe5tnxn7.jpg"
+    },
+    {
+      "_id": "6b0f10fe3fa05b79bd26fb24",
+      "filename": "2026-2027__Fall__FAT__D2__Vellore__bd26fb24.pdf",
+      "local_path": "papers/BHST414L__Advanced_AI_and_ML_in_Healthcare/2026-2027__Fall__FAT__D2__Vellore__bd26fb24.pdf",
+      "subject_raw": "Advanced AI and ML in Healthcare [BHST414L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1150312,
+      "sha256": "1f88f686046a94aa47d40c8e68e7c4c74d50e55c6c2cbd88eb72f5b0d496be7b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795764447911-7hr8qzo531a.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795764447911-7hr8qzo531a.jpg"
+    }
+  ]
+}

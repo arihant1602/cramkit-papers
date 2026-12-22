@@ -1,0 +1,85 @@
+{
+  "course_code": "BHST303L",
+  "course_title": "Image Processing and Data Analysis",
+  "course_folder": "BHST303L__Image_Processing_and_Data_Analysis",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 6998706,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Image Processing and Data Analysis [BHST303L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6979fca48bbe89a480e5a93a",
+      "filename": "2025-2026__Winter__CAT-1__B1__Vellore__80e5a93a.pdf",
+      "local_path": "papers/BHST303L__Image_Processing_and_Data_Analysis/2025-2026__Winter__CAT-1__B1__Vellore__80e5a93a.pdf",
+      "subject_raw": "Image Processing and Data Analysis [BHST303L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2124252,
+      "sha256": "7373d4773288ff5eaf4ca00aaf523357036b688932349b94b197531335996953",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769578151389-z4qio1c4url.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769578151389-z4qio1c4url.jpg"
+    },
+    {
+      "_id": "69c21c79dfd053dd0906652d",
+      "filename": "2025-2026__Winter__CAT-2__B1__Vellore__0906652d.pdf",
+      "local_path": "papers/BHST303L__Image_Processing_and_Data_Analysis/2025-2026__Winter__CAT-2__B1__Vellore__0906652d.pdf",
+      "subject_raw": "Image Processing and Data Analysis [BHST303L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4042217,
+      "sha256": "0199f06473b0c8a8f40aed15c2f9eceb5a381f8abacaec94c4f066cc6fdac635",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773656782008-f5obqd2haqa.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773656782008-f5obqd2haqa.jpg"
+    },
+    {
+      "_id": "69eb4970be6c5f59a39b5cd8",
+      "filename": "2025-2026__Winter__FAT__B1__Vellore__a39b5cd8.pdf",
+      "local_path": "papers/BHST303L__Image_Processing_and_Data_Analysis/2025-2026__Winter__FAT__B1__Vellore__a39b5cd8.pdf",
+      "subject_raw": "Image Processing and Data Analysis [BHST303L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 832237,
+      "sha256": "c3ef5212466f8da17ffe576be76f0d0f03e1accdf45f27fb3abb667c1050e59e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777013513563-qtpv3b1br9b.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777013513563-qtpv3b1br9b.jpg"
+    }
+  ]
+}
