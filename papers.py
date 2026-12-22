@@ -30,8 +30,22 @@ def slug(text, limit=70):
     return re.sub(r"[^A-Za-z0-9.-]+", "_", text).strip("_.")[:limit].strip("_.")
 
 
+def inside(root, relative):
+    """root/relative, refusing anything that would land outside root."""
+    path = (root / relative).resolve()
+    if not path.is_relative_to(root.resolve()):
+        sys.exit(f"unsafe path: {relative}")
+    return path
+
+
 def load():
-    return {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted(COURSES.glob("*.json"))}
+    courses = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted(COURSES.glob("*.json"))}
+    for cid, c in courses.items():
+        if c["id"] != cid:
+            sys.exit(f"courses/{cid}.json has a different id inside: {c['id']}")
+        for p in c["papers"]:
+            inside(HERE / "papers", Path(p["path"]).relative_to("papers"))
+    return courses
 
 
 def save(course):
@@ -46,6 +60,10 @@ def course_for(courses, code, title):
     for c in courses.values():
         if c["code"] == code and (code or c["title"].lower() == title.lower()):
             return c
+    if code and not re.fullmatch(r"[A-Z]{2,8}[0-9]{3,5}[A-Z]?", code):
+        sys.exit(f"not a course code: {code!r}")
+    if not slug(title):
+        sys.exit(f"not a usable title: {title!r}")
     cid = f"{code or 'NO_CODE'}__{slug(title)}"
     if cid in courses:
         sys.exit(f"course id {cid} is already taken")
@@ -54,8 +72,10 @@ def course_for(courses, code, title):
 
 
 def put(course, source, paper, filename, dry_run):
+    if not re.fullmatch(r"[0-9a-f]{24}", paper["id"]):
+        sys.exit(f"not a paper id: {paper['id']!r}")
     path = f"papers/{course['id']}/{filename}"
-    target = HERE / path
+    target = inside(HERE / "papers", f"{course['id']}/{filename}")
     if target.exists():
         sys.exit(f"already exists: {path}")
     with source.open("rb") as f:
@@ -88,7 +108,7 @@ def sync(args):
     for r in catalog:
         if r["_id"] in have or r["_id"] in removed:
             continue
-        source = ARCHIVE / r["local_path"]
+        source = inside(ARCHIVE / "papers", Path(r["local_path"]).relative_to("papers"))
         if r.get("detected_format") != "pdf" or not source.is_file():
             skipped.append(r["local_path"])
             continue
