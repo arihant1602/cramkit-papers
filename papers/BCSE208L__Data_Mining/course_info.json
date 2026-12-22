@@ -1,0 +1,143 @@
+{
+  "course_code": "BCSE208L",
+  "course_title": "Data Mining",
+  "course_folder": "BCSE208L__Data_Mining",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 3952994,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Data Mining [BCSE208L]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2025-2026": 4
+  },
+  "semesters": {
+    "Fall Semester": 2,
+    "Winter Semester": 4
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 3,
+    "FAT": 2
+  },
+  "slots": {
+    "B1": 1,
+    "F1": 3,
+    "F2": 2
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "69d40bbc84adc21b1a23dbd1",
+      "filename": "2024-2025__Winter__CAT-2__F2__Vellore__1a23dbd1.pdf",
+      "local_path": "papers/BCSE208L__Data_Mining/2024-2025__Winter__CAT-2__F2__Vellore__1a23dbd1.pdf",
+      "subject_raw": "Data Mining [BCSE208L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 816725,
+      "sha256": "5754f0b1d151d35ff93f43067c07da352270917cde4bfab9fe635081bf228576",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1775503448102-qvw2r42w6lb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1775503448102-qvw2r42w6lb.jpg"
+    },
+    {
+      "_id": "6891da3cf6766a56a03f5fdc",
+      "filename": "2024-2025__Fall__FAT__F1__Vellore__a03f5fdc.pdf",
+      "local_path": "papers/BCSE208L__Data_Mining/2024-2025__Fall__FAT__F1__Vellore__a03f5fdc.pdf",
+      "subject_raw": "Data Mining [BCSE208L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 369771,
+      "sha256": "ef23015260532e11274d75319e9e70efbbab86f941fefce281dcd6b5c7111783",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/f3hh9gixdln0zzxm4hti.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/f3hh9gixdln0zzxm4hti.jpg"
+    },
+    {
+      "_id": "69d40b050e1fbf5db4aa5a30",
+      "filename": "2025-2026__Winter__CAT-1__B1__Vellore__b4aa5a30.pdf",
+      "local_path": "papers/BCSE208L__Data_Mining/2025-2026__Winter__CAT-1__B1__Vellore__b4aa5a30.pdf",
+      "subject_raw": "Data Mining [BCSE208L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 338998,
+      "sha256": "de7ea06f0f3acf1eb333beb139ea5cf3c5d7f95503a0b0a53d84ccd5d80f31ef",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1775503403367-bpdvcpnjg8t.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1775503403367-bpdvcpnjg8t.jpg"
+    },
+    {
+      "_id": "69e353b24364207493a00050",
+      "filename": "2025-2026__Fall__CAT-2__F1__Vellore__93a00050.pdf",
+      "local_path": "papers/BCSE208L__Data_Mining/2025-2026__Fall__CAT-2__F1__Vellore__93a00050.pdf",
+      "subject_raw": "Data Mining [BCSE208L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1210103,
+      "sha256": "cf4f0459da8a36c1102d8594359ed9fc535e90c5acba1bcca1bffc5fd2feb9bb",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1775830096383-cphy01zvrk8.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1775830096383-cphy01zvrk8.jpg"
+    },
+    {
+      "_id": "69d8ed39f1d8e0a4b9076d01",
+      "filename": "2025-2026__Winter__CAT-2__F2__Vellore__b9076d01.pdf",
+      "local_path": "papers/BCSE208L__Data_Mining/2025-2026__Winter__CAT-2__F2__Vellore__b9076d01.pdf",
+      "subject_raw": "Data Mining [BCSE208L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 540554,
+      "sha256": "aa746498dfc612b8ff3dc7226fd0146b867866806fb866f8236804a2ff31814a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1775803084669-sh02d1hjpsr.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1775803084669-sh02d1hjpsr.jpg"
+    },
+    {
+      "_id": "6a0383866d0c899a009ec714",
+      "filename": "2025-2026__Winter__FAT__F1__Vellore__009ec714.pdf",
+      "local_path": "papers/BCSE208L__Data_Mining/2025-2026__Winter__FAT__F1__Vellore__009ec714.pdf",
+      "subject_raw": "Data Mining [BCSE208L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 676843,
+      "sha256": "7aa589d66c11fba3c02a45b983cf573673e687d8790a553f972bc094b7451a7e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778167742871-k9djafux96e.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778167742871-k9djafux96e.jpg"
+    }
+  ]
+}
