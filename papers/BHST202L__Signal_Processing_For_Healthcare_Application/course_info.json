@@ -1,0 +1,85 @@
+{
+  "course_code": "BHST202L",
+  "course_title": "Signal Processing For Healthcare Application",
+  "course_folder": "BHST202L__Signal_Processing_For_Healthcare_Application",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 4713788,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Signal Processing For Healthcare Application [BHST202L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68a3694ecb3d4f1ca6a9778c",
+      "filename": "2025-2026__Fall__CAT-1__A2__Vellore__a6a9778c.pdf",
+      "local_path": "papers/BHST202L__Signal_Processing_For_Healthcare_Application/2025-2026__Fall__CAT-1__A2__Vellore__a6a9778c.pdf",
+      "subject_raw": "Signal Processing For Healthcare Application [BHST202L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1135892,
+      "sha256": "0e6eb6a905be4ebe7e172c5ff4e1922311be442330ab8d5f2f1fc29c3df212e5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/kmuehw4dpv4ndav84duz.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/kmuehw4dpv4ndav84duz.jpg"
+    },
+    {
+      "_id": "68e20429b915ea0afcc05c99",
+      "filename": "2025-2026__Fall__CAT-2__A2__Vellore__fcc05c99.pdf",
+      "local_path": "papers/BHST202L__Signal_Processing_For_Healthcare_Application/2025-2026__Fall__CAT-2__A2__Vellore__fcc05c99.pdf",
+      "subject_raw": "Signal Processing For Healthcare Application [BHST202L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2609483,
+      "sha256": "9db6c5474ae0d929cd827ccff3981aeb1cf39ccdce4c8bebd08041ceb5623d89",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759641627278-jwgwznm025o.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759641627278-jwgwznm025o.jpg"
+    },
+    {
+      "_id": "691c1a2a30965b90654ee7dc",
+      "filename": "2025-2026__Fall__FAT__A2__Vellore__654ee7dc.pdf",
+      "local_path": "papers/BHST202L__Signal_Processing_For_Healthcare_Application/2025-2026__Fall__FAT__A2__Vellore__654ee7dc.pdf",
+      "subject_raw": "Signal Processing For Healthcare Application [BHST202L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 968413,
+      "sha256": "5d06a17cc7202fde70886ac53d2f09376a8ee09055eee5d757b55e35d88adda9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763449235734-p4fmlhpe55.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763449235734-p4fmlhpe55.jpg"
+    }
+  ]
+}

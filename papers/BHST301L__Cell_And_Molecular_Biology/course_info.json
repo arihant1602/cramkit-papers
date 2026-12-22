@@ -1,0 +1,85 @@
+{
+  "course_code": "BHST301L",
+  "course_title": "Cell And Molecular Biology",
+  "course_folder": "BHST301L__Cell_And_Molecular_Biology",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2078199,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Cell And Molecular Biology [BHST301L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "G1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68a9570b9d03f9d0d58fbc06",
+      "filename": "2025-2026__Fall__CAT-1__G1__Vellore__d58fbc06.pdf",
+      "local_path": "papers/BHST301L__Cell_And_Molecular_Biology/2025-2026__Fall__CAT-1__G1__Vellore__d58fbc06.pdf",
+      "subject_raw": "Cell And Molecular Biology [BHST301L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 429230,
+      "sha256": "154a88603f75dd83e95327b9c6f04feecaaef07f8e7882abd3974cf84b20cdd9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/lmco2duzkgwspjyuhfzx.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/lmco2duzkgwspjyuhfzx.jpg"
+    },
+    {
+      "_id": "68ea37a0efb4af9f06f14448",
+      "filename": "2025-2026__Fall__CAT-2__G1__Vellore__06f14448.pdf",
+      "local_path": "papers/BHST301L__Cell_And_Molecular_Biology/2025-2026__Fall__CAT-2__G1__Vellore__06f14448.pdf",
+      "subject_raw": "Cell And Molecular Biology [BHST301L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1174430,
+      "sha256": "85d50f7a7ada9e3aea502b74ff6ab1d6d142e2541ca8ff95fffe7e907f889296",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760180058059-xmbbxaly9s.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760180058059-xmbbxaly9s.jpg"
+    },
+    {
+      "_id": "692ffa39097ba178fcb1a573",
+      "filename": "2025-2026__Fall__FAT__G1__Vellore__fcb1a573.pdf",
+      "local_path": "papers/BHST301L__Cell_And_Molecular_Biology/2025-2026__Fall__FAT__G1__Vellore__fcb1a573.pdf",
+      "subject_raw": "Cell And Molecular Biology [BHST301L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 474539,
+      "sha256": "06b31ab13c262db7a27ff5a59d3e0322186c7de5e02d075ef04c203838cd547d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764745029290-mrarl2rpc0c.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764745029290-mrarl2rpc0c.jpg"
+    }
+  ]
+}

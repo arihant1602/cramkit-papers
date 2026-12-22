@@ -1,0 +1,85 @@
+{
+  "course_code": "BHST209L",
+  "course_title": "Principles Of Bio-Medical Imaging And Its Clinical Applications",
+  "course_folder": "BHST209L__Principles_Of_Bio-Medical_Imaging_And_Its_Clinical_Applications",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2974853,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Principles Of Bio-Medical Imaging And Its Clinical Applications [BHST209L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "F1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68a85236fb2dafc8a229f868",
+      "filename": "2025-2026__Fall__CAT-1__F1__Vellore__a229f868.pdf",
+      "local_path": "papers/BHST209L__Principles_Of_Bio-Medical_Imaging_And_Its_Clinical_Applications/2025-2026__Fall__CAT-1__F1__Vellore__a229f868.pdf",
+      "subject_raw": "Principles Of Bio-Medical Imaging And Its Clinical Applications [BHST209L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 782933,
+      "sha256": "a368e32165c604687d8c71441f2090e215e52278fc2d9ad62b4f4ae02888f6ed",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/u53kvy1kgwvld2mv1nr4.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/u53kvy1kgwvld2mv1nr4.jpg"
+    },
+    {
+      "_id": "68e8deae869092240a577fc8",
+      "filename": "2025-2026__Fall__CAT-2__F1__Vellore__0a577fc8.pdf",
+      "local_path": "papers/BHST209L__Principles_Of_Bio-Medical_Imaging_And_Its_Clinical_Applications/2025-2026__Fall__CAT-2__F1__Vellore__0a577fc8.pdf",
+      "subject_raw": "Principles Of Bio-Medical Imaging And Its Clinical Applications [BHST209L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 969684,
+      "sha256": "2c462edafcbf14c4425255d358d92685e90ded1df5a37004d69f15db8211a26c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760091770855-9omwn9x9wor.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760091770855-9omwn9x9wor.jpg"
+    },
+    {
+      "_id": "692d4e9f838a46f854f8a2cb",
+      "filename": "2025-2026__Fall__FAT__F1__Vellore__54f8a2cb.pdf",
+      "local_path": "papers/BHST209L__Principles_Of_Bio-Medical_Imaging_And_Its_Clinical_Applications/2025-2026__Fall__FAT__F1__Vellore__54f8a2cb.pdf",
+      "subject_raw": "Principles Of Bio-Medical Imaging And Its Clinical Applications [BHST209L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1222236,
+      "sha256": "62d735514681d72c0ae5650c6fc959214ac7f2d3c2f8ed3ac83a81e366ee711e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764570880115-wujtcwku45s.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764570880115-wujtcwku45s.jpg"
+    }
+  ]
+}

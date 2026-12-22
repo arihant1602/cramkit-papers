@@ -1,0 +1,105 @@
+{
+  "course_code": "BEVD301L",
+  "course_title": "ASIC DESIGN",
+  "course_folder": "BEVD301L__ASIC_DESIGN",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 3712916,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "ASIC DESIGN [BEVD301L]"
+  ],
+  "years": {
+    "2025-2026": 1,
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 4
+  },
+  "campuses": {
+    "Chennai": 2,
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6af2ddc1e5c612f38fe49526",
+      "filename": "2025-2026__Fall__CAT-2__A1__Chennai__8fe49526.pdf",
+      "local_path": "papers/BEVD301L__ASIC_DESIGN/2025-2026__Fall__CAT-2__A1__Chennai__8fe49526.pdf",
+      "subject_raw": "ASIC DESIGN [BEVD301L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Chennai",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 806694,
+      "sha256": "8137886d34ab6485c5a345c4a681d456cf8b5a331a061cfe5ae948a35f30c4e8",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791158294202-8qsdsu0pw1v.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791158294202-8qsdsu0pw1v.jpg"
+    },
+    {
+      "_id": "6a80679ada0171a207fc168c",
+      "filename": "2026-2027__Fall__CAT-1__A1__Vellore__07fc168c.pdf",
+      "local_path": "papers/BEVD301L__ASIC_DESIGN/2026-2027__Fall__CAT-1__A1__Vellore__07fc168c.pdf",
+      "subject_raw": "ASIC DESIGN [BEVD301L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 676591,
+      "sha256": "730d79ab970a36db8a9b9a847d5edf913e964596bc8e25e2c3fff6bbddee8d79",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786768385917-ov7gjkkfsba.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786768385917-ov7gjkkfsba.jpg"
+    },
+    {
+      "_id": "6af2dde3e5c612f38fe4958c",
+      "filename": "2026-2027__Fall__CAT-2__A1__Chennai__8fe4958c.pdf",
+      "local_path": "papers/BEVD301L__ASIC_DESIGN/2026-2027__Fall__CAT-2__A1__Chennai__8fe4958c.pdf",
+      "subject_raw": "ASIC DESIGN [BEVD301L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Chennai",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 806694,
+      "sha256": "3dc298fb599b809645503dd4258a95687fc07d0e854125ef89d6766f595c77b9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791159068522-ctft4skefb7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791159068522-ctft4skefb7.jpg"
+    },
+    {
+      "_id": "6b0f148541432b0b13a84e28",
+      "filename": "2026-2027__Fall__FAT__A1__Vellore__13a84e28.pdf",
+      "local_path": "papers/BEVD301L__ASIC_DESIGN/2026-2027__Fall__FAT__A1__Vellore__13a84e28.pdf",
+      "subject_raw": "ASIC DESIGN [BEVD301L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1422937,
+      "sha256": "2a0f26e878316d707813a7922f730ea98413d255456fd2dce6cabac8adc9c1f4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796034987826-hwbqmy51sim.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796034987826-hwbqmy51sim.jpg"
+    }
+  ]
+}

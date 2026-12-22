@@ -1,0 +1,85 @@
+{
+  "course_code": "BHST204L",
+  "course_title": "Medical Electronics",
+  "course_folder": "BHST204L__Medical_Electronics",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 5833033,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Medical Electronics [BHST204L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "F2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68a854efa9cac4309bdc5e8c",
+      "filename": "2025-2026__Fall__CAT-1__F2__Vellore__9bdc5e8c.pdf",
+      "local_path": "papers/BHST204L__Medical_Electronics/2025-2026__Fall__CAT-1__F2__Vellore__9bdc5e8c.pdf",
+      "subject_raw": "Medical Electronics [BHST204L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2517461,
+      "sha256": "f965f3085f5f2f11106f7e5805ea02a4965a7a38aeb83b187c4994cc0aced0da",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/jtyk8wtqykor19rdzp2t.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/jtyk8wtqykor19rdzp2t.jpg"
+    },
+    {
+      "_id": "68e89d71b6a1e36bbbc6d416",
+      "filename": "2025-2026__Fall__CAT-2__F2__Vellore__bbc6d416.pdf",
+      "local_path": "papers/BHST204L__Medical_Electronics/2025-2026__Fall__CAT-2__F2__Vellore__bbc6d416.pdf",
+      "subject_raw": "Medical Electronics [BHST204L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2577136,
+      "sha256": "b93383c20c9bfca7318342803ca5f464658d036c528e4598137d5230ba9c6dac",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760075033581-qxmnq0v2ofc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760075033581-qxmnq0v2ofc.jpg"
+    },
+    {
+      "_id": "692e899579fd655014b0287c",
+      "filename": "2025-2026__Fall__FAT__F2__Vellore__14b0287c.pdf",
+      "local_path": "papers/BHST204L__Medical_Electronics/2025-2026__Fall__FAT__F2__Vellore__14b0287c.pdf",
+      "subject_raw": "Medical Electronics [BHST204L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 738436,
+      "sha256": "8149f5515d48045af32fc125c37f925fbb0d478b377e74745acb10a108d8e0c1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764657473366-thmau04eitg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764657473366-thmau04eitg.jpg"
+    }
+  ]
+}

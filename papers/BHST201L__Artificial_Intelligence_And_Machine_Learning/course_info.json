@@ -1,0 +1,87 @@
+{
+  "course_code": "BHST201L",
+  "course_title": "Artificial Intelligence And Machine Learning",
+  "course_folder": "BHST201L__Artificial_Intelligence_And_Machine_Learning",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 3614853,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Artificial Intelligence And Machine Learning In Healthcare [BHST201L]",
+    "Artificial Intelligence And Machine Learning [BHST201L]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891d93bf6766a56a03f5fb3",
+      "filename": "2025-2026__Winter__FAT__B1__Vellore__a03f5fb3.pdf",
+      "local_path": "papers/BHST201L__Artificial_Intelligence_And_Machine_Learning/2025-2026__Winter__FAT__B1__Vellore__a03f5fb3.pdf",
+      "subject_raw": "Artificial Intelligence And Machine Learning In Healthcare [BHST201L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1476251,
+      "sha256": "3ea80c516263683a975c8923f648f9aa6e70f4cfdee194eaa43f511bec75a45f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/py8ymxepqzbruwtrpr2c.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/py8ymxepqzbruwtrpr2c.jpg"
+    },
+    {
+      "_id": "6891dc37f6766a56a03f6033",
+      "filename": "2024-2025__Winter__CAT-1__B1__Vellore__a03f6033.pdf",
+      "local_path": "papers/BHST201L__Artificial_Intelligence_And_Machine_Learning/2024-2025__Winter__CAT-1__B1__Vellore__a03f6033.pdf",
+      "subject_raw": "Artificial Intelligence And Machine Learning [BHST201L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 931353,
+      "sha256": "fa597452c27818814a534e79aeecaa076992dee7aeda94a76bcf784d3dab299d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/uvn2p7phzpcrpwmnw1nd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/uvn2p7phzpcrpwmnw1nd.jpg"
+    },
+    {
+      "_id": "6891dc01f6766a56a03f602a",
+      "filename": "2024-2025__Winter__CAT-2__B1__Vellore__a03f602a.pdf",
+      "local_path": "papers/BHST201L__Artificial_Intelligence_And_Machine_Learning/2024-2025__Winter__CAT-2__B1__Vellore__a03f602a.pdf",
+      "subject_raw": "Artificial Intelligence And Machine Learning [BHST201L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1207249,
+      "sha256": "361fbc32feffaeb9fdfe4835a4aec79470790ae7b28fe312a71a14b4efc39dce",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/o5xbpjfn8qifgs386k9y.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/o5xbpjfn8qifgs386k9y.jpg"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "course_code": "BEVD304L",
+  "course_title": "CMOS ANALOG IC DESIGN",
+  "course_folder": "BEVD304L__CMOS_ANALOG_IC_DESIGN",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 675157,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "CMOS ANALOG IC DESIGN [BEVD304L]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-2": 1
+  },
+  "slots": {
+    "A2": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "69e74517e388cec9ab4edf92",
+      "filename": "2025-2026__Winter__CAT-2__A2__Vellore__ab4edf92.pdf",
+      "local_path": "papers/BEVD304L__CMOS_ANALOG_IC_DESIGN/2025-2026__Winter__CAT-2__A2__Vellore__ab4edf92.pdf",
+      "subject_raw": "CMOS ANALOG IC DESIGN [BEVD304L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 675157,
+      "sha256": "5670b8dc6a4f6bf68d9ae06040147c7101c01a8c2b18badb7e191baaa662d655",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776756211309-ztv01s04ht.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776756211309-ztv01s04ht.jpg"
+    }
+  ]
+}

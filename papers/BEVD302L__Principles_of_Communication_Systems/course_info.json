@@ -1,0 +1,86 @@
+{
+  "course_code": "BEVD302L",
+  "course_title": "Principles of Communication Systems",
+  "course_folder": "BEVD302L__Principles_of_Communication_Systems",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2327399,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Principles of Communication Systems [BEVD302L]"
+  ],
+  "years": {
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "F1": 3
+  },
+  "campuses": {
+    "Chennai": 1,
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6a8067edda0171a207fc16ed",
+      "filename": "2026-2027__Fall__CAT-1__F1__Vellore__07fc16ed.pdf",
+      "local_path": "papers/BEVD302L__Principles_of_Communication_Systems/2026-2027__Fall__CAT-1__F1__Vellore__07fc16ed.pdf",
+      "subject_raw": "Principles of Communication Systems [BEVD302L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 543100,
+      "sha256": "05066d2c8bacaba084811d466f6972746323a85fa3803084d9d9d50d98e9b791",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786768401323-159x1zze5bi.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786768401323-159x1zze5bi.jpg"
+    },
+    {
+      "_id": "6af371d54c698d9f6cc6507a",
+      "filename": "2026-2027__Fall__CAT-2__F1__Chennai__6cc6507a.pdf",
+      "local_path": "papers/BEVD302L__Principles_of_Communication_Systems/2026-2027__Fall__CAT-2__F1__Chennai__6cc6507a.pdf",
+      "subject_raw": "Principles of Communication Systems [BEVD302L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F1",
+      "campus": "Chennai",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 695542,
+      "sha256": "580cc59ca4da8523d2b7d052f07ae66aa96a05a0b2773c73995bca2970f8983b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791201959994-eu829hz2kt7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791201959994-eu829hz2kt7.jpg"
+    },
+    {
+      "_id": "6b0f153641432b0b13a85640",
+      "filename": "2026-2027__Fall__FAT__F1__Vellore__13a85640.pdf",
+      "local_path": "papers/BEVD302L__Principles_of_Communication_Systems/2026-2027__Fall__FAT__F1__Vellore__13a85640.pdf",
+      "subject_raw": "Principles of Communication Systems [BEVD302L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1088757,
+      "sha256": "5d9fe6ee0b7b753f1f0b19a5b8fbe1cc0a167825b6511e1b1a556020d14347b6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796035034154-ljy3xhc81l.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796035034154-ljy3xhc81l.jpg"
+    }
+  ]
+}

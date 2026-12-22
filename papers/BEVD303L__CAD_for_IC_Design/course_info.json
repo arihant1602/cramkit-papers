@@ -1,0 +1,86 @@
+{
+  "course_code": "BEVD303L",
+  "course_title": "CAD for IC Design",
+  "course_folder": "BEVD303L__CAD_for_IC_Design",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2402651,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "CAD for IC Design [BEVD303L]"
+  ],
+  "years": {
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "G1": 3
+  },
+  "campuses": {
+    "Chennai": 1,
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6a80669eda0171a207fc15ab",
+      "filename": "2026-2027__Fall__CAT-1__G1__Vellore__07fc15ab.pdf",
+      "local_path": "papers/BEVD303L__CAD_for_IC_Design/2026-2027__Fall__CAT-1__G1__Vellore__07fc15ab.pdf",
+      "subject_raw": "CAD for IC Design [BEVD303L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 542414,
+      "sha256": "9534863337d7e5424cac9dedb526437052a47ec89ad03d7cd93202fc3c0aaa09",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786768343267-l5m60tdism.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786768343267-l5m60tdism.jpg"
+    },
+    {
+      "_id": "6af3720e4c698d9f6cc65184",
+      "filename": "2026-2027__Fall__CAT-2__G1__Chennai__6cc65184.pdf",
+      "local_path": "papers/BEVD303L__CAD_for_IC_Design/2026-2027__Fall__CAT-2__G1__Chennai__6cc65184.pdf",
+      "subject_raw": "CAD for IC Design [BEVD303L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "G1",
+      "campus": "Chennai",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 663046,
+      "sha256": "efdf7327f9990cd5a7f72a2efe8d52b25ce18061b65e81bf3f3c2dfe3054a6a4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791201980376-mh92cqq28o.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791201980376-mh92cqq28o.jpg"
+    },
+    {
+      "_id": "6b0f154841432b0b13a857bf",
+      "filename": "2026-2027__Fall__FAT__G1__Vellore__13a857bf.pdf",
+      "local_path": "papers/BEVD303L__CAD_for_IC_Design/2026-2027__Fall__FAT__G1__Vellore__13a857bf.pdf",
+      "subject_raw": "CAD for IC Design [BEVD303L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1197191,
+      "sha256": "1cb8389f0197096ec432992e3e095857ba3357d9b9b0e360ab1095814fa1bc8a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796035043033-dj216qxc90g.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796035043033-dj216qxc90g.jpg"
+    }
+  ]
+}

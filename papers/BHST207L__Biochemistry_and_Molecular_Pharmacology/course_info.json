@@ -1,0 +1,47 @@
+{
+  "course_code": "BHST207L",
+  "course_title": "Biochemistry and Molecular Pharmacology",
+  "course_folder": "BHST207L__Biochemistry_and_Molecular_Pharmacology",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 687276,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Biochemistry and Molecular Pharmacology [BHST207L]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "D1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "69f7045d1ea6131fc60d2efb",
+      "filename": "2025-2026__Winter__FAT__D1__Vellore__c60d2efb.pdf",
+      "local_path": "papers/BHST207L__Biochemistry_and_Molecular_Pharmacology/2025-2026__Winter__FAT__D1__Vellore__c60d2efb.pdf",
+      "subject_raw": "Biochemistry and Molecular Pharmacology [BHST207L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 687276,
+      "sha256": "8708953ee426328f6a68f86587c7ba3f96eb32e8677138095af536419e58398f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777532387357-tutulai943k.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777532387357-tutulai943k.jpg"
+    }
+  ]
+}
