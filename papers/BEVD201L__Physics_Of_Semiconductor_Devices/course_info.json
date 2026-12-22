@@ -1,0 +1,161 @@
+{
+  "course_code": "BEVD201L",
+  "course_title": "Physics Of Semiconductor Devices",
+  "course_folder": "BEVD201L__Physics_Of_Semiconductor_Devices",
+  "paper_count": 7,
+  "downloaded_count": 7,
+  "total_size_bytes": 12357708,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Physics Of Semiconductor Devices [BEVD201L]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 4
+  },
+  "semesters": {
+    "Fall Semester": 7
+  },
+  "exams": {
+    "CAT-1": 4,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 1,
+    "A2": 1,
+    "E1": 2,
+    "F1": 3
+  },
+  "campuses": {
+    "Vellore": 7
+  },
+  "papers": [
+    {
+      "_id": "6891c71ff6766a56a03f5cb8",
+      "filename": "2024-2025__Fall__CAT-1__F1__Vellore_AK__a03f5cb8.pdf",
+      "local_path": "papers/BEVD201L__Physics_Of_Semiconductor_Devices/2024-2025__Fall__CAT-1__F1__Vellore_AK__a03f5cb8.pdf",
+      "subject_raw": "Physics Of Semiconductor Devices [BEVD201L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 3590825,
+      "sha256": "48cf6625d5e1356a1b22d01236dd0627c720cd5bcf6bc805c6bfa959e4f5da87",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/jurzzmm8gpknlcut53hg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/jurzzmm8gpknlcut53hg.jpg"
+    },
+    {
+      "_id": "6891cb12f6766a56a03f5d50",
+      "filename": "2024-2025__Fall__CAT-2__F1__Vellore__a03f5d50.pdf",
+      "local_path": "papers/BEVD201L__Physics_Of_Semiconductor_Devices/2024-2025__Fall__CAT-2__F1__Vellore__a03f5d50.pdf",
+      "subject_raw": "Physics Of Semiconductor Devices [BEVD201L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1623324,
+      "sha256": "e71d20ec8239e3d76188c4dd78f7013e14ce18524a85d61bd5aabd89d046e4db",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/lqcsyhjleun5nxy7wqjp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/lqcsyhjleun5nxy7wqjp.jpg"
+    },
+    {
+      "_id": "6891c92df6766a56a03f5d0a",
+      "filename": "2024-2025__Fall__FAT__F1__Vellore__a03f5d0a.pdf",
+      "local_path": "papers/BEVD201L__Physics_Of_Semiconductor_Devices/2024-2025__Fall__FAT__F1__Vellore__a03f5d0a.pdf",
+      "subject_raw": "Physics Of Semiconductor Devices [BEVD201L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1719416,
+      "sha256": "8f023bae562dad9123cdd5723258b1111c510fa44f5d7e25ce3d49e8f71d6ea4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/fdogoqciczqfpq5qxiz6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/fdogoqciczqfpq5qxiz6.jpg"
+    },
+    {
+      "_id": "68a1b898896309354a24b18d",
+      "filename": "2025-2026__Fall__CAT-1__A1__Vellore__4a24b18d.pdf",
+      "local_path": "papers/BEVD201L__Physics_Of_Semiconductor_Devices/2025-2026__Fall__CAT-1__A1__Vellore__4a24b18d.pdf",
+      "subject_raw": "Physics Of Semiconductor Devices [BEVD201L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 449995,
+      "sha256": "633f5eee0de000818a389d0f50f829516df98f578cdfd70d826a8c626e9cdc20",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/sgu6nsw7ngudstrsi1ql.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/sgu6nsw7ngudstrsi1ql.jpg"
+    },
+    {
+      "_id": "68a3736ff1bbfd887c99d59e",
+      "filename": "2025-2026__Fall__CAT-1__A2__Vellore__7c99d59e.pdf",
+      "local_path": "papers/BEVD201L__Physics_Of_Semiconductor_Devices/2025-2026__Fall__CAT-1__A2__Vellore__7c99d59e.pdf",
+      "subject_raw": "Physics Of Semiconductor Devices [BEVD201L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 123805,
+      "sha256": "7cbe3520844bc4ec230903e720b63ee40e0cb9a7da406b614b60162d39c6a8f1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/dtbqagavq4swihk0nb3z.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/dtbqagavq4swihk0nb3z.jpg"
+    },
+    {
+      "_id": "68f45988a5fbe853d280d0fb",
+      "filename": "2025-2026__Fall__CAT-1__E1__Vellore__d280d0fb.pdf",
+      "local_path": "papers/BEVD201L__Physics_Of_Semiconductor_Devices/2025-2026__Fall__CAT-1__E1__Vellore__d280d0fb.pdf",
+      "subject_raw": "Physics Of Semiconductor Devices [BEVD201L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4345199,
+      "sha256": "33de4b2cb20110d4e7829bd95add0c10009f49ee31b9fc68c96b0f27c26b4437",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786165840756-adou5i3knl7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786165840756-adou5i3knl7.jpg"
+    },
+    {
+      "_id": "68f70ffcedf9ff9e0ede8f0b",
+      "filename": "2025-2026__Fall__CAT-2__E1__Vellore__0ede8f0b.pdf",
+      "local_path": "papers/BEVD201L__Physics_Of_Semiconductor_Devices/2025-2026__Fall__CAT-2__E1__Vellore__0ede8f0b.pdf",
+      "subject_raw": "Physics Of Semiconductor Devices [BEVD201L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 505144,
+      "sha256": "8d221ca09431497bc136d9ad2b56848364f1bc6f34a3fe392b846b8d15298445",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760631404280-1yme6otj69e.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760631404280-1yme6otj69e.jpg"
+    }
+  ]
+}

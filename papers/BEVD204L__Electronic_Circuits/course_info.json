@@ -1,0 +1,143 @@
+{
+  "course_code": "BEVD204L",
+  "course_title": "Electronic Circuits",
+  "course_folder": "BEVD204L__Electronic_Circuits",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 7936226,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Electronic Circuits [BEVD204L]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3,
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "A1": 3,
+    "D1": 3
+  },
+  "campuses": {
+    "Chennai": 2,
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6891ca39f6766a56a03f5d2c",
+      "filename": "2024-2025__Fall__CAT-1__A1__Vellore__a03f5d2c.pdf",
+      "local_path": "papers/BEVD204L__Electronic_Circuits/2024-2025__Fall__CAT-1__A1__Vellore__a03f5d2c.pdf",
+      "subject_raw": "Electronic Circuits [BEVD204L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1646772,
+      "sha256": "949eb216be6e82ddad74518a86d322b5e6757707fe2a64850dd02b68b8daade8",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ow34t11cnc0k6y84crfp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ow34t11cnc0k6y84crfp.jpg"
+    },
+    {
+      "_id": "6891bee2f6766a56a03f5b60",
+      "filename": "2024-2025__Fall__CAT-2__A1__Vellore__a03f5b60.pdf",
+      "local_path": "papers/BEVD204L__Electronic_Circuits/2024-2025__Fall__CAT-2__A1__Vellore__a03f5b60.pdf",
+      "subject_raw": "Electronic Circuits [BEVD204L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 702529,
+      "sha256": "b1c00dccca3bb0c1f98958c38cc7d436f2b616e9b1e3016f66dd109aad3b59ad",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/oemfrpukbzga5r7ezhae.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/oemfrpukbzga5r7ezhae.jpg"
+    },
+    {
+      "_id": "6891cc63f6766a56a03f5d8a",
+      "filename": "2024-2025__Fall__FAT__A1__Vellore__a03f5d8a.pdf",
+      "local_path": "papers/BEVD204L__Electronic_Circuits/2024-2025__Fall__FAT__A1__Vellore__a03f5d8a.pdf",
+      "subject_raw": "Electronic Circuits [BEVD204L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2996083,
+      "sha256": "ff53a439947da5ae90f4b01eddb02f6d4db539ebd41921a9f37d87dc028b1f19",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/bejwnnt81ocfummml8gj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/bejwnnt81ocfummml8gj.jpg"
+    },
+    {
+      "_id": "6a340bd401dfe44667df8e49",
+      "filename": "2025-2026__Winter__CAT-1__D1__Vellore__67df8e49.pdf",
+      "local_path": "papers/BEVD204L__Electronic_Circuits/2025-2026__Winter__CAT-1__D1__Vellore__67df8e49.pdf",
+      "subject_raw": "Electronic Circuits [BEVD204L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 233464,
+      "sha256": "2c55f3a9a47033d6ac6a6aed33adcba9478e20284ec838860847969dcfca405f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778863543883-82t0n1omt5t.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778863543883-82t0n1omt5t.jpg"
+    },
+    {
+      "_id": "6a0db864b3b0e62b7c11cb0e",
+      "filename": "2025-2026__Winter__CAT-2__D1__Chennai__7c11cb0e.pdf",
+      "local_path": "papers/BEVD204L__Electronic_Circuits/2025-2026__Winter__CAT-2__D1__Chennai__7c11cb0e.pdf",
+      "subject_raw": "Electronic Circuits [BEVD204L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Chennai",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 263210,
+      "sha256": "d78b71e8188dd9a6058357045e62651273068ebb42aa05511fd5d8c1c6d922de",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778864252242-8ogbw3ekvy8.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778864252242-8ogbw3ekvy8.jpg"
+    },
+    {
+      "_id": "6a0db8fab3b0e62b7c11d0f1",
+      "filename": "2025-2026__Winter__FAT__D1__Chennai__7c11d0f1.pdf",
+      "local_path": "papers/BEVD204L__Electronic_Circuits/2025-2026__Winter__FAT__D1__Chennai__7c11d0f1.pdf",
+      "subject_raw": "Electronic Circuits [BEVD204L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Chennai",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2094168,
+      "sha256": "25f5d7f253a13cfe46558ec1f8902a8e1a1cd6e0522dca3af2e0aa6b783824c7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778864982568-9hbn65x8wot.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778864982568-9hbn65x8wot.jpg"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "course_code": "BEVD203L",
+  "course_title": "Signal Processing",
+  "course_folder": "BEVD203L__Signal_Processing",
+  "paper_count": 7,
+  "downloaded_count": 7,
+  "total_size_bytes": 9268046,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Signal Processing [BEVD203L]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 3,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 7
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 3
+  },
+  "slots": {
+    "A1": 1,
+    "B1": 3,
+    "G1": 2,
+    "G2": 1
+  },
+  "campuses": {
+    "Vellore": 7
+  },
+  "papers": [
+    {
+      "_id": "6891cf73f6766a56a03f5e05",
+      "filename": "2024-2025__Fall__CAT-1__B1__Vellore__a03f5e05.pdf",
+      "local_path": "papers/BEVD203L__Signal_Processing/2024-2025__Fall__CAT-1__B1__Vellore__a03f5e05.pdf",
+      "subject_raw": "Signal Processing [BEVD203L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 897850,
+      "sha256": "16994c9bdc7be3dee0004483be58e4a83c1b9e5587ae8bfd50f0185b67a311e4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/acih5xuuhopagkgtygzx.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/acih5xuuhopagkgtygzx.jpg"
+    },
+    {
+      "_id": "6891c6bcf6766a56a03f5caa",
+      "filename": "2024-2025__Fall__CAT-2__B1__Vellore__a03f5caa.pdf",
+      "local_path": "papers/BEVD203L__Signal_Processing/2024-2025__Fall__CAT-2__B1__Vellore__a03f5caa.pdf",
+      "subject_raw": "Signal Processing [BEVD203L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1625038,
+      "sha256": "ad9247d3d093371369856d40151cc475fac3952dc986be5319386b70402f6f10",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/j2ytciouvreodi34vsgg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/j2ytciouvreodi34vsgg.jpg"
+    },
+    {
+      "_id": "6891c6c4f6766a56a03f5cab",
+      "filename": "2024-2025__Fall__FAT__B1__Vellore__a03f5cab.pdf",
+      "local_path": "papers/BEVD203L__Signal_Processing/2024-2025__Fall__FAT__B1__Vellore__a03f5cab.pdf",
+      "subject_raw": "Signal Processing [BEVD203L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2280945,
+      "sha256": "7b7960c094fdcb98b2ad1f2e456b3dd8530fa9221b2e217519bd7726a17f0151",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/mkieg4bznaosf410sood.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/mkieg4bznaosf410sood.jpg"
+    },
+    {
+      "_id": "68f71014edf9ff9e0ede8f12",
+      "filename": "2025-2026__Fall__CAT-1__G1__Vellore__0ede8f12.pdf",
+      "local_path": "papers/BEVD203L__Signal_Processing/2025-2026__Fall__CAT-1__G1__Vellore__0ede8f12.pdf",
+      "subject_raw": "Signal Processing [BEVD203L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 371543,
+      "sha256": "a0ef5ad95cf911c3ea5d1586368b093756b562811f0a35e0e4365d5ea2482d35",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760631462639-t229zwupadp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760631462639-t229zwupadp.jpg"
+    },
+    {
+      "_id": "68f45881ddfde3331238e349",
+      "filename": "2025-2026__Fall__CAT-2__G1__Vellore__1238e349.pdf",
+      "local_path": "papers/BEVD203L__Signal_Processing/2025-2026__Fall__CAT-2__G1__Vellore__1238e349.pdf",
+      "subject_raw": "Signal Processing [BEVD203L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3201729,
+      "sha256": "e13433bd4469abededc97f1f553250d4cbddd892c1f100408e357a11bf8bc769",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760627965677-wmj60aqr5t.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760627965677-wmj60aqr5t.jpg"
+    },
+    {
+      "_id": "6a340d8d3fc7491206cf7674",
+      "filename": "2025-2026__Fall__FAT__G2__Vellore__06cf7674.pdf",
+      "local_path": "papers/BEVD203L__Signal_Processing/2025-2026__Fall__FAT__G2__Vellore__06cf7674.pdf",
+      "subject_raw": "Signal Processing [BEVD203L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 697015,
+      "sha256": "daf0cd1b3b61c65f4aad6fa59c20b33e60d38f5612dc7d5765f87d8c479a861a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1779863464602-btgod7m3b3r.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1779863464602-btgod7m3b3r.jpg"
+    },
+    {
+      "_id": "6b0e8aa23a82d1cd19c0b31e",
+      "filename": "2026-2027__Fall__FAT__A1__Vellore__19c0b31e.pdf",
+      "local_path": "papers/BEVD203L__Signal_Processing/2026-2027__Fall__FAT__A1__Vellore__19c0b31e.pdf",
+      "subject_raw": "Signal Processing [BEVD203L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 193926,
+      "sha256": "64945acef7be61e79968fe24168c01e1ea72bf0d321b1bd3bd78ae6bda305857",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795704599082-bc2ut0nik9v.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795704599082-bc2ut0nik9v.jpg"
+    }
+  ]
+}

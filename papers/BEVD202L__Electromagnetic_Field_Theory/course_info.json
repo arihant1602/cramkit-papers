@@ -1,0 +1,161 @@
+{
+  "course_code": "BEVD202L",
+  "course_title": "Electromagnetic Field Theory",
+  "course_folder": "BEVD202L__Electromagnetic_Field_Theory",
+  "paper_count": 7,
+  "downloaded_count": 7,
+  "total_size_bytes": 15904920,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Electromagnetic Field Theory [BEVD202L]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 4
+  },
+  "semesters": {
+    "Fall Semester": 7
+  },
+  "exams": {
+    "CAT-1": 3,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "A1": 2,
+    "A2": 1,
+    "B2": 1,
+    "D1": 3
+  },
+  "campuses": {
+    "Vellore": 7
+  },
+  "papers": [
+    {
+      "_id": "6891cc90f6766a56a03f5d91",
+      "filename": "2024-2025__Fall__CAT-1__D1__Vellore__a03f5d91.pdf",
+      "local_path": "papers/BEVD202L__Electromagnetic_Field_Theory/2024-2025__Fall__CAT-1__D1__Vellore__a03f5d91.pdf",
+      "subject_raw": "Electromagnetic Field Theory [BEVD202L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1466432,
+      "sha256": "b2bfcf8a87014a2a04e7fba6a2ab6efbf4f05e86d967c5b5381816bb921dcb62",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/e51vtkn0wbvlsm0mb9ed.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/e51vtkn0wbvlsm0mb9ed.jpg"
+    },
+    {
+      "_id": "6a806a411a9fc70399657942",
+      "filename": "2024-2025__Fall__CAT-2__D1__Vellore__99657942.pdf",
+      "local_path": "papers/BEVD202L__Electromagnetic_Field_Theory/2024-2025__Fall__CAT-2__D1__Vellore__99657942.pdf",
+      "subject_raw": "Electromagnetic Field Theory [BEVD202L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1705438,
+      "sha256": "18dc7e12ea810dde1876abc27232938c2d9016358a1f8ecc98e82ba4d908c798",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786800705609-6qatuq0o876.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786800705609-6qatuq0o876.jpg"
+    },
+    {
+      "_id": "6891cb93f6766a56a03f5d65",
+      "filename": "2024-2025__Fall__FAT__D1__Vellore__a03f5d65.pdf",
+      "local_path": "papers/BEVD202L__Electromagnetic_Field_Theory/2024-2025__Fall__FAT__D1__Vellore__a03f5d65.pdf",
+      "subject_raw": "Electromagnetic Field Theory [BEVD202L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2418936,
+      "sha256": "dde4f096644beb670c8bccf5ed74211b16c60c8d1e948293fd91446c4f8dc155",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/yqpnuwdg3ywv7kxlhnqk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/yqpnuwdg3ywv7kxlhnqk.jpg"
+    },
+    {
+      "_id": "68f45899a5fbe853d280d0eb",
+      "filename": "2025-2026__Fall__CAT-1__A1__Vellore__d280d0eb.pdf",
+      "local_path": "papers/BEVD202L__Electromagnetic_Field_Theory/2025-2026__Fall__CAT-1__A1__Vellore__d280d0eb.pdf",
+      "subject_raw": "Electromagnetic Field Theory [BEVD202L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2936824,
+      "sha256": "6c84fd2afb4af1a63e238cedee2fed09140e02f519014dcf80b11012146f1d42",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760628029014-jl5wn2gct7l.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760628029014-jl5wn2gct7l.jpg"
+    },
+    {
+      "_id": "6a340ce0a7fd30400807efe8",
+      "filename": "2025-2026__Fall__CAT-1__B2__Vellore__0807efe8.pdf",
+      "local_path": "papers/BEVD202L__Electromagnetic_Field_Theory/2025-2026__Fall__CAT-1__B2__Vellore__0807efe8.pdf",
+      "subject_raw": "Electromagnetic Field Theory [BEVD202L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 313334,
+      "sha256": "b75d4ca706f7873a3bda12bf18dace8ca837594ad3f73a48079ddf14aa79f518",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1779863025849-o0epxzk7g0o.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1779863025849-o0epxzk7g0o.jpg"
+    },
+    {
+      "_id": "68f70f9cedf9ff9e0ede8eed",
+      "filename": "2025-2026__Fall__CAT-2__A1__Vellore__0ede8eed.pdf",
+      "local_path": "papers/BEVD202L__Electromagnetic_Field_Theory/2025-2026__Fall__CAT-2__A1__Vellore__0ede8eed.pdf",
+      "subject_raw": "Electromagnetic Field Theory [BEVD202L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3002782,
+      "sha256": "2a1834aabb3bc54e679fa60d0183386636ee32fea15e99cc1171e578ad43f384",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760628173990-h3nskpe1juk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760628173990-h3nskpe1juk.jpg"
+    },
+    {
+      "_id": "6a340a9f01dfe44667df8a4c",
+      "filename": "2025-2026__Fall__FAT__A2__Vellore__67df8a4c.pdf",
+      "local_path": "papers/BEVD202L__Electromagnetic_Field_Theory/2025-2026__Fall__FAT__A2__Vellore__67df8a4c.pdf",
+      "subject_raw": "Electromagnetic Field Theory [BEVD202L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4061174,
+      "sha256": "5f328fd0befe5038fd6260a9dd970064e9d2b36cba7d1738e38a84d37567e9ce",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778817113770-1n9ac77vbqf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778817113770-1n9ac77vbqf.jpg"
+    }
+  ]
+}

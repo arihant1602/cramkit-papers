@@ -1,0 +1,86 @@
+{
+  "course_code": "BEVD206L",
+  "course_title": "Semiconductor Device Modelling",
+  "course_folder": "BEVD206L__Semiconductor_Device_Modelling",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2027385,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Semiconductor Device Modelling [BEVD206L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1
+  },
+  "slots": {
+    "B2": 1,
+    "E1": 2
+  },
+  "campuses": {
+    "Chennai": 1,
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "699bd8658f21813ebec102f3",
+      "filename": "2025-2026__Winter__CAT-1__B2__Vellore__bec102f3.pdf",
+      "local_path": "papers/BEVD206L__Semiconductor_Device_Modelling/2025-2026__Winter__CAT-1__B2__Vellore__bec102f3.pdf",
+      "subject_raw": "Semiconductor Device Modelling [BEVD206L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 171393,
+      "sha256": "fc856358302c3e7ef1d7fa72f422792ad2c66137afe12bd2b8744ea37edabf3b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769789432203-vr5pykobl2a.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769789432203-vr5pykobl2a.jpg"
+    },
+    {
+      "_id": "6a340bcf01dfe44667df8e24",
+      "filename": "2025-2026__Winter__CAT-1__E1__Vellore__67df8e24.pdf",
+      "local_path": "papers/BEVD206L__Semiconductor_Device_Modelling/2025-2026__Winter__CAT-1__E1__Vellore__67df8e24.pdf",
+      "subject_raw": "Semiconductor Device Modelling [BEVD206L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1591597,
+      "sha256": "0a4bf8901495a4d8469c21374df0382102ba42f26a6b01210485a3a17799f47f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778863527059-afh2n0ubf4.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778863527059-afh2n0ubf4.jpg"
+    },
+    {
+      "_id": "6a0db88db3b0e62b7c11ccf6",
+      "filename": "2025-2026__Winter__CAT-2__E1__Chennai__7c11ccf6.pdf",
+      "local_path": "papers/BEVD206L__Semiconductor_Device_Modelling/2025-2026__Winter__CAT-2__E1__Chennai__7c11ccf6.pdf",
+      "subject_raw": "Semiconductor Device Modelling [BEVD206L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Chennai",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 264395,
+      "sha256": "2e011e9aa34f1facd69b873ae379d5fee9b9193b4c553a068d5075df4a736ef0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778864257615-lz9kmigoahp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778864257615-lz9kmigoahp.jpg"
+    }
+  ]
+}

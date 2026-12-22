@@ -1,0 +1,87 @@
+{
+  "course_code": "BEVD205L",
+  "course_title": "Scripting Languages and Verification",
+  "course_folder": "BEVD205L__Scripting_Languages_and_Verification",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2759090,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Scripting Languages and Verification [BEVD205L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A2": 2,
+    "F1": 1
+  },
+  "campuses": {
+    "Chennai": 1,
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "69b65a3941315109ef8820a8",
+      "filename": "2025-2026__Winter__CAT-1__A2__Vellore__ef8820a8.pdf",
+      "local_path": "papers/BEVD205L__Scripting_Languages_and_Verification/2025-2026__Winter__CAT-1__A2__Vellore__ef8820a8.pdf",
+      "subject_raw": "Scripting Languages and Verification [BEVD205L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 260390,
+      "sha256": "e0f71b75e3775eef6a4663cdfef95c1e446f22af4ad2b827b6370eccc3343eb6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773482759973-ztmde5nz6t.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773482759973-ztmde5nz6t.jpg"
+    },
+    {
+      "_id": "69f8cd3c7090b4511217b218",
+      "filename": "2025-2026__Winter__CAT-2__A2__Vellore__1217b218.pdf",
+      "local_path": "papers/BEVD205L__Scripting_Languages_and_Verification/2025-2026__Winter__CAT-2__A2__Vellore__1217b218.pdf",
+      "subject_raw": "Scripting Languages and Verification [BEVD205L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 796212,
+      "sha256": "fb5ff8bce3a369c2d151c18b4428319dfb19741e9b17973b0d70053f3cd7dadc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777901139421-qkhxk3ogn2j.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777901139421-qkhxk3ogn2j.jpg"
+    },
+    {
+      "_id": "6a0db939b3b0e62b7c11d343",
+      "filename": "2025-2026__Winter__FAT__F1__Chennai__7c11d343.pdf",
+      "local_path": "papers/BEVD205L__Scripting_Languages_and_Verification/2025-2026__Winter__FAT__F1__Chennai__7c11d343.pdf",
+      "subject_raw": "Scripting Languages and Verification [BEVD205L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Chennai",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1702488,
+      "sha256": "1c9d9c03bad9ea4decf35e9c860a33441e7db32e2595eab815465023ddcc08a5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778864988206-6i6iztoq8pa.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778864988206-6i6iztoq8pa.jpg"
+    }
+  ]
+}

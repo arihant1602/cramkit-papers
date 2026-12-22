@@ -1,0 +1,124 @@
+{
+  "course_code": "BEVD101L",
+  "course_title": "Electronic Materials",
+  "course_folder": "BEVD101L__Electronic_Materials",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 4612890,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Electronic Materials [BEVD101L]"
+  ],
+  "years": {
+    "2023-2024": 2,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 4,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 2,
+    "C1": 3
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6891c933f6766a56a03f5d0b",
+      "filename": "2023-2024__Winter__CAT-1__B1__Vellore__a03f5d0b.pdf",
+      "local_path": "papers/BEVD101L__Electronic_Materials/2023-2024__Winter__CAT-1__B1__Vellore__a03f5d0b.pdf",
+      "subject_raw": "Electronic Materials [BEVD101L]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 914216,
+      "sha256": "320d105586ccee79dc9a04d794c15afec525ea9592a3180d20a3a2096c8af600",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/annh28g5dqlmnoxesl0e.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/annh28g5dqlmnoxesl0e.jpg"
+    },
+    {
+      "_id": "6891ce6cf6766a56a03f5ddc",
+      "filename": "2023-2024__Fall__CAT-2__B1__Vellore__a03f5ddc.pdf",
+      "local_path": "papers/BEVD101L__Electronic_Materials/2023-2024__Fall__CAT-2__B1__Vellore__a03f5ddc.pdf",
+      "subject_raw": "Electronic Materials [BEVD101L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 875955,
+      "sha256": "6f440c20a2d45c68b633f2be5e393d1069561b7dd343e9aef6fb242c93dae460",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/vmuby16lnxq9bm0jlugy.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/vmuby16lnxq9bm0jlugy.jpg"
+    },
+    {
+      "_id": "68f70fc2edf9ff9e0ede8ef7",
+      "filename": "2025-2026__Fall__CAT-1__C1__Vellore__0ede8ef7.pdf",
+      "local_path": "papers/BEVD101L__Electronic_Materials/2025-2026__Fall__CAT-1__C1__Vellore__0ede8ef7.pdf",
+      "subject_raw": "Electronic Materials [BEVD101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 352249,
+      "sha256": "9aa9aaccb40fd9af9d6bb3a4d38519171f5286458d99648824cd97538d1191d2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760631112023-8xkow08tx7o.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760631112023-8xkow08tx7o.jpg"
+    },
+    {
+      "_id": "68f70fcfedf9ff9e0ede8efc",
+      "filename": "2025-2026__Fall__CAT-2__C1__Vellore__0ede8efc.pdf",
+      "local_path": "papers/BEVD101L__Electronic_Materials/2025-2026__Fall__CAT-2__C1__Vellore__0ede8efc.pdf",
+      "subject_raw": "Electronic Materials [BEVD101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 366893,
+      "sha256": "dc6ebe5add6cc1f9e072a520ed111a37098b757a9d0afddf1eff8a882be97a94",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760631170277-y5qipmdh8wm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760631170277-y5qipmdh8wm.jpg"
+    },
+    {
+      "_id": "6923063dc346faa02dfcf10a",
+      "filename": "2025-2026__Fall__FAT__C1__Vellore__2dfcf10a.pdf",
+      "local_path": "papers/BEVD101L__Electronic_Materials/2025-2026__Fall__FAT__C1__Vellore__2dfcf10a.pdf",
+      "subject_raw": "Electronic Materials [BEVD101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2103577,
+      "sha256": "7ad0a6f687154ccf10f7f383df95f01dc581d890acdd2123ca08929d0c4c4e28",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763890065972-x1abpfvotd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763890065972-x1abpfvotd.jpg"
+    }
+  ]
+}
