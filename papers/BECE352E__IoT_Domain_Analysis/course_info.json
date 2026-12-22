@@ -1,0 +1,47 @@
+{
+  "course_code": "BECE352E",
+  "course_title": "IoT Domain Analysis",
+  "course_folder": "BECE352E__IoT_Domain_Analysis",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 737275,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "IoT Domain Analysis [BECE352E]"
+  ],
+  "years": {
+    "2024-2025": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "A2": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "68e9f9d4f78ccb2f44717d2d",
+      "filename": "2024-2025__Fall__FAT__A2__Vellore__44717d2d.pdf",
+      "local_path": "papers/BECE352E__IoT_Domain_Analysis/2024-2025__Fall__FAT__A2__Vellore__44717d2d.pdf",
+      "subject_raw": "IoT Domain Analysis [BECE352E]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 737275,
+      "sha256": "01eb570ee24816e2c7f90da29aad8155ebbc2470dd3b874f063843d2175acf8a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760113133175-5q8yowccen7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760113133175-5q8yowccen7.jpg"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "course_code": "BECE411L",
+  "course_title": "Cryptography & Network Security",
+  "course_folder": "BECE411L__Cryptography_and_Network_Security",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 5361885,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Cryptography & Network Security [BECE411L]"
+  ],
+  "years": {
+    "2023-2024": 1,
+    "2024-2025": 1,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2
+  },
+  "slots": {
+    "B1": 1,
+    "E2": 2
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891da07f6766a56a03f5fd5",
+      "filename": "2023-2024__Winter__CAT-1__E2__Vellore__a03f5fd5.pdf",
+      "local_path": "papers/BECE411L__Cryptography_and_Network_Security/2023-2024__Winter__CAT-1__E2__Vellore__a03f5fd5.pdf",
+      "subject_raw": "Cryptography & Network Security [BECE411L]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 982192,
+      "sha256": "f384ec6fa786d2ef816738b6f7789610460fcba4e6fba8277fa4636344171efb",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/murpgjfc096zdhpy5kdw.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/murpgjfc096zdhpy5kdw.jpg"
+    },
+    {
+      "_id": "6891da20f6766a56a03f5fd8",
+      "filename": "2024-2025__Fall__CAT-2__E2__Vellore__a03f5fd8.pdf",
+      "local_path": "papers/BECE411L__Cryptography_and_Network_Security/2024-2025__Fall__CAT-2__E2__Vellore__a03f5fd8.pdf",
+      "subject_raw": "Cryptography & Network Security [BECE411L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1091621,
+      "sha256": "1fa74d9b235ff303adf1b0a74a5a8af34d6cfc21b4ed2ff641dd4bddd3a00dae",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/q3eep82iraftdx5ja2gs.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/q3eep82iraftdx5ja2gs.jpg"
+    },
+    {
+      "_id": "69b969ab12f64c24cd2cade2",
+      "filename": "2025-2026__Winter__CAT-2__B1__Vellore__cd2cade2.pdf",
+      "local_path": "papers/BECE411L__Cryptography_and_Network_Security/2025-2026__Winter__CAT-2__B1__Vellore__cd2cade2.pdf",
+      "subject_raw": "Cryptography & Network Security [BECE411L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3288072,
+      "sha256": "ba901d78a68e983e09f76bca7084a356e7bd732b0ed1df95f87e0d1c3fe98805",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773656731816-oyu88wckso.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773656731816-oyu88wckso.jpg"
+    }
+  ]
+}

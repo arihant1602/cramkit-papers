@@ -1,0 +1,105 @@
+{
+  "course_code": "BECE409E",
+  "course_title": "Sensors Technology",
+  "course_folder": "BECE409E__Sensors_Technology",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 1031999,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Sensors Technology [BECE409E]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 3,
+    "A2": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "689f7ff39383cb7d5ca1bbf6",
+      "filename": "2024-2025__Fall__CAT-1__A1__Vellore__5ca1bbf6.pdf",
+      "local_path": "papers/BECE409E__Sensors_Technology/2024-2025__Fall__CAT-1__A1__Vellore__5ca1bbf6.pdf",
+      "subject_raw": "Sensors Technology [BECE409E]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 161620,
+      "sha256": "07d560d664035ed543a9509dafa963633ec5ced76f0f8f3914a42639f66c6e89",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/wxzvk0qz63commpuzqj6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/wxzvk0qz63commpuzqj6.jpg"
+    },
+    {
+      "_id": "6891ccdff6766a56a03f5d9c",
+      "filename": "2024-2025__Fall__CAT-2__A2__Vellore__a03f5d9c.pdf",
+      "local_path": "papers/BECE409E__Sensors_Technology/2024-2025__Fall__CAT-2__A2__Vellore__a03f5d9c.pdf",
+      "subject_raw": "Sensors Technology [BECE409E]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 202493,
+      "sha256": "8426926ef418126f5d354004b725ac41b2a0c146e3cf93c4bdebf2f8b0a5d3f9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/qrtqttjdycbvrsp2v61c.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/qrtqttjdycbvrsp2v61c.jpg"
+    },
+    {
+      "_id": "6891bcdef6766a56a03f5b11",
+      "filename": "2024-2025__Fall__FAT__A1__Vellore__a03f5b11.pdf",
+      "local_path": "papers/BECE409E__Sensors_Technology/2024-2025__Fall__FAT__A1__Vellore__a03f5b11.pdf",
+      "subject_raw": "Sensors Technology [BECE409E]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 458585,
+      "sha256": "2e15b048149f4dcf713c81c9f9c8c56ce30dc8896aae9cfd941e4edfe4bb6979",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/tvagaevlkrqtjplo1ocz.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/tvagaevlkrqtjplo1ocz.jpg"
+    },
+    {
+      "_id": "68a3887bc490ccf62dda72e0",
+      "filename": "2025-2026__Fall__CAT-1__A1__Vellore__2dda72e0.pdf",
+      "local_path": "papers/BECE409E__Sensors_Technology/2025-2026__Fall__CAT-1__A1__Vellore__2dda72e0.pdf",
+      "subject_raw": "Sensors Technology [BECE409E]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 209301,
+      "sha256": "bd64914aeb646621ec9ec3d01ea4e68545e4e29ed93b54f47fc22796075f2616",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/fltx8sb2kk09txiikhau.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/fltx8sb2kk09txiikhau.jpg"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "course_code": "BECE317L",
+  "course_title": "Wireless And Mobile Communications",
+  "course_folder": "BECE317L__Wireless_And_Mobile_Communications",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 4670315,
+  "answer_key_count": 2,
+  "raw_subjects": [
+    "Wireless And Mobile Communications [BECE317L]"
+  ],
+  "years": {
+    "2024-2025": 4,
+    "2025-2026": 1,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 2,
+    "Winter Semester": 4
+  },
+  "exams": {
+    "CAT-1": 4,
+    "CAT-2": 2
+  },
+  "slots": {
+    "B1": 5,
+    "B2": 1
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "6891d1b0f6766a56a03f5e61",
+      "filename": "2024-2025__Winter__CAT-1__B1__Vellore__a03f5e61.pdf",
+      "local_path": "papers/BECE317L__Wireless_And_Mobile_Communications/2024-2025__Winter__CAT-1__B1__Vellore__a03f5e61.pdf",
+      "subject_raw": "Wireless And Mobile Communications [BECE317L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 192329,
+      "sha256": "b4546f34a4eb9005dd4d666ea4b4b9904bc24c447453df0fba913a923e65a568",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/hqxfjxfiqolmm3sphcct.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/hqxfjxfiqolmm3sphcct.jpg"
+    },
+    {
+      "_id": "692eeb1ab079ff56b39cf9dc",
+      "filename": "2024-2025__Winter__CAT-1__B1__Vellore_AK__b39cf9dc.pdf",
+      "local_path": "papers/BECE317L__Wireless_And_Mobile_Communications/2024-2025__Winter__CAT-1__B1__Vellore_AK__b39cf9dc.pdf",
+      "subject_raw": "Wireless And Mobile Communications [BECE317L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 1103786,
+      "sha256": "aca049e88a9784479c85042c553ee552819fba21b651b0125c60c39e8623ece3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764681171646-tb4wlvjahye.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764681171646-tb4wlvjahye.jpg"
+    },
+    {
+      "_id": "6891d4a1f6766a56a03f5eed",
+      "filename": "2024-2025__Winter__CAT-1__B2__Vellore__a03f5eed.pdf",
+      "local_path": "papers/BECE317L__Wireless_And_Mobile_Communications/2024-2025__Winter__CAT-1__B2__Vellore__a03f5eed.pdf",
+      "subject_raw": "Wireless And Mobile Communications [BECE317L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 175753,
+      "sha256": "7fe39638f44ccdafb9415c55a8b604ff2211d79686134d806bfb9bb21c941f2c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/fqdxshqzqnruo6dcaibz.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/fqdxshqzqnruo6dcaibz.jpg"
+    },
+    {
+      "_id": "692eeb28b079ff56b39cf9e2",
+      "filename": "2024-2025__Winter__CAT-2__B1__Vellore__b39cf9e2.pdf",
+      "local_path": "papers/BECE317L__Wireless_And_Mobile_Communications/2024-2025__Winter__CAT-2__B1__Vellore__b39cf9e2.pdf",
+      "subject_raw": "Wireless And Mobile Communications [BECE317L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 666104,
+      "sha256": "7b3ccc7fadaf09a1bb505de8598afc07e0024ea794abe4364301837f2e85c138",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764681152324-cyckukjtrgl.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764681152324-cyckukjtrgl.jpg"
+    },
+    {
+      "_id": "69e743ade388cec9ab4edeb4",
+      "filename": "2025-2026__Fall__CAT-1__B1__Vellore_AK__ab4edeb4.pdf",
+      "local_path": "papers/BECE317L__Wireless_And_Mobile_Communications/2025-2026__Fall__CAT-1__B1__Vellore_AK__ab4edeb4.pdf",
+      "subject_raw": "Wireless And Mobile Communications [BECE317L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 850940,
+      "sha256": "31e8603ea4a85cfc418e813c380315a79cf4ff03702a6331a97a1660757a18c0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776682411683-txeb0kg440b.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776682411683-txeb0kg440b.jpg"
+    },
+    {
+      "_id": "6af9d97087cba7471bc6f717",
+      "filename": "2026-2027__Fall__CAT-2__B1__Vellore__1bc6f717.pdf",
+      "local_path": "papers/BECE317L__Wireless_And_Mobile_Communications/2026-2027__Fall__CAT-2__B1__Vellore__1bc6f717.pdf",
+      "subject_raw": "Wireless And Mobile Communications [BECE317L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1681403,
+      "sha256": "08a4304dd14b3bf2527a6d8a9934e5d3507ba72307043357c1a4d62648d73280",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794721420807-olpcikn1th.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794721420807-olpcikn1th.jpg"
+    }
+  ]
+}

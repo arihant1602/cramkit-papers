@@ -1,0 +1,47 @@
+{
+  "course_code": "BECK306L",
+  "course_title": "Digital Communication System",
+  "course_folder": "BECK306L__Digital_Communication_System",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 102778,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Digital Communication System [BECK306L]"
+  ],
+  "years": {
+    "2023-2024": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "CAT-2": 1
+  },
+  "slots": {
+    "C1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "6891c0bcf6766a56a03f5bb1",
+      "filename": "2023-2024__Fall__CAT-2__C1__Vellore__a03f5bb1.pdf",
+      "local_path": "papers/BECK306L__Digital_Communication_System/2023-2024__Fall__CAT-2__C1__Vellore__a03f5bb1.pdf",
+      "subject_raw": "Digital Communication System [BECK306L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 102778,
+      "sha256": "e97ccf9fe71667e4172cdc8b31d036d2a1a245095047268fb05074e9c752ef26",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/wvnpzin8queuh9qbppw3.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/wvnpzin8queuh9qbppw3.jpg"
+    }
+  ]
+}

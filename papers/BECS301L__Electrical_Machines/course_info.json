@@ -1,0 +1,47 @@
+{
+  "course_code": "BECS301L",
+  "course_title": "Electrical Machines",
+  "course_folder": "BECS301L__Electrical_Machines",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 276092,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Electrical Machines [BECS301L]"
+  ],
+  "years": {
+    "2024-2025": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "G2": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "69f70831800a40789cb966cb",
+      "filename": "2024-2025__Fall__FAT__G2__Vellore__9cb966cb.pdf",
+      "local_path": "papers/BECS301L__Electrical_Machines/2024-2025__Fall__FAT__G2__Vellore__9cb966cb.pdf",
+      "subject_raw": "Electrical Machines [BECS301L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 276092,
+      "sha256": "b80c26a815ed2f7ac710853d65fdb5789f655efb5795980cd343fa5e6d9a2b9c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777742006704-s2mhrelhb6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777742006704-s2mhrelhb6.jpg"
+    }
+  ]
+}

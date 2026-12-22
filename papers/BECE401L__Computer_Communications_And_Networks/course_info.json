@@ -1,0 +1,163 @@
+{
+  "course_code": "BECE401L",
+  "course_title": "Computer Communications And Networks",
+  "course_folder": "BECE401L__Computer_Communications_And_Networks",
+  "paper_count": 7,
+  "downloaded_count": 7,
+  "total_size_bytes": 5085944,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Computer Communications And Networks [BECE401L]"
+  ],
+  "years": {
+    "2024-2025": 5,
+    "2025-2026": 1,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 4,
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 5,
+    "CAT-2": 2
+  },
+  "slots": {
+    "A1": 1,
+    "A2": 1,
+    "C1": 2,
+    "C2": 2,
+    "D1": 1
+  },
+  "campuses": {
+    "Vellore": 7
+  },
+  "papers": [
+    {
+      "_id": "6891d1e0f6766a56a03f5e6a",
+      "filename": "2024-2025__Winter__CAT-1__A1__Vellore__a03f5e6a.pdf",
+      "local_path": "papers/BECE401L__Computer_Communications_And_Networks/2024-2025__Winter__CAT-1__A1__Vellore__a03f5e6a.pdf",
+      "subject_raw": "Computer Communications And Networks [BECE401L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1496897,
+      "sha256": "6037c7d397c292c51d4a2dec40118a802a69035e53df0c8f48a450976f0ed40b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/coobvoecpmngmd9dq6be.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/coobvoecpmngmd9dq6be.jpg"
+    },
+    {
+      "_id": "6891d1b8f6766a56a03f5e63",
+      "filename": "2024-2025__Winter__CAT-1__A2__Vellore__a03f5e63.pdf",
+      "local_path": "papers/BECE401L__Computer_Communications_And_Networks/2024-2025__Winter__CAT-1__A2__Vellore__a03f5e63.pdf",
+      "subject_raw": "Computer Communications And Networks [BECE401L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 188091,
+      "sha256": "0202d2200d201f817a2800e1f08cc824455087df24db86a4a979663aa2f4ae3b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ts47chdy6logr5xbi24y.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ts47chdy6logr5xbi24y.jpg"
+    },
+    {
+      "_id": "6891c131f6766a56a03f5bc5",
+      "filename": "2024-2025__Fall__CAT-1__C1__Vellore__a03f5bc5.pdf",
+      "local_path": "papers/BECE401L__Computer_Communications_And_Networks/2024-2025__Fall__CAT-1__C1__Vellore__a03f5bc5.pdf",
+      "subject_raw": "Computer Communications And Networks [BECE401L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 162835,
+      "sha256": "2d12393fa2b4ae2f7548f20f1553edf66956ad3ae5b325ad0ca5bc98222d8043",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/kz98bwfwfmk7xvblzsoe.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/kz98bwfwfmk7xvblzsoe.jpg"
+    },
+    {
+      "_id": "6891c244f6766a56a03f5bf7",
+      "filename": "2024-2025__Fall__CAT-1__C2__Vellore__a03f5bf7.pdf",
+      "local_path": "papers/BECE401L__Computer_Communications_And_Networks/2024-2025__Fall__CAT-1__C2__Vellore__a03f5bf7.pdf",
+      "subject_raw": "Computer Communications And Networks [BECE401L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 340781,
+      "sha256": "07391e580678c039a319b5740506e1d59d20f1b2086b66736daf946dd6c08d02",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/yydjri6swhlc8uqynbzm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/yydjri6swhlc8uqynbzm.jpg"
+    },
+    {
+      "_id": "68e9546ee64562a50157c76b",
+      "filename": "2024-2025__Fall__CAT-2__C2__Vellore__0157c76b.pdf",
+      "local_path": "papers/BECE401L__Computer_Communications_And_Networks/2024-2025__Fall__CAT-2__C2__Vellore__0157c76b.pdf",
+      "subject_raw": "Computer Communications And Networks [BECE401L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 755763,
+      "sha256": "21b10ec73cc2cba94c8e9dc79d56fc07191f4ca6a480718b59d99a9b015c523c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760113027477-xvzcjpl3uu.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760113027477-xvzcjpl3uu.jpg"
+    },
+    {
+      "_id": "699f770163a8ceb32ea6bf70",
+      "filename": "2025-2026__Winter__CAT-1__C1__Vellore__2ea6bf70.pdf",
+      "local_path": "papers/BECE401L__Computer_Communications_And_Networks/2025-2026__Winter__CAT-1__C1__Vellore__2ea6bf70.pdf",
+      "subject_raw": "Computer Communications And Networks [BECE401L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 334116,
+      "sha256": "54fbde410f3a0a388c088b7caf0e683b449881f8086ca6e228c2bf7f5b1db893",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1771823635267-1qahcggbqdm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1771823635267-1qahcggbqdm.jpg"
+    },
+    {
+      "_id": "6af9d99d87cba7471bc6f793",
+      "filename": "2026-2027__Fall__CAT-2__D1__Vellore__1bc6f793.pdf",
+      "local_path": "papers/BECE401L__Computer_Communications_And_Networks/2026-2027__Fall__CAT-2__D1__Vellore__1bc6f793.pdf",
+      "subject_raw": "Computer Communications And Networks [BECE401L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1807461,
+      "sha256": "77b90a8f1aae0ee8eefb67e55c7363da0ff3aee6472df9ba0ae4f3d90991f1e0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794721435588-3shh3ehzymi.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794721435588-3shh3ehzymi.jpg"
+    }
+  ]
+}

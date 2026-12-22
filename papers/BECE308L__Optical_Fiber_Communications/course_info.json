@@ -1,0 +1,86 @@
+{
+  "course_code": "BECE308L",
+  "course_title": "Optical Fiber Communications",
+  "course_folder": "BECE308L__Optical_Fiber_Communications",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 3355094,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Optical Fiber Communications [BECE308L]"
+  ],
+  "years": {
+    "2024-2025": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "B2": 1,
+    "F1": 1,
+    "F2": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68e9caabfa68cf32f7d20bf5",
+      "filename": "2024-2025__Fall__CAT-1__F2__Vellore__f7d20bf5.pdf",
+      "local_path": "papers/BECE308L__Optical_Fiber_Communications/2024-2025__Fall__CAT-1__F2__Vellore__f7d20bf5.pdf",
+      "subject_raw": "Optical Fiber Communications [BECE308L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 599147,
+      "sha256": "588ac36b44ebd5d78ff98c15bf07110f659cc02e55e4cc7e03772bb8733e1c21",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760113196614-e0v9eys7d6r.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760113196614-e0v9eys7d6r.jpg"
+    },
+    {
+      "_id": "6895a6d84aba7d070c6b09ad",
+      "filename": "2024-2025__Fall__FAT__B2__Vellore__0c6b09ad.pdf",
+      "local_path": "papers/BECE308L__Optical_Fiber_Communications/2024-2025__Fall__FAT__B2__Vellore__0c6b09ad.pdf",
+      "subject_raw": "Optical Fiber Communications [BECE308L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1499843,
+      "sha256": "6c514a2b24f303882cffbd29bbccba9053e3206d5f6fe309edb5a6c7c2c964a1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/x2kphvk9brl4xgvaq7o3.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/x2kphvk9brl4xgvaq7o3.jpg"
+    },
+    {
+      "_id": "6895a6504aba7d070c6b0996",
+      "filename": "2024-2025__Fall__FAT__F1__Vellore__0c6b0996.pdf",
+      "local_path": "papers/BECE308L__Optical_Fiber_Communications/2024-2025__Fall__FAT__F1__Vellore__0c6b0996.pdf",
+      "subject_raw": "Optical Fiber Communications [BECE308L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1256104,
+      "sha256": "9ca28593af7e1293e0685cd99fa7f22ed319921f40b46dfb0d8305581c004c6c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/neiclacd6qfvosem5vh3.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/neiclacd6qfvosem5vh3.jpg"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "course_code": "BECS201L",
+  "course_title": "Semiconductor Devices and Circuits",
+  "course_folder": "BECS201L__Semiconductor_Devices_and_Circuits",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 307281,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Semiconductor Devices and Circuits [BECS201L]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "A2": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "69fb1d1efd7c2ade86de3e79",
+      "filename": "2025-2026__Winter__CAT-1__A2__Vellore__86de3e79.pdf",
+      "local_path": "papers/BECS201L__Semiconductor_Devices_and_Circuits/2025-2026__Winter__CAT-1__A2__Vellore__86de3e79.pdf",
+      "subject_raw": "Semiconductor Devices and Circuits [BECS201L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 307281,
+      "sha256": "5ca7a7ecdd7c303515d62e0bcef2cb04c8a53f2a2f7edbd94149804b9e6127b7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777739548707-6jibhprgg3m.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777739548707-6jibhprgg3m.jpg"
+    }
+  ]
+}
