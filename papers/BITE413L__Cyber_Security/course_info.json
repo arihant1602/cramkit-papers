@@ -1,0 +1,87 @@
+{
+  "course_code": "BITE413L",
+  "course_title": "Cyber Security",
+  "course_folder": "BITE413L__Cyber_Security",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 569063,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Cyber Security [BITE413L]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "A1": 1,
+    "A2": 1,
+    "D1": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891bf30f6766a56a03f5b6e",
+      "filename": "2024-2025__Fall__FAT__A1__Vellore__a03f5b6e.pdf",
+      "local_path": "papers/BITE413L__Cyber_Security/2024-2025__Fall__FAT__A1__Vellore__a03f5b6e.pdf",
+      "subject_raw": "Cyber Security [BITE413L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 261194,
+      "sha256": "cbe31244d4494d068727869f01511b75957712428a6acb000ee367a882b80392",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/yyybn46mznamewyrl7vn.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/yyybn46mznamewyrl7vn.jpg"
+    },
+    {
+      "_id": "6891bddcf6766a56a03f5b34",
+      "filename": "2024-2025__Fall__FAT__A2__Vellore__a03f5b34.pdf",
+      "local_path": "papers/BITE413L__Cyber_Security/2024-2025__Fall__FAT__A2__Vellore__a03f5b34.pdf",
+      "subject_raw": "Cyber Security [BITE413L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 192916,
+      "sha256": "3ee801a00466f3687ad2501e0a6c0e06d86cb93b86cc6dd00e3eb2583ab023b2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/wvkdu0cnuh2pi8d7vq5k.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/wvkdu0cnuh2pi8d7vq5k.jpg"
+    },
+    {
+      "_id": "68e1066b122335ec608f69d3",
+      "filename": "2025-2026__Fall__CAT-1__D1__Vellore__608f69d3.pdf",
+      "local_path": "papers/BITE413L__Cyber_Security/2025-2026__Fall__CAT-1__D1__Vellore__608f69d3.pdf",
+      "subject_raw": "Cyber Security [BITE413L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 114953,
+      "sha256": "87421829e65a9f2375e49e728e37965045acff93736a8ba2ca59c247756335b6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/lzmwxspfss9n0yicvogm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/lzmwxspfss9n0yicvogm.jpg"
+    }
+  ]
+}

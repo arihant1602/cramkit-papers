@@ -1,0 +1,66 @@
+{
+  "course_code": "BMAT100N",
+  "course_title": "Mathematics",
+  "course_folder": "BMAT100N__Mathematics",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 1842898,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Mathematics [BMAT100N]"
+  ],
+  "years": {
+    "2024-2025": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1
+  },
+  "slots": {
+    "B2": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "69284d5f8e9533b783d17cb5",
+      "filename": "2024-2025__Fall__CAT-1__B2__Vellore__83d17cb5.pdf",
+      "local_path": "papers/BMAT100N__Mathematics/2024-2025__Fall__CAT-1__B2__Vellore__83d17cb5.pdf",
+      "subject_raw": "Mathematics [BMAT100N]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 959575,
+      "sha256": "f6d8f2e1e649187ec53be78d041ff990e84f3b662eb842ea57498866c18d4602",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764248895286-0ikhsjejdj0n.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764248895286-0ikhsjejdj0n.jpg"
+    },
+    {
+      "_id": "69284fd893c3560890f8f357",
+      "filename": "2024-2025__Fall__CAT-2__B2__Vellore__90f8f357.pdf",
+      "local_path": "papers/BMAT100N__Mathematics/2024-2025__Fall__CAT-2__B2__Vellore__90f8f357.pdf",
+      "subject_raw": "Mathematics [BMAT100N]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 883323,
+      "sha256": "27de7b1666b981b3726f7e6ed7fb73ab5837c4036a0e653df3798d2281fb8f8f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764249517810-gvtvtpv5dk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764249517810-gvtvtpv5dk.jpg"
+    }
+  ]
+}

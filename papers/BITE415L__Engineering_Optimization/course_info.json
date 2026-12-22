@@ -1,0 +1,47 @@
+{
+  "course_code": "BITE415L",
+  "course_title": "Engineering Optimization",
+  "course_folder": "BITE415L__Engineering_Optimization",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 426436,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Engineering Optimization [BITE415L]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-2": 1
+  },
+  "slots": {
+    "A2": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "69e8b8c6411483bc8a69f22c",
+      "filename": "2025-2026__Winter__CAT-2__A2__Vellore__8a69f22c.pdf",
+      "local_path": "papers/BITE415L__Engineering_Optimization/2025-2026__Winter__CAT-2__A2__Vellore__8a69f22c.pdf",
+      "subject_raw": "Engineering Optimization [BITE415L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 426436,
+      "sha256": "2dcfb6cb7dbe7a3ed85079f828edf624b39233a18f15231033a289b26a6606b0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776859334056-38r3otd5i4e.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776859334056-38r3otd5i4e.jpg"
+    }
+  ]
+}

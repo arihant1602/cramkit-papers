@@ -1,0 +1,87 @@
+{
+  "course_code": "BMAT100L",
+  "course_title": "Mathematics",
+  "course_folder": "BMAT100L__Mathematics",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1880169,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Mathematics [BMAT100L]"
+  ],
+  "years": {
+    "2022-2023": 1,
+    "2024-2025": 2
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 1,
+    "B2": 1,
+    "C1": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891cd1ff6766a56a03f5da7",
+      "filename": "2022-2023__Fall__CAT-1__C1__Vellore__a03f5da7.pdf",
+      "local_path": "papers/BMAT100L__Mathematics/2022-2023__Fall__CAT-1__C1__Vellore__a03f5da7.pdf",
+      "subject_raw": "Mathematics [BMAT100L]",
+      "year": "2022-2023",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 700744,
+      "sha256": "140c90dd1243eee643111cce6b1be7ab74769ac54cc22375d358c0d04fb27305",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/qficlxmyrqvyoi9jghtp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/qficlxmyrqvyoi9jghtp.jpg"
+    },
+    {
+      "_id": "69284c8de149e177dd916291",
+      "filename": "2024-2025__Fall__CAT-1__B2__Vellore__dd916291.pdf",
+      "local_path": "papers/BMAT100L__Mathematics/2024-2025__Fall__CAT-1__B2__Vellore__dd916291.pdf",
+      "subject_raw": "Mathematics [BMAT100L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 959575,
+      "sha256": "f6d8f2e1e649187ec53be78d041ff990e84f3b662eb842ea57498866c18d4602",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764248660690-975qy443he7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764248660690-975qy443he7.jpg"
+    },
+    {
+      "_id": "6891c7f8f6766a56a03f5cda",
+      "filename": "2024-2025__Fall__FAT__A1__Vellore__a03f5cda.pdf",
+      "local_path": "papers/BMAT100L__Mathematics/2024-2025__Fall__FAT__A1__Vellore__a03f5cda.pdf",
+      "subject_raw": "Mathematics [BMAT100L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 219850,
+      "sha256": "fe79602401278a76ca20ec1901bbdc721bc4e45cd97122302c667ba6c78846e3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/y6wapvsbih5k7chyrm2s.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/y6wapvsbih5k7chyrm2s.jpg"
+    }
+  ]
+}
