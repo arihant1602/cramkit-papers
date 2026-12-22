@@ -1,0 +1,105 @@
+{
+  "course_code": "CBS1008",
+  "course_title": "Operations Research",
+  "course_folder": "CBS1008__Operations_Research",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 4971330,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Operations Research [CBS1008]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "D1": 2,
+    "E1": 2
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "692894f1d2be1c68ee666588",
+      "filename": "2024-2025__Fall__CAT-1__E1__Vellore__ee666588.pdf",
+      "local_path": "papers/CBS1008__Operations_Research/2024-2025__Fall__CAT-1__E1__Vellore__ee666588.pdf",
+      "subject_raw": "Operations Research [CBS1008]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1923179,
+      "sha256": "1cf225ff624263de12cce23969bae1813c95710dc3648b5fae13ab3428663be5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764264202981-64zijpv3wmx.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764264202981-64zijpv3wmx.jpg"
+    },
+    {
+      "_id": "692899aa0a98c172cc5aa89b",
+      "filename": "2024-2025__Fall__FAT__E1__Vellore__cc5aa89b.pdf",
+      "local_path": "papers/CBS1008__Operations_Research/2024-2025__Fall__FAT__E1__Vellore__cc5aa89b.pdf",
+      "subject_raw": "Operations Research [CBS1008]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2313866,
+      "sha256": "fd871e00a8e6ff174e353d083c61ebd4d585f05e2bf9b09570b43b11b9ddacf7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764265370498-02oixu5wjyyw.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764265370498-02oixu5wjyyw.jpg"
+    },
+    {
+      "_id": "6929300fbdc99ed3af173ab5",
+      "filename": "2025-2026__Fall__CAT-1__D1__Vellore__af173ab5.pdf",
+      "local_path": "papers/CBS1008__Operations_Research/2025-2026__Fall__CAT-1__D1__Vellore__af173ab5.pdf",
+      "subject_raw": "Operations Research [CBS1008]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 415423,
+      "sha256": "3081ffc767e3a89edbd171e663cc44c001b7cc3201893ba09bb549cb956d121c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764266228370-a6nmltnmo46.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764266228370-a6nmltnmo46.jpg"
+    },
+    {
+      "_id": "69292ff52344780147c01ed0",
+      "filename": "2025-2026__Fall__CAT-2__D1__Vellore__47c01ed0.pdf",
+      "local_path": "papers/CBS1008__Operations_Research/2025-2026__Fall__CAT-2__D1__Vellore__47c01ed0.pdf",
+      "subject_raw": "Operations Research [CBS1008]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 318862,
+      "sha256": "666c2de21241a10c4ce24461505e64fbb37e06a0d5da92a59b9c15a8f46afb2e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764266292146-qzccih3txqk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764266292146-qzccih3txqk.jpg"
+    }
+  ]
+}

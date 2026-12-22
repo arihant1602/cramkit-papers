@@ -1,0 +1,85 @@
+{
+  "course_code": "CBS1009",
+  "course_title": "Computational Statistics",
+  "course_folder": "CBS1009__Computational_Statistics",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 7099067,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Computational Statistics [CBS1009]"
+  ],
+  "years": {
+    "2024-2025": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69289529689510a620278cd0",
+      "filename": "2024-2025__Fall__CAT-1__B1__Vellore__20278cd0.pdf",
+      "local_path": "papers/CBS1009__Computational_Statistics/2024-2025__Fall__CAT-1__B1__Vellore__20278cd0.pdf",
+      "subject_raw": "Computational Statistics [CBS1009]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2043038,
+      "sha256": "958b3252975949fa32452d50f44bdce4d66ab871a3503b2c68a65a5126e0d4c0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764264357107-s118de6r2t.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764264357107-s118de6r2t.jpg"
+    },
+    {
+      "_id": "6928972b5d78e2271a2bf4d4",
+      "filename": "2024-2025__Fall__CAT-2__B1__Vellore__1a2bf4d4.pdf",
+      "local_path": "papers/CBS1009__Computational_Statistics/2024-2025__Fall__CAT-2__B1__Vellore__1a2bf4d4.pdf",
+      "subject_raw": "Computational Statistics [CBS1009]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1533400,
+      "sha256": "bf8777924f2cf2fbccdca3d1ee065c290a5805969adf979faa42673bdc65cfe6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764264767467-d61z2jwq51.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764264767467-d61z2jwq51.jpg"
+    },
+    {
+      "_id": "692930555fc1a82dd8a6e094",
+      "filename": "2024-2025__Fall__FAT__B1__Vellore__d8a6e094.pdf",
+      "local_path": "papers/CBS1009__Computational_Statistics/2024-2025__Fall__FAT__B1__Vellore__d8a6e094.pdf",
+      "subject_raw": "Computational Statistics [CBS1009]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3522629,
+      "sha256": "6103a1d83caea3ae7f75ae9d7f6f68aa85c0544174ede3fd6f396aac2f872e33",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764265095653-8pfusrzpstt.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764265095653-8pfusrzpstt.jpg"
+    }
+  ]
+}

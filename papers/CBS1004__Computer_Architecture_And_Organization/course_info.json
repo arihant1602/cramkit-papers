@@ -1,0 +1,87 @@
+{
+  "course_code": "CBS1004",
+  "course_title": "Computer Architecture And Organization",
+  "course_folder": "CBS1004__Computer_Architecture_And_Organization",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 3616513,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Computer Architecture And Organization [CBS1004]"
+  ],
+  "years": {
+    "2023-2024": 2,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2
+  },
+  "slots": {
+    "A1": 1,
+    "F2": 2
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891d18df6766a56a03f5e5a",
+      "filename": "2023-2024__Winter__CAT-1__F2__Vellore__a03f5e5a.pdf",
+      "local_path": "papers/CBS1004__Computer_Architecture_And_Organization/2023-2024__Winter__CAT-1__F2__Vellore__a03f5e5a.pdf",
+      "subject_raw": "Computer Architecture And Organization [CBS1004]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 187221,
+      "sha256": "211505ad0014d4842bc2e3654f8a3e7bb179193473ccfbe378bc6a22c46a4df7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/zr1zbjrpblqahhif3sbk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/zr1zbjrpblqahhif3sbk.jpg"
+    },
+    {
+      "_id": "692931aa6740d43d6802df68",
+      "filename": "2023-2024__Winter__CAT-2__F2__Vellore__6802df68.pdf",
+      "local_path": "papers/CBS1004__Computer_Architecture_And_Organization/2023-2024__Winter__CAT-2__F2__Vellore__6802df68.pdf",
+      "subject_raw": "Computer Architecture And Organization [CBS1004]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 960202,
+      "sha256": "54cbd5216c271f707121cb874c1687ba693f7968625371bf7c25731bec825e38",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764265857512-8l0jigygftd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764265857512-8l0jigygftd.jpg"
+    },
+    {
+      "_id": "6929acf4c3042a7054b9d7c6",
+      "filename": "2025-2026__Fall__CAT-2__A1__Vellore__54b9d7c6.pdf",
+      "local_path": "papers/CBS1004__Computer_Architecture_And_Organization/2025-2026__Fall__CAT-2__A1__Vellore__54b9d7c6.pdf",
+      "subject_raw": "Computer Architecture And Organization [CBS1004]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2469090,
+      "sha256": "a3d01bd4452e7ae004447ec4a26549cbc2ae1b663183a18abf880a02fdb26d63",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764265914801-0p6z848r4tdf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764265914801-0p6z848r4tdf.jpg"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "course_code": "CBS1005",
+  "course_title": "Software Engineering Methodologies",
+  "course_folder": "CBS1005__Software_Engineering_Methodologies",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 11007232,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Software Engineering Methodologies [CBS1005]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 3,
+    "E1": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6928949b689510a620278cb8",
+      "filename": "2024-2025__Fall__CAT-1__C1__Vellore__20278cb8.pdf",
+      "local_path": "papers/CBS1005__Software_Engineering_Methodologies/2024-2025__Fall__CAT-1__C1__Vellore__20278cb8.pdf",
+      "subject_raw": "Software Engineering Methodologies [CBS1005]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2436152,
+      "sha256": "6816f11f32f72dc5e7d2985574f9e2abe2effb69930f31385049c59d4efedd33",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764264133440-ibiowmdnrlo.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764264133440-ibiowmdnrlo.jpg"
+    },
+    {
+      "_id": "692895f866d2fa76aed6e701",
+      "filename": "2024-2025__Fall__CAT-2__C1__Vellore__aed6e701.pdf",
+      "local_path": "papers/CBS1005__Software_Engineering_Methodologies/2024-2025__Fall__CAT-2__C1__Vellore__aed6e701.pdf",
+      "subject_raw": "Software Engineering Methodologies [CBS1005]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3534088,
+      "sha256": "a18d785e0bba00e98d7bbf1a10b4ef004d5a998cd6ce493a84fda7bd4dfb05af",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764264619254-si2sd62ngc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764264619254-si2sd62ngc.jpg"
+    },
+    {
+      "_id": "692899860a98c172cc5aa888",
+      "filename": "2024-2025__Fall__FAT__C1__Vellore__cc5aa888.pdf",
+      "local_path": "papers/CBS1005__Software_Engineering_Methodologies/2024-2025__Fall__FAT__C1__Vellore__cc5aa888.pdf",
+      "subject_raw": "Software Engineering Methodologies [CBS1005]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2799996,
+      "sha256": "9212b511058213e9515c63f1328bd4cab5933f7bf7c5ed9e689eaae36bfab850",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764265288266-6xjoy7a7jte.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764265288266-6xjoy7a7jte.jpg"
+    },
+    {
+      "_id": "6929ac70c46028a1ea82b74e",
+      "filename": "2025-2026__Fall__CAT-2__E1__Vellore__ea82b74e.pdf",
+      "local_path": "papers/CBS1005__Software_Engineering_Methodologies/2025-2026__Fall__CAT-2__E1__Vellore__ea82b74e.pdf",
+      "subject_raw": "Software Engineering Methodologies [CBS1005]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2236996,
+      "sha256": "ca01b0fe1c89f229d197f9966eddeadca855b2330ce5221197fbed3d1686758c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764265781272-45btaz243el.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764265781272-45btaz243el.jpg"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "course_code": "CBS1006",
+  "course_title": "Principles of Operating Systems",
+  "course_folder": "CBS1006__Principles_of_Operating_Systems",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 12274464,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Principles of Operating Systems  [CBS1006]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 5
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "C1": 2,
+    "F1": 3
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "692896906981174676adbaeb",
+      "filename": "2024-2025__Fall__CAT-1__F1__Vellore__76adbaeb.pdf",
+      "local_path": "papers/CBS1006__Principles_of_Operating_Systems/2024-2025__Fall__CAT-1__F1__Vellore__76adbaeb.pdf",
+      "subject_raw": "Principles of Operating Systems  [CBS1006]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2600576,
+      "sha256": "9746aaa145805b1da6b615ed318f4eb585d75b0ba141829c981a8f5ea21ee7eb",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764264424699-ye6gnbxqik.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764264424699-ye6gnbxqik.jpg"
+    },
+    {
+      "_id": "692898d566d2fa76aed6e710",
+      "filename": "2024-2025__Fall__CAT-2__F1__Vellore__aed6e710.pdf",
+      "local_path": "papers/CBS1006__Principles_of_Operating_Systems/2024-2025__Fall__CAT-2__F1__Vellore__aed6e710.pdf",
+      "subject_raw": "Principles of Operating Systems  [CBS1006]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2963655,
+      "sha256": "f4b9bec67c04a38882af9cbaed23a9e88af0ddacb2f3eb3be1cfa02bfa08af0e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764264904039-3i39aipex1f.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764264904039-3i39aipex1f.jpg"
+    },
+    {
+      "_id": "692930725fc1a82dd8a6e09a",
+      "filename": "2024-2025__Fall__FAT__F1__Vellore__d8a6e09a.pdf",
+      "local_path": "papers/CBS1006__Principles_of_Operating_Systems/2024-2025__Fall__FAT__F1__Vellore__d8a6e09a.pdf",
+      "subject_raw": "Principles of Operating Systems  [CBS1006]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3541835,
+      "sha256": "0e3c2376953f19883763daec5254f7b91ba8a8172bd7bc78cc707acd2bcb8c69",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764265436557-1rsvqsmas7t.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764265436557-1rsvqsmas7t.jpg"
+    },
+    {
+      "_id": "69293028bdc99ed3af173abb",
+      "filename": "2025-2026__Fall__CAT-2__C1__Vellore__af173abb.pdf",
+      "local_path": "papers/CBS1006__Principles_of_Operating_Systems/2025-2026__Fall__CAT-2__C1__Vellore__af173abb.pdf",
+      "subject_raw": "Principles of Operating Systems  [CBS1006]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 363700,
+      "sha256": "b4a6685a6955a645503a0482f7500418a2d6c629bf52c271b183fd02eef1d05b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764266161164-9p68rzh7agn.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764266161164-9p68rzh7agn.jpg"
+    },
+    {
+      "_id": "6929b3c7c46028a1ea82b825",
+      "filename": "2025-2026__Fall__FAT__C1__Vellore__ea82b825.pdf",
+      "local_path": "papers/CBS1006__Principles_of_Operating_Systems/2025-2026__Fall__FAT__C1__Vellore__ea82b825.pdf",
+      "subject_raw": "Principles of Operating Systems  [CBS1006]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2804698,
+      "sha256": "ce7fbadb13e17b7eca1f835d62da8704f26631329f246514acb8faff0990bf1c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764265972781-dn5rx3v17gs.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764265972781-dn5rx3v17gs.jpg"
+    }
+  ]
+}

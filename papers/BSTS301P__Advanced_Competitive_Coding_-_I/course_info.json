@@ -1,0 +1,85 @@
+{
+  "course_code": "BSTS301P",
+  "course_title": "Advanced Competitive Coding - I",
+  "course_folder": "BSTS301P__Advanced_Competitive_Coding_-_I",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 5451217,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Advanced Competitive Coding - I [BSTS301P]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 3
+  },
+  "slots": {
+    "A1": 1,
+    "B1": 1,
+    "C1": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68a5b40692ec2641262c792f",
+      "filename": "2025-2026__Fall__CAT-1__A1__Vellore_AK__262c792f.pdf",
+      "local_path": "papers/BSTS301P__Advanced_Competitive_Coding_-_I/2025-2026__Fall__CAT-1__A1__Vellore_AK__262c792f.pdf",
+      "subject_raw": "Advanced Competitive Coding - I [BSTS301P]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 2539006,
+      "sha256": "249f30c68d948307a8f641f364c4b40f9d3c3c133b32645cd198adcfbbd1d961",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/mv60cphkbfskhl1zy2a9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/mv60cphkbfskhl1zy2a9.jpg"
+    },
+    {
+      "_id": "68a5b52e92ec2641262c79b9",
+      "filename": "2025-2026__Fall__CAT-1__B1__Vellore__262c79b9.pdf",
+      "local_path": "papers/BSTS301P__Advanced_Competitive_Coding_-_I/2025-2026__Fall__CAT-1__B1__Vellore__262c79b9.pdf",
+      "subject_raw": "Advanced Competitive Coding - I [BSTS301P]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2173629,
+      "sha256": "40c4455b000d1c3e730f2d5e46a0fd2704cdd1a45fd764e55011d23ed29c24d7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/lyjjfp9jay42fxbflroe.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/lyjjfp9jay42fxbflroe.jpg"
+    },
+    {
+      "_id": "68a5b52492ec2641262c79a9",
+      "filename": "2025-2026__Fall__CAT-1__C1__Vellore__262c79a9.pdf",
+      "local_path": "papers/BSTS301P__Advanced_Competitive_Coding_-_I/2025-2026__Fall__CAT-1__C1__Vellore__262c79a9.pdf",
+      "subject_raw": "Advanced Competitive Coding - I [BSTS301P]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 738582,
+      "sha256": "d65779ebaa5d75035fd6b58f2c899c8e6981dc27ab978ea2063119cef73a35da",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/suwwfdxbsk3mfp1pse54.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/suwwfdxbsk3mfp1pse54.jpg"
+    }
+  ]
+}
