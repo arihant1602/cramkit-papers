@@ -1,0 +1,66 @@
+{
+  "course_code": "UCSC101L",
+  "course_title": "Programming In Python",
+  "course_folder": "UCSC101L__Programming_In_Python",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 5616046,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Programming In Python [UCSC101L]"
+  ],
+  "years": {
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "D1": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "69e4c7741557de96cfec2586",
+      "filename": "2025-2026__Fall__CAT-1__D1__Vellore__cfec2586.pdf",
+      "local_path": "papers/UCSC101L__Programming_In_Python/2025-2026__Fall__CAT-1__D1__Vellore__cfec2586.pdf",
+      "subject_raw": "Programming In Python [UCSC101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4095121,
+      "sha256": "5e40b148d943da9478907d65de12d9bc728d7d7c53f15f91584ec7f40c1f48e3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776495059539-j7y63q28e8h.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776495059539-j7y63q28e8h.jpg"
+    },
+    {
+      "_id": "699b35c2722a6234497ad2b5",
+      "filename": "2025-2026__Fall__FAT__D1__Vellore__497ad2b5.pdf",
+      "local_path": "papers/UCSC101L__Programming_In_Python/2025-2026__Fall__FAT__D1__Vellore__497ad2b5.pdf",
+      "subject_raw": "Programming In Python [UCSC101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1520925,
+      "sha256": "59bffaa0be997a4ec5159316ef5ccf6b0a31d7705464a3011e6ec46c67932f70",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1765126337981-r56r360hias.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1765126337981-r56r360hias.jpg"
+    }
+  ]
+}

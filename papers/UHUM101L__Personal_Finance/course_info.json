@@ -1,0 +1,67 @@
+{
+  "course_code": "UHUM101L",
+  "course_title": "Personal Finance",
+  "course_folder": "UHUM101L__Personal_Finance",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 766263,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Personal Finance [UHUM101L]"
+  ],
+  "years": {
+    "2024-2025": 1,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "FAT": 2
+  },
+  "slots": {
+    "B2": 1,
+    "C1": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6891c400f6766a56a03f5c41",
+      "filename": "2024-2025__Fall__FAT__C1__Vellore__a03f5c41.pdf",
+      "local_path": "papers/UHUM101L__Personal_Finance/2024-2025__Fall__FAT__C1__Vellore__a03f5c41.pdf",
+      "subject_raw": "Personal Finance [UHUM101L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 623413,
+      "sha256": "6ec04a2c0d9b4524afb24f5230e7b3eab7f78b402c46c2dccdb47d630296fd49",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ai5vh9vieif1seaz0czt.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ai5vh9vieif1seaz0czt.jpg"
+    },
+    {
+      "_id": "6922de28b14cc2affc6d3463",
+      "filename": "2025-2026__Fall__FAT__B2__Vellore__fc6d3463.pdf",
+      "local_path": "papers/UHUM101L__Personal_Finance/2025-2026__Fall__FAT__B2__Vellore__fc6d3463.pdf",
+      "subject_raw": "Personal Finance [UHUM101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 142850,
+      "sha256": "01ce8862ea6f8b7d0f736bf2b0b065471a5f38206808a296c14578baa2266c25",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763740767534-jsklc6bizb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763740767534-jsklc6bizb.jpg"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "course_code": "UGER101L",
+  "course_title": "German",
+  "course_folder": "UGER101L__German",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 2376229,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "German [UGER101L]"
+  ],
+  "years": {
+    "2024-2025": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6891c205f6766a56a03f5bec",
+      "filename": "2024-2025__Fall__CAT-1__A1__Vellore__a03f5bec.pdf",
+      "local_path": "papers/UGER101L__German/2024-2025__Fall__CAT-1__A1__Vellore__a03f5bec.pdf",
+      "subject_raw": "German [UGER101L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 352196,
+      "sha256": "f22afe1dce7dcf6d93acc582c6d4ee99bd76a845e4f87a8840385b0ad6869047",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/unpac5yt8jwyphekhptt.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/unpac5yt8jwyphekhptt.jpg"
+    },
+    {
+      "_id": "6891bdfef6766a56a03f5b3a",
+      "filename": "2024-2025__Fall__FAT__A1__Vellore__a03f5b3a.pdf",
+      "local_path": "papers/UGER101L__German/2024-2025__Fall__FAT__A1__Vellore__a03f5b3a.pdf",
+      "subject_raw": "German [UGER101L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2024033,
+      "sha256": "50bbd992e18e4ac0847572b2146367a7f3a31e5ec9700ea6aec8469beca604fb",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/vqkc1oqlflhevozvsf4f.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/vqkc1oqlflhevozvsf4f.jpg"
+    }
+  ]
+}

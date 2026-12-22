@@ -1,0 +1,85 @@
+{
+  "course_code": "UFRE102L",
+  "course_title": "French",
+  "course_folder": "UFRE102L__French",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1914806,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "French [UFRE102L]"
+  ],
+  "years": {
+    "2024-2025": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "A1": 1,
+    "A2": 2
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891c459f6766a56a03f5c4f",
+      "filename": "2024-2025__Fall__CAT-2__A2__Vellore__a03f5c4f.pdf",
+      "local_path": "papers/UFRE102L__French/2024-2025__Fall__CAT-2__A2__Vellore__a03f5c4f.pdf",
+      "subject_raw": "French [UFRE102L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 440111,
+      "sha256": "6686b86cf6717cbeba0f77c7892b569004f4d67f466dd11fa49d7717fa94b076",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/et1ddhtszgm8krp89kyq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/et1ddhtszgm8krp89kyq.jpg"
+    },
+    {
+      "_id": "6891c38ef6766a56a03f5c2e",
+      "filename": "2024-2025__Fall__FAT__A1__Vellore__a03f5c2e.pdf",
+      "local_path": "papers/UFRE102L__French/2024-2025__Fall__FAT__A1__Vellore__a03f5c2e.pdf",
+      "subject_raw": "French [UFRE102L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1296840,
+      "sha256": "a983172c3608352776cbcb76e7972ec1768987fbf61f5b03d03551b5928158f2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/d7xt6p2tuhomdx7ftlew.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/d7xt6p2tuhomdx7ftlew.jpg"
+    },
+    {
+      "_id": "6891bd0af6766a56a03f5b18",
+      "filename": "2024-2025__Fall__FAT__A2__Vellore__a03f5b18.pdf",
+      "local_path": "papers/UFRE102L__French/2024-2025__Fall__FAT__A2__Vellore__a03f5b18.pdf",
+      "subject_raw": "French [UFRE102L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 177855,
+      "sha256": "9a8c4af93d687fd570ab1b2696dc8645bcea7ba10bba7694a57abd6cff56ec54",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/nvwdpafr2kmpjygjhh8b.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/nvwdpafr2kmpjygjhh8b.jpg"
+    }
+  ]
+}

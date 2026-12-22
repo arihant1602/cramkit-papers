@@ -1,0 +1,87 @@
+{
+  "course_code": "USSC101L",
+  "course_title": "Indian Constitution",
+  "course_folder": "USSC101L__Indian_Constitution",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1816468,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Indian Constitution [USSC 101L]",
+    "Indian Constitution [USSC101L]"
+  ],
+  "years": {
+    "2024-2025": 1,
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2
+  },
+  "slots": {
+    "B2": 2,
+    "E1": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69c21d2fdfd053dd09066552",
+      "filename": "2025-2026__Winter__CAT-1__B2__Vellore__09066552.pdf",
+      "local_path": "papers/USSC101L__Indian_Constitution/2025-2026__Winter__CAT-1__B2__Vellore__09066552.pdf",
+      "subject_raw": "Indian Constitution [USSC 101L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 165385,
+      "sha256": "78440a637f8832b4a5c165d57b7c32ea143bc12b468ec643c17357fcf4caa3c2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773929052500-9asy19m2uc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773929052500-9asy19m2uc.jpg"
+    },
+    {
+      "_id": "6891d8e6f6766a56a03f5fa4",
+      "filename": "2024-2025__Winter__CAT-2__E1__Vellore__a03f5fa4.pdf",
+      "local_path": "papers/USSC101L__Indian_Constitution/2024-2025__Winter__CAT-2__E1__Vellore__a03f5fa4.pdf",
+      "subject_raw": "Indian Constitution [USSC101L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1548164,
+      "sha256": "7fef356d653b0ac43fedd3416140019dfd57ed450136793ac51d3f466f5d348f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/hij9ozc9bjsxlyfzxhyx.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/hij9ozc9bjsxlyfzxhyx.jpg"
+    },
+    {
+      "_id": "69c21d0cdfd053dd0906654a",
+      "filename": "2025-2026__Winter__CAT-2__B2__Vellore__0906654a.pdf",
+      "local_path": "papers/USSC101L__Indian_Constitution/2025-2026__Winter__CAT-2__B2__Vellore__0906654a.pdf",
+      "subject_raw": "Indian Constitution [USSC101L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 102919,
+      "sha256": "8d5048e8b03bd5e9c96a49c47db92b137b1b488baf1a93241b114591456d3e6a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773928959064-409hbeaslpl.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773928959064-409hbeaslpl.jpg"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "course_code": "UENG101L",
+  "course_title": "Effective English Communication",
+  "course_folder": "UENG101L__Effective_English_Communication",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 7724818,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Effective English Communication [UENG101L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69e4c7128cd2df0a8007a79e",
+      "filename": "2025-2026__Fall__CAT-1__B1__Vellore__8007a79e.pdf",
+      "local_path": "papers/UENG101L__Effective_English_Communication/2025-2026__Fall__CAT-1__B1__Vellore__8007a79e.pdf",
+      "subject_raw": "Effective English Communication [UENG101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4094869,
+      "sha256": "abdb882fd833393744ddb8156830b832e5c09d5774058d9bac278b738ee95030",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776494842576-uyrgeeui4lg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776494842576-uyrgeeui4lg.jpg"
+    },
+    {
+      "_id": "68e55b3c28b114237e23778b",
+      "filename": "2025-2026__Fall__CAT-2__B1__Vellore__7e23778b.pdf",
+      "local_path": "papers/UENG101L__Effective_English_Communication/2025-2026__Fall__CAT-2__B1__Vellore__7e23778b.pdf",
+      "subject_raw": "Effective English Communication [UENG101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 326238,
+      "sha256": "7067327e9d83a5f45e0de0c5f0f8b92ab42649c901ad2ca70a80064df2897d4f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759857535515-s5kaylx4xk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759857535515-s5kaylx4xk.jpg"
+    },
+    {
+      "_id": "697cd0b932d9531d8fd0e5b6",
+      "filename": "2025-2026__Fall__FAT__B1__Vellore__8fd0e5b6.pdf",
+      "local_path": "papers/UENG101L__Effective_English_Communication/2025-2026__Fall__FAT__B1__Vellore__8fd0e5b6.pdf",
+      "subject_raw": "Effective English Communication [UENG101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3303711,
+      "sha256": "479949df9aef379cf14a10385bfed9480ee0ab33e4a450e2d6a68c58e6439d14",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1765125369459-k7n7guadwvg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1765125369459-k7n7guadwvg.jpg"
+    }
+  ]
+}
