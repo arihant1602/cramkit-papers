@@ -1,0 +1,88 @@
+{
+  "course_code": "BHUM109L",
+  "course_title": "Social Work And Sustainability",
+  "course_folder": "BHUM109L__Social_Work_And_Sustainability",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1335347,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Social Work And Sustainability [BHUM109L]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 1,
+    "C2": 1,
+    "D2": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891d2b6f6766a56a03f5e92",
+      "filename": "2024-2025__Winter__CAT-1__D2__Vellore__a03f5e92.pdf",
+      "local_path": "papers/BHUM109L__Social_Work_And_Sustainability/2024-2025__Winter__CAT-1__D2__Vellore__a03f5e92.pdf",
+      "subject_raw": "Social Work And Sustainability [BHUM109L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1064789,
+      "sha256": "14123cd0265e51555e26d2befebf8660f468d80e9dbb59ddbcae2ad51d450fee",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/rrycttjxvod55qycyhdb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/rrycttjxvod55qycyhdb.jpg"
+    },
+    {
+      "_id": "6891d2f2f6766a56a03f5e9e",
+      "filename": "2024-2025__Winter__CAT-2__C1__Vellore__a03f5e9e.pdf",
+      "local_path": "papers/BHUM109L__Social_Work_And_Sustainability/2024-2025__Winter__CAT-2__C1__Vellore__a03f5e9e.pdf",
+      "subject_raw": "Social Work And Sustainability [BHUM109L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 160204,
+      "sha256": "de5ad2de12dd3ee46ec3d4aebee2c5607f4c37b5e8879f5eef1d22d2889d18b0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/bq7cwhumy3qdnsvlthwy.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/bq7cwhumy3qdnsvlthwy.jpg"
+    },
+    {
+      "_id": "6891d730f6766a56a03f5f5e",
+      "filename": "2025-2026__Winter__FAT__C2__Vellore__a03f5f5e.pdf",
+      "local_path": "papers/BHUM109L__Social_Work_And_Sustainability/2025-2026__Winter__FAT__C2__Vellore__a03f5f5e.pdf",
+      "subject_raw": "Social Work And Sustainability [BHUM109L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 110354,
+      "sha256": "af0272a4cd665dba67d41912bccd1966f7faed864a15f3399da024cc737a3336",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/qkr5qttao9xbr7uqknwt.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/qkr5qttao9xbr7uqknwt.jpg"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "course_code": "BHUM110L",
+  "course_title": "Cognitive Psychology",
+  "course_folder": "BHUM110L__Cognitive_Psychology",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 6211279,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Cognitive Psychology [BHUM110L]"
+  ],
+  "years": {
+    "2024-2025": 1,
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 2,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2
+  },
+  "slots": {
+    "A2": 1,
+    "D2": 1,
+    "E1": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68e7a0b8ae5aaa281120db87",
+      "filename": "2024-2025__Winter__CAT-2__D2__Vellore__1120db87.pdf",
+      "local_path": "papers/BHUM110L__Cognitive_Psychology/2024-2025__Winter__CAT-2__D2__Vellore__1120db87.pdf",
+      "subject_raw": "Cognitive Psychology [BHUM110L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3147452,
+      "sha256": "e322be3ba221b03da86292613dfe0f49275fb1352fc572dc8f4b55c5b4222924",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760005844033-gz4jmgdc9jt.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760005844033-gz4jmgdc9jt.jpg"
+    },
+    {
+      "_id": "68a374aaf1bbfd887c99d601",
+      "filename": "2025-2026__Fall__CAT-1__A2__Vellore__7c99d601.pdf",
+      "local_path": "papers/BHUM110L__Cognitive_Psychology/2025-2026__Fall__CAT-1__A2__Vellore__7c99d601.pdf",
+      "subject_raw": "Cognitive Psychology [BHUM110L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 142613,
+      "sha256": "dffc5243ffc7a5896ac6c19f5ece30262dc78fb09642592e1edbb652b9bfe526",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/hrpdavhmrh1tmxxnaw4r.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/hrpdavhmrh1tmxxnaw4r.jpg"
+    },
+    {
+      "_id": "68e7a09fae5aaa281120db82",
+      "filename": "2025-2026__Fall__CAT-2__E1__Vellore__1120db82.pdf",
+      "local_path": "papers/BHUM110L__Cognitive_Psychology/2025-2026__Fall__CAT-2__E1__Vellore__1120db82.pdf",
+      "subject_raw": "Cognitive Psychology [BHUM110L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2921214,
+      "sha256": "fd2955ddb3cdfe396b57a6faf008dab2bdc50b1357d508f7a3c75fcf690bb070",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760005730054-xndyl4le4ck.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760005730054-xndyl4le4ck.jpg"
+    }
+  ]
+}

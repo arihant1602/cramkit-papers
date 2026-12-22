@@ -1,0 +1,47 @@
+{
+  "course_code": "BHUM218L",
+  "course_title": "Financial Management",
+  "course_folder": "BHUM218L__Financial_Management",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 634702,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Financial Management [BHUM218L]"
+  ],
+  "years": {
+    "2024-2025": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "D2": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "6891c50ef6766a56a03f5c69",
+      "filename": "2024-2025__Fall__FAT__D2__Vellore__a03f5c69.pdf",
+      "local_path": "papers/BHUM218L__Financial_Management/2024-2025__Fall__FAT__D2__Vellore__a03f5c69.pdf",
+      "subject_raw": "Financial Management [BHUM218L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 634702,
+      "sha256": "b54ef45fad9bb9bfd9f01dc742f9f3d2a020af807558d0fe641d5dd87e7f03e6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/mm5cjhznpfjqlkykyxqb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/mm5cjhznpfjqlkykyxqb.jpg"
+    }
+  ]
+}

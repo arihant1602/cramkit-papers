@@ -1,0 +1,87 @@
+{
+  "course_code": "BHUM214L",
+  "course_title": "Political Science",
+  "course_folder": "BHUM214L__Political_Science",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 891962,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Political Science [BHUM214L]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 2,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "B2": 2,
+    "D2": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891dca9f6766a56a03f6049",
+      "filename": "2024-2025__Fall__CAT-2__B2__Vellore__a03f6049.pdf",
+      "local_path": "papers/BHUM214L__Political_Science/2024-2025__Fall__CAT-2__B2__Vellore__a03f6049.pdf",
+      "subject_raw": "Political Science [BHUM214L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 590693,
+      "sha256": "d3bbe7e5e357983175ed8f1e7e67c3ba8e9e66bfb9ec12f8146878fb5047dd6e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ejdbxwhmesh1fyc8ejol.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ejdbxwhmesh1fyc8ejol.jpg"
+    },
+    {
+      "_id": "6891d7f2f6766a56a03f5f7d",
+      "filename": "2024-2025__Fall__FAT__D2__Vellore__a03f5f7d.pdf",
+      "local_path": "papers/BHUM214L__Political_Science/2024-2025__Fall__FAT__D2__Vellore__a03f5f7d.pdf",
+      "subject_raw": "Political Science [BHUM214L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 178946,
+      "sha256": "42cfeef35c696d9394f6bce945f68a160562cf417b02d11e9eacd21836c68eaa",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/dm6wscw5l2w6jdknjuo9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/dm6wscw5l2w6jdknjuo9.jpg"
+    },
+    {
+      "_id": "6891d743f6766a56a03f5f62",
+      "filename": "2025-2026__Winter__FAT__B2__Vellore__a03f5f62.pdf",
+      "local_path": "papers/BHUM214L__Political_Science/2025-2026__Winter__FAT__B2__Vellore__a03f5f62.pdf",
+      "subject_raw": "Political Science [BHUM214L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 122323,
+      "sha256": "c56f64af9e2e5a60fc01224ea97c88ce98aa2f46b0ed6f1770dd5667ee62df57",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/meh2wqrhmexlrolbgjxh.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/meh2wqrhmexlrolbgjxh.jpg"
+    }
+  ]
+}
