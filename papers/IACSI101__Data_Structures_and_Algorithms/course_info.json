@@ -1,0 +1,67 @@
+{
+  "course_code": "IACSI101",
+  "course_title": "Data Structures and Algorithms",
+  "course_folder": "IACSI101__Data_Structures_and_Algorithms",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 3247460,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Data Structures and Algorithms [IACSI101]"
+  ],
+  "years": {
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "E1": 1,
+    "E2": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "69ce129f5ce1946a26d7ebe6",
+      "filename": "2025-2026__Winter__CAT-2__E2__Vellore__26d7ebe6.pdf",
+      "local_path": "papers/IACSI101__Data_Structures_and_Algorithms/2025-2026__Winter__CAT-2__E2__Vellore__26d7ebe6.pdf",
+      "subject_raw": "Data Structures and Algorithms [IACSI101]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2078381,
+      "sha256": "080bd1a4e62ae4fd0f7a9d172b1aa3882960a418f88089a28988f87d21cb01c2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774064799907-zw08r6senra.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774064799907-zw08r6senra.jpg"
+    },
+    {
+      "_id": "69fb1caad4914ba863b699a8",
+      "filename": "2025-2026__Winter__FAT__E1__Vellore__63b699a8.pdf",
+      "local_path": "papers/IACSI101__Data_Structures_and_Algorithms/2025-2026__Winter__FAT__E1__Vellore__63b699a8.pdf",
+      "subject_raw": "Data Structures and Algorithms [IACSI101]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1169079,
+      "sha256": "bd0965099b8c5b49e78af4fb27315db8cfbbcdb25f2e49db046ee827ddae906b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777996986071-9kaykcymjah.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777996986071-9kaykcymjah.jpg"
+    }
+  ]
+}

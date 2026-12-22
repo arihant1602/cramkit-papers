@@ -1,0 +1,160 @@
+{
+  "course_code": "IACSE201",
+  "course_title": "Structured and Object Oriented Programming",
+  "course_folder": "IACSE201__Structured_and_Object_Oriented_Programming",
+  "paper_count": 7,
+  "downloaded_count": 7,
+  "total_size_bytes": 10518540,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Structured and Object Oriented Programming [IACSE201]",
+    "Structured and Object-Oriented Programming [IACSE201]"
+  ],
+  "years": {
+    "2025-2026": 7
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 6
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 3,
+    "FAT": 3
+  },
+  "slots": {
+    "D1": 4,
+    "D2": 3
+  },
+  "campuses": {
+    "Vellore": 7
+  },
+  "papers": [
+    {
+      "_id": "6a0390df5b051c3f4c7704ac",
+      "filename": "2025-2026__Winter__CAT-1__D1__Vellore__4c7704ac.pdf",
+      "local_path": "papers/IACSE201__Structured_and_Object_Oriented_Programming/2025-2026__Winter__CAT-1__D1__Vellore__4c7704ac.pdf",
+      "subject_raw": "Structured and Object Oriented Programming [IACSE201]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1309526,
+      "sha256": "f6cf1e1d22739304592655036cfa914a3400e3d7c89afba43d02c5ea70a74a41",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778269038364-4bg8ydsd2il.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778269038364-4bg8ydsd2il.jpg"
+    },
+    {
+      "_id": "6a038fdb5b051c3f4c76fc3d",
+      "filename": "2025-2026__Winter__CAT-2__D1__Vellore__4c76fc3d.pdf",
+      "local_path": "papers/IACSE201__Structured_and_Object_Oriented_Programming/2025-2026__Winter__CAT-2__D1__Vellore__4c76fc3d.pdf",
+      "subject_raw": "Structured and Object Oriented Programming [IACSE201]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1318452,
+      "sha256": "6aa4587ebbdb0dbbd243e7899822364561f79a8622ebf7d9eec4912fac9d187c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778269060766-fq0dgtiwtmt.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778269060766-fq0dgtiwtmt.jpg"
+    },
+    {
+      "_id": "69ef36fc3420566c73350865",
+      "filename": "2025-2026__Winter__CAT-2__D2__Vellore__73350865.pdf",
+      "local_path": "papers/IACSE201__Structured_and_Object_Oriented_Programming/2025-2026__Winter__CAT-2__D2__Vellore__73350865.pdf",
+      "subject_raw": "Structured and Object Oriented Programming [IACSE201]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2761553,
+      "sha256": "fc409a2dc46c9a31f5b47fe292f33d20e9c1219154fb604aea8378dcc1d455c2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777223077673-o1q95g7s4i.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777223077673-o1q95g7s4i.jpg"
+    },
+    {
+      "_id": "69f8d0ac995578f9d182fece",
+      "filename": "2025-2026__Winter__FAT__D1__Vellore__d182fece.pdf",
+      "local_path": "papers/IACSE201__Structured_and_Object_Oriented_Programming/2025-2026__Winter__FAT__D1__Vellore__d182fece.pdf",
+      "subject_raw": "Structured and Object Oriented Programming [IACSE201]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 224227,
+      "sha256": "4687a2e272b355b7ff4cf70936dee52e5cc5fa68352c22a8500d0ca060019978",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777650576790-xv53do41lwi.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777650576790-xv53do41lwi.jpg"
+    },
+    {
+      "_id": "6a03905d5b051c3f4c76fea3",
+      "filename": "2025-2026__Fall__FAT__D1__Vellore__4c76fea3.pdf",
+      "local_path": "papers/IACSE201__Structured_and_Object_Oriented_Programming/2025-2026__Fall__FAT__D1__Vellore__4c76fea3.pdf",
+      "subject_raw": "Structured and Object Oriented Programming [IACSE201]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1670641,
+      "sha256": "80a6df1ce71544ff9b93d67605d6a925b3f7e8a4262082a4224f1c1247e5286e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778269094082-y1y7pizaym.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778269094082-y1y7pizaym.jpg"
+    },
+    {
+      "_id": "69fb877bdc28f2d3d200a0b4",
+      "filename": "2025-2026__Winter__FAT__D2__Vellore__d200a0b4.pdf",
+      "local_path": "papers/IACSE201__Structured_and_Object_Oriented_Programming/2025-2026__Winter__FAT__D2__Vellore__d200a0b4.pdf",
+      "subject_raw": "Structured and Object Oriented Programming [IACSE201]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1683568,
+      "sha256": "85de7f5643ef5350046f403bd44a2a92a60758184faff3f20474ac6c59ea2bd6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778090891307-1gr803936g6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778090891307-1gr803936g6.jpg"
+    },
+    {
+      "_id": "69ce12b35ce1946a26d7ebee",
+      "filename": "2025-2026__Winter__CAT-2__D2__Vellore__26d7ebee.pdf",
+      "local_path": "papers/IACSE201__Structured_and_Object_Oriented_Programming/2025-2026__Winter__CAT-2__D2__Vellore__26d7ebee.pdf",
+      "subject_raw": "Structured and Object-Oriented Programming [IACSE201]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1550573,
+      "sha256": "18bcb37b585097c4f31009cc5cc73bd1808ace263110332aa57f6a1cd8d57602",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774065056530-ng3ysbjcgi.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774065056530-ng3ysbjcgi.jpg"
+    }
+  ]
+}

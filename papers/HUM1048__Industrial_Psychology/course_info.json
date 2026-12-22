@@ -1,0 +1,85 @@
+{
+  "course_code": "HUM1048",
+  "course_title": "Industrial Psychology",
+  "course_folder": "HUM1048__Industrial_Psychology",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 3231236,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Industrial Psychology [HUM1048]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "G2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69fb8746dc28f2d3d200a07b",
+      "filename": "2025-2026__Winter__CAT-1__G2__Vellore__d200a07b.pdf",
+      "local_path": "papers/HUM1048__Industrial_Psychology/2025-2026__Winter__CAT-1__G2__Vellore__d200a07b.pdf",
+      "subject_raw": "Industrial Psychology [HUM1048]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 118731,
+      "sha256": "f459927326e8e03e60ad0a95aefd0822acdf12e395de44d62d5af95ba29b8d38",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778071905458-kltazxg3ss.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778071905458-kltazxg3ss.jpg"
+    },
+    {
+      "_id": "69ceba5665cc48cf6b4f22f0",
+      "filename": "2025-2026__Winter__CAT-2__G2__Vellore__6b4f22f0.pdf",
+      "local_path": "papers/HUM1048__Industrial_Psychology/2025-2026__Winter__CAT-2__G2__Vellore__6b4f22f0.pdf",
+      "subject_raw": "Industrial Psychology [HUM1048]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1245795,
+      "sha256": "b8043cea2d1f4f7b23615095ed82af69400f9e4ce0edafb0dbb355b81c67347a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774248621228-1l5mj50mhzv.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774248621228-1l5mj50mhzv.jpg"
+    },
+    {
+      "_id": "6a09684ae1f26cdc21b1d551",
+      "filename": "2025-2026__Winter__FAT__G2__Vellore__21b1d551.pdf",
+      "local_path": "papers/HUM1048__Industrial_Psychology/2025-2026__Winter__FAT__G2__Vellore__21b1d551.pdf",
+      "subject_raw": "Industrial Psychology [HUM1048]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1866710,
+      "sha256": "cd598b8d54686323d78ab2fb7f5af0b20134cee9ac8648148b6c2275479a4940",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778311427237-0sb5rreava2g.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778311427237-0sb5rreava2g.jpg"
+    }
+  ]
+}

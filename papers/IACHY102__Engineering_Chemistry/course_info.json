@@ -1,0 +1,161 @@
+{
+  "course_code": "IACHY102",
+  "course_title": "Engineering Chemistry",
+  "course_folder": "IACHY102__Engineering_Chemistry",
+  "paper_count": 7,
+  "downloaded_count": 7,
+  "total_size_bytes": 13124110,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Engineering Chemistry [IACHY102]"
+  ],
+  "years": {
+    "2025-2026": 1,
+    "2026-2027": 6
+  },
+  "semesters": {
+    "Fall Semester": 7
+  },
+  "exams": {
+    "CAT-1": 3,
+    "CAT-2": 1,
+    "FAT": 3
+  },
+  "slots": {
+    "C1": 1,
+    "C2": 1,
+    "E1": 1,
+    "E2": 4
+  },
+  "campuses": {
+    "Vellore": 7
+  },
+  "papers": [
+    {
+      "_id": "6933d8afb048a62b99c583e7",
+      "filename": "2025-2026__Fall__FAT__E2__Vellore__99c583e7.pdf",
+      "local_path": "papers/IACHY102__Engineering_Chemistry/2025-2026__Fall__FAT__E2__Vellore__99c583e7.pdf",
+      "subject_raw": "Engineering Chemistry [IACHY102]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 143471,
+      "sha256": "4b606373a428a6c19e2b648f6d6ee81481c53d0354ac797697bcfe89cc31189e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764847508315-wwwo0z3a5ff.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764847508315-wwwo0z3a5ff.jpg"
+    },
+    {
+      "_id": "6a7b61f75efb5afc4f84d4ed",
+      "filename": "2026-2027__Fall__CAT-1__C1__Vellore__4f84d4ed.pdf",
+      "local_path": "papers/IACHY102__Engineering_Chemistry/2026-2027__Fall__CAT-1__C1__Vellore__4f84d4ed.pdf",
+      "subject_raw": "Engineering Chemistry [IACHY102]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 231428,
+      "sha256": "9ccf784bca7a69a79d4e0362e3e7db6a6c0932af991927ba67bc778d350d9aff",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786470902952-z3v5zalzae.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786470902952-z3v5zalzae.jpg"
+    },
+    {
+      "_id": "6a8a83ca87e28cf2b431b2ec",
+      "filename": "2026-2027__Fall__CAT-1__C2__Vellore__b431b2ec.pdf",
+      "local_path": "papers/IACHY102__Engineering_Chemistry/2026-2027__Fall__CAT-1__C2__Vellore__b431b2ec.pdf",
+      "subject_raw": "Engineering Chemistry [IACHY102]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 202558,
+      "sha256": "68aec2a758c6a65e9596a2c9320eb351d90ef4391a22f06f394ec4f86d1de038",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1787152545967-itzn1bohv5g.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1787152545967-itzn1bohv5g.jpg"
+    },
+    {
+      "_id": "6b06bace05898b25723ad6af",
+      "filename": "2026-2027__Fall__CAT-1__E2__Vellore__723ad6af.pdf",
+      "local_path": "papers/IACHY102__Engineering_Chemistry/2026-2027__Fall__CAT-1__E2__Vellore__723ad6af.pdf",
+      "subject_raw": "Engineering Chemistry [IACHY102]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1392461,
+      "sha256": "15088d12227d6cf4443e3c04300f9b30df65f8f6a4c0cdbae3ceed8b1ff665ce",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795534989938-f6ow2bmf8yw.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795534989938-f6ow2bmf8yw.jpg"
+    },
+    {
+      "_id": "6b06bb4a05898b25723ad934",
+      "filename": "2026-2027__Fall__CAT-2__E2__Vellore__723ad934.pdf",
+      "local_path": "papers/IACHY102__Engineering_Chemistry/2026-2027__Fall__CAT-2__E2__Vellore__723ad934.pdf",
+      "subject_raw": "Engineering Chemistry [IACHY102]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3727818,
+      "sha256": "9277906b1c2ae75487c3ab17c30042003f20b8f1579eaa5c9b680abef5284b92",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795535119417-34zzljblm1i.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795535119417-34zzljblm1i.jpg"
+    },
+    {
+      "_id": "6b06bc0805898b25723adae5",
+      "filename": "2026-2027__Fall__FAT__E1__Vellore__723adae5.pdf",
+      "local_path": "papers/IACHY102__Engineering_Chemistry/2026-2027__Fall__FAT__E1__Vellore__723adae5.pdf",
+      "subject_raw": "Engineering Chemistry [IACHY102]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3865923,
+      "sha256": "a12dea01f73bc40be2f021423b244ab76361c7714817c2c41b02b0307e1b11da",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795535173442-njn3h3ws11r.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795535173442-njn3h3ws11r.jpg"
+    },
+    {
+      "_id": "6b06bb2d05898b25723ad863",
+      "filename": "2026-2027__Fall__FAT__E2__Vellore__723ad863.pdf",
+      "local_path": "papers/IACHY102__Engineering_Chemistry/2026-2027__Fall__FAT__E2__Vellore__723ad863.pdf",
+      "subject_raw": "Engineering Chemistry [IACHY102]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3560451,
+      "sha256": "72cf9cbe2c20f842c2831b538d1975e2fbc0d9139c1042317c26aa35651e5f9a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795535096058-bkz147jcxlk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795535096058-bkz147jcxlk.jpg"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "course_code": "IACSI205",
+  "course_title": "Operating System Fundamentals",
+  "course_folder": "IACSI205__Operating_System_Fundamentals",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 8188664,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Operating System Fundamentals [IACSI205]"
+  ],
+  "years": {
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1
+  },
+  "slots": {
+    "E1": 1,
+    "E2": 2
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6a7eec8f363e38a066252c33",
+      "filename": "2026-2027__Fall__CAT-1__E1__Vellore__66252c33.pdf",
+      "local_path": "papers/IACSI205__Operating_System_Fundamentals/2026-2027__Fall__CAT-1__E1__Vellore__66252c33.pdf",
+      "subject_raw": "Operating System Fundamentals [IACSI205]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2921156,
+      "sha256": "9b7f245ebdd8f49628d6a5fa57693c12812db54783bb59a3953a812ca9aca457",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786702991217-42qcwu896kb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786702991217-42qcwu896kb.jpg"
+    },
+    {
+      "_id": "6a7eebfd8d4fcb095bcb33a2",
+      "filename": "2026-2027__Fall__CAT-1__E2__Vellore__5bcb33a2.pdf",
+      "local_path": "papers/IACSI205__Operating_System_Fundamentals/2026-2027__Fall__CAT-1__E2__Vellore__5bcb33a2.pdf",
+      "subject_raw": "Operating System Fundamentals [IACSI205]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3094605,
+      "sha256": "6c2564071eadedd3326ebdd6d30dc113f681bcd24593af9592fb910321527bdf",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786702845349-y42d8liuh9d.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786702845349-y42d8liuh9d.jpg"
+    },
+    {
+      "_id": "6b0f16bb41432b0b13a86942",
+      "filename": "2026-2027__Fall__CAT-2__E2__Vellore__13a86942.pdf",
+      "local_path": "papers/IACSI205__Operating_System_Fundamentals/2026-2027__Fall__CAT-2__E2__Vellore__13a86942.pdf",
+      "subject_raw": "Operating System Fundamentals [IACSI205]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2172903,
+      "sha256": "8fd7110bfb1389a88da6690e99033315da9f2f64a29003b58503fd8e29dafe93",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796056848657-x0z7yce8ym.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796056848657-x0z7yce8ym.jpg"
+    }
+  ]
+}

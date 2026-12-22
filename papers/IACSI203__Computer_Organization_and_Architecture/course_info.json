@@ -1,0 +1,104 @@
+{
+  "course_code": "IACSI203",
+  "course_title": "Computer Organization and Architecture",
+  "course_folder": "IACSI203__Computer_Organization_and_Architecture",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 10338829,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Computer Organization and Architecture [IACSI203]"
+  ],
+  "years": {
+    "2026-2027": 4
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 1,
+    "A2": 3
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6b0f163141432b0b13a86428",
+      "filename": "2026-2027__Fall__CAT-1__A2__Vellore__13a86428.pdf",
+      "local_path": "papers/IACSI203__Computer_Organization_and_Architecture/2026-2027__Fall__CAT-1__A2__Vellore__13a86428.pdf",
+      "subject_raw": "Computer Organization and Architecture [IACSI203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1662353,
+      "sha256": "7ff0574c2a02fba3cdd09a1599d4725c2325fe2cc825448f506e794daa6e9304",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796056654287-5tyfcked6f7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796056654287-5tyfcked6f7.jpg"
+    },
+    {
+      "_id": "6abb6f87aa4c36613355525a",
+      "filename": "2026-2027__Fall__CAT-2__A1__Vellore__3355525a.pdf",
+      "local_path": "papers/IACSI203__Computer_Organization_and_Architecture/2026-2027__Fall__CAT-2__A1__Vellore__3355525a.pdf",
+      "subject_raw": "Computer Organization and Architecture [IACSI203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 401823,
+      "sha256": "09b5b7df15400ae5f53faced9728e94ec2810e3387200c790cb7681e8da18fb2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790668678872-uob34ush6o.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790668678872-uob34ush6o.jpg"
+    },
+    {
+      "_id": "6ab91db89a37f9bf64721e8d",
+      "filename": "2026-2027__Fall__CAT-2__A2__Vellore__64721e8d.pdf",
+      "local_path": "papers/IACSI203__Computer_Organization_and_Architecture/2026-2027__Fall__CAT-2__A2__Vellore__64721e8d.pdf",
+      "subject_raw": "Computer Organization and Architecture [IACSI203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4261755,
+      "sha256": "2d4ee5e34a7990035620c4e1822a36241c6f95af7091009cd812b39ae4a23bcf",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790516664279-5jwr0julw15.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790516664279-5jwr0julw15.jpg"
+    },
+    {
+      "_id": "6b0f158041432b0b13a85aab",
+      "filename": "2026-2027__Fall__FAT__A2__Vellore__13a85aab.pdf",
+      "local_path": "papers/IACSI203__Computer_Organization_and_Architecture/2026-2027__Fall__FAT__A2__Vellore__13a85aab.pdf",
+      "subject_raw": "Computer Organization and Architecture [IACSI203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4012898,
+      "sha256": "019deafc23a31e368acc2282d6036f7e8b03592a02e5be806ed3904b70c12a1b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796056485863-i5caam4gxy.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796056485863-i5caam4gxy.jpg"
+    }
+  ]
+}

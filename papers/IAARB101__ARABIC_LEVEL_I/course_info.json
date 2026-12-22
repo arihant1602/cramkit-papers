@@ -1,0 +1,47 @@
+{
+  "course_code": "IAARB101",
+  "course_title": "ARABIC LEVEL I",
+  "course_folder": "IAARB101__ARABIC_LEVEL_I",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 3761837,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "ARABIC LEVEL I [IAARB101]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-2": 1
+  },
+  "slots": {
+    "G2": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "69cea690031b7f48720df8cc",
+      "filename": "2025-2026__Winter__CAT-2__G2__Vellore__720df8cc.pdf",
+      "local_path": "papers/IAARB101__ARABIC_LEVEL_I/2025-2026__Winter__CAT-2__G2__Vellore__720df8cc.pdf",
+      "subject_raw": "ARABIC LEVEL I [IAARB101]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3761837,
+      "sha256": "7a146a91ef36229e1424f0d209737db8d1db71a33a3f906972ba0cdf9bd06070",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774065381611-20orf95fgwm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774065381611-20orf95fgwm.jpg"
+    }
+  ]
+}

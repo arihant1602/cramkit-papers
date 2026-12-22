@@ -1,0 +1,107 @@
+{
+  "course_code": "IACSI202",
+  "course_title": "Digital Logic & Computer Design",
+  "course_folder": "IACSI202__Digital_Logic_and_Computer_Design",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 3058414,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Digital Logic & Computer Design [IACSI202]"
+  ],
+  "years": {
+    "2025-2026": 3,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "A1": 1,
+    "C1": 1,
+    "C2": 2
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "69789c376693e647bd028f91",
+      "filename": "2025-2026__Winter__CAT-1__A1__Vellore__bd028f91.pdf",
+      "local_path": "papers/IACSI202__Digital_Logic_and_Computer_Design/2025-2026__Winter__CAT-1__A1__Vellore__bd028f91.pdf",
+      "subject_raw": "Digital Logic & Computer Design [IACSI202]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 477917,
+      "sha256": "baf9dbb90282aea64622e4377819434b75def8dcfef2ea28dbacbdd98d79b671",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1769359667328-8ppqjrd982g.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1769359667328-8ppqjrd982g.jpg"
+    },
+    {
+      "_id": "69cb72e2f5d7743093ffb525",
+      "filename": "2025-2026__Winter__CAT-2__C2__Vellore__93ffb525.pdf",
+      "local_path": "papers/IACSI202__Digital_Logic_and_Computer_Design/2025-2026__Winter__CAT-2__C2__Vellore__93ffb525.pdf",
+      "subject_raw": "Digital Logic & Computer Design [IACSI202]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 212539,
+      "sha256": "fee86c22a9b5651963fbd472f2a954e90b5336bb7756782eda3516f3eb1bd61a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774181121143-f164mk2ylpo.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774181121143-f164mk2ylpo.jpg"
+    },
+    {
+      "_id": "69fb8795dc28f2d3d200a0cd",
+      "filename": "2025-2026__Winter__FAT__C2__Vellore__d200a0cd.pdf",
+      "local_path": "papers/IACSI202__Digital_Logic_and_Computer_Design/2025-2026__Winter__FAT__C2__Vellore__d200a0cd.pdf",
+      "subject_raw": "Digital Logic & Computer Design [IACSI202]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 696296,
+      "sha256": "73a03eb2913b08ab41bf3043f1ad74b49e142136dc7e2cc1260537bb79b102d3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778091066360-svgpo7oamj7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778091066360-svgpo7oamj7.jpg"
+    },
+    {
+      "_id": "6b0f16a241432b0b13a867df",
+      "filename": "2026-2027__Fall__FAT__C1__Vellore__13a867df.pdf",
+      "local_path": "papers/IACSI202__Digital_Logic_and_Computer_Design/2026-2027__Fall__FAT__C1__Vellore__13a867df.pdf",
+      "subject_raw": "Digital Logic & Computer Design [IACSI202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1671662,
+      "sha256": "053099795ff154983e6815bef998f3a3178975f6af0687f75c78302afd109302",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796056707995-aiu8caii1al.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796056707995-aiu8caii1al.jpg"
+    }
+  ]
+}

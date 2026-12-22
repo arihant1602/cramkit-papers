@@ -1,0 +1,122 @@
+{
+  "course_code": "IACSI201",
+  "course_title": "Design and Analysis of Algorithms",
+  "course_folder": "IACSI201__Design_and_Analysis_of_Algorithms",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 8806295,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Design and Analysis of Algorithms [IACSI201]"
+  ],
+  "years": {
+    "2026-2027": 5
+  },
+  "semesters": {
+    "Fall Semester": 5
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "F1": 2,
+    "F2": 3
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6a82d4df48ff6dd780ca5f5b",
+      "filename": "2026-2027__Fall__CAT-1__F1__Vellore__80ca5f5b.pdf",
+      "local_path": "papers/IACSI201__Design_and_Analysis_of_Algorithms/2026-2027__Fall__CAT-1__F1__Vellore__80ca5f5b.pdf",
+      "subject_raw": "Design and Analysis of Algorithms [IACSI201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 149961,
+      "sha256": "79260d140ff3e348fdec26e3a7628cd5968a9246442ff2207ec0f97b50230e7f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786959071173-1sgxftqndfn.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786959071173-1sgxftqndfn.jpg"
+    },
+    {
+      "_id": "6a845582dab9ddf3c86c78ba",
+      "filename": "2026-2027__Fall__CAT-1__F2__Vellore_AK__c86c78ba.pdf",
+      "local_path": "papers/IACSI201__Design_and_Analysis_of_Algorithms/2026-2027__Fall__CAT-1__F2__Vellore_AK__c86c78ba.pdf",
+      "subject_raw": "Design and Analysis of Algorithms [IACSI201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 743653,
+      "sha256": "6ad14658162e39d37fe425959aac43e26b78ce56b8a6183cb98eb24c32108ac4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1787057538286-1tu18ped29l.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1787057538286-1tu18ped29l.jpg"
+    },
+    {
+      "_id": "6b0f156741432b0b13a85938",
+      "filename": "2026-2027__Fall__CAT-2__F2__Vellore__13a85938.pdf",
+      "local_path": "papers/IACSI201__Design_and_Analysis_of_Algorithms/2026-2027__Fall__CAT-2__F2__Vellore__13a85938.pdf",
+      "subject_raw": "Design and Analysis of Algorithms [IACSI201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1882021,
+      "sha256": "c0809451ba25c074e64e0bc22be01cf6fef819c30e2e59c50ba6621f5e12a21d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796056448489-imwmx7tbsri.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796056448489-imwmx7tbsri.jpg"
+    },
+    {
+      "_id": "6b0f159541432b0b13a85c18",
+      "filename": "2026-2027__Fall__FAT__F1__Vellore__13a85c18.pdf",
+      "local_path": "papers/IACSI201__Design_and_Analysis_of_Algorithms/2026-2027__Fall__FAT__F1__Vellore__13a85c18.pdf",
+      "subject_raw": "Design and Analysis of Algorithms [IACSI201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2535636,
+      "sha256": "5aacd43e10f08f9ed8898b90e5374dc81e54c12fc2481cab1e005e8bfdb8aff4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796056520748-bnmwvdpj68.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796056520748-bnmwvdpj68.jpg"
+    },
+    {
+      "_id": "6b0f15ae41432b0b13a85d7f",
+      "filename": "2026-2027__Fall__FAT__F2__Vellore__13a85d7f.pdf",
+      "local_path": "papers/IACSI201__Design_and_Analysis_of_Algorithms/2026-2027__Fall__FAT__F2__Vellore__13a85d7f.pdf",
+      "subject_raw": "Design and Analysis of Algorithms [IACSI201]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3495024,
+      "sha256": "a687de7d738db80b717dbf59abf664ea172f45f763a718fb5d03cc95d675f336",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796056544448-6zrw7bf64mj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796056544448-6zrw7bf64mj.jpg"
+    }
+  ]
+}

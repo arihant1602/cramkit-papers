@@ -1,0 +1,85 @@
+{
+  "course_code": "IACSI204",
+  "course_title": "Database System Design",
+  "course_folder": "IACSI204__Database_System_Design",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 8032734,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Database System Design  [IACSI204]"
+  ],
+  "years": {
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "D2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6b0f160a41432b0b13a862df",
+      "filename": "2026-2027__Fall__CAT-1__D2__Vellore__13a862df.pdf",
+      "local_path": "papers/IACSI204__Database_System_Design/2026-2027__Fall__CAT-1__D2__Vellore__13a862df.pdf",
+      "subject_raw": "Database System Design  [IACSI204]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2123086,
+      "sha256": "82c3f96674c2e3255db74e9c131731829c4de1c80bdf3fe62af07368d069b33a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796056637658-0bfm83yb2wd4.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796056637658-0bfm83yb2wd4.jpg"
+    },
+    {
+      "_id": "6b0f15c941432b0b13a85ee0",
+      "filename": "2026-2027__Fall__CAT-2__D2__Vellore__13a85ee0.pdf",
+      "local_path": "papers/IACSI204__Database_System_Design/2026-2027__Fall__CAT-2__D2__Vellore__13a85ee0.pdf",
+      "subject_raw": "Database System Design  [IACSI204]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2410550,
+      "sha256": "378ebf06420c091a1fb89a6e246e5f10bbcbcffcbcf86b573e75df85b0668d95",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796056562931-r1ycaa78t.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796056562931-r1ycaa78t.jpg"
+    },
+    {
+      "_id": "6b0f168d41432b0b13a866a8",
+      "filename": "2026-2027__Fall__FAT__D2__Vellore__13a866a8.pdf",
+      "local_path": "papers/IACSI204__Database_System_Design/2026-2027__Fall__FAT__D2__Vellore__13a866a8.pdf",
+      "subject_raw": "Database System Design  [IACSI204]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3499098,
+      "sha256": "f58e6f83db1ab070eb6c7c9cbb91e287c566deb65f0c1ee79942972b03081f36",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796056690495-fhiwgvpaco4.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796056690495-fhiwgvpaco4.jpg"
+    }
+  ]
+}
