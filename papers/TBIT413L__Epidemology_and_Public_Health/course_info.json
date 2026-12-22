@@ -1,0 +1,85 @@
+{
+  "course_code": "TBIT413L",
+  "course_title": "Epidemology and Public Health",
+  "course_folder": "TBIT413L__Epidemology_and_Public_Health",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1738197,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Epidemology and Public Health [TBIT413L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "E2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69b65f7beece222583d1b9de",
+      "filename": "2025-2026__Winter__CAT-1__E2__Vellore__83d1b9de.pdf",
+      "local_path": "papers/TBIT413L__Epidemology_and_Public_Health/2025-2026__Winter__CAT-1__E2__Vellore__83d1b9de.pdf",
+      "subject_raw": "Epidemology and Public Health [TBIT413L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 376069,
+      "sha256": "82220f1bd7ffa2e4d34fdb19c52bde3804bdd82c9bd2f00ba52699514a8557ef",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773555061182-odhjiyhk5y.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773555061182-odhjiyhk5y.jpg"
+    },
+    {
+      "_id": "69ceabf1888958e38ff08f91",
+      "filename": "2025-2026__Winter__CAT-2__E2__Vellore__8ff08f91.pdf",
+      "local_path": "papers/TBIT413L__Epidemology_and_Public_Health/2025-2026__Winter__CAT-2__E2__Vellore__8ff08f91.pdf",
+      "subject_raw": "Epidemology and Public Health [TBIT413L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 694086,
+      "sha256": "7f3018d785adc820741559d03ff543753d5696f9b2bc1d3255b52d59ce87b1f0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774362775327-gcm0wmof9wo.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774362775327-gcm0wmof9wo.jpg"
+    },
+    {
+      "_id": "6a340ab301dfe44667df8b11",
+      "filename": "2025-2026__Winter__FAT__E2__Vellore__67df8b11.pdf",
+      "local_path": "papers/TBIT413L__Epidemology_and_Public_Health/2025-2026__Winter__FAT__E2__Vellore__67df8b11.pdf",
+      "subject_raw": "Epidemology and Public Health [TBIT413L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 668042,
+      "sha256": "8cac0cf53a329105507f3c493a6bf27815fdcd4b8cd4fb5b202a0eb0ca40f486",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778823881408-s3097b9iy2d.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778823881408-s3097b9iy2d.jpg"
+    }
+  ]
+}

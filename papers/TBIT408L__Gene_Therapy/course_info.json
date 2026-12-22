@@ -1,0 +1,85 @@
+{
+  "course_code": "TBIT408L",
+  "course_title": "Gene Therapy",
+  "course_folder": "TBIT408L__Gene_Therapy",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1821258,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Gene Therapy [TBIT408L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "D2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69b65e5ceece222583d1b9c8",
+      "filename": "2025-2026__Winter__CAT-1__D2__Vellore__83d1b9c8.pdf",
+      "local_path": "papers/TBIT408L__Gene_Therapy/2025-2026__Winter__CAT-1__D2__Vellore__83d1b9c8.pdf",
+      "subject_raw": "Gene Therapy [TBIT408L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 344012,
+      "sha256": "6862c852a86a473f217e8dae907c6a6521fb8100a078777e641133e1ae028b0b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773554784282-c5j27fwv565.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773554784282-c5j27fwv565.jpg"
+    },
+    {
+      "_id": "69cb7248f5d7743093ffb4ec",
+      "filename": "2025-2026__Winter__CAT-2__D2__Vellore__93ffb4ec.pdf",
+      "local_path": "papers/TBIT408L__Gene_Therapy/2025-2026__Winter__CAT-2__D2__Vellore__93ffb4ec.pdf",
+      "subject_raw": "Gene Therapy [TBIT408L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 951209,
+      "sha256": "04e8a92b3aad0eaa5aea1d2de5437e6dfbc84f95d973cababc28f3913d3dc471",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774125396244-xz8als3m78k.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774125396244-xz8als3m78k.jpg"
+    },
+    {
+      "_id": "6a0dbbbb00ff90219f2fcef9",
+      "filename": "2025-2026__Winter__FAT__D2__Vellore__9f2fcef9.pdf",
+      "local_path": "papers/TBIT408L__Gene_Therapy/2025-2026__Winter__FAT__D2__Vellore__9f2fcef9.pdf",
+      "subject_raw": "Gene Therapy [TBIT408L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 526037,
+      "sha256": "0f08d6144a85c04f965ded8269bc756978ebf730d76fa39a20ffcc2961926fd1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778823836583-2ry22x9guz3.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778823836583-2ry22x9guz3.jpg"
+    }
+  ]
+}

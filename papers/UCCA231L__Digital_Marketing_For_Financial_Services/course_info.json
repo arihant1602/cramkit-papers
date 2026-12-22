@@ -1,0 +1,105 @@
+{
+  "course_code": "UCCA231L",
+  "course_title": "Digital Marketing For Financial Services",
+  "course_folder": "UCCA231L__Digital_Marketing_For_Financial_Services",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 1064444,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Digital Marketing For Financial Services [UCCA231L]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 1,
+    "E1": 3
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6891c274f6766a56a03f5bff",
+      "filename": "2024-2025__Fall__CAT-1__C1__Vellore__a03f5bff.pdf",
+      "local_path": "papers/UCCA231L__Digital_Marketing_For_Financial_Services/2024-2025__Fall__CAT-1__C1__Vellore__a03f5bff.pdf",
+      "subject_raw": "Digital Marketing For Financial Services [UCCA231L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 121535,
+      "sha256": "b2143e029b96175f858858527b623a823d26e314126fbf6ae78228808db6244b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/r7ymelowtikkkyccmtkk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/r7ymelowtikkkyccmtkk.jpg"
+    },
+    {
+      "_id": "69e7bd5574e5c9a41e3ca1ba",
+      "filename": "2024-2025__Fall__FAT__E1__Vellore__1e3ca1ba.pdf",
+      "local_path": "papers/UCCA231L__Digital_Marketing_For_Financial_Services/2024-2025__Fall__FAT__E1__Vellore__1e3ca1ba.pdf",
+      "subject_raw": "Digital Marketing For Financial Services [UCCA231L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 272904,
+      "sha256": "a61ae68516f87bb1c8986cece9a6e1e9c9b5d97d63e15c0eab22694663c31696",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776794964942-h7orh0de039.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776794964942-h7orh0de039.jpg"
+    },
+    {
+      "_id": "69f8cbfd856b53fbe7dcb66c",
+      "filename": "2025-2026__Fall__CAT-1__E1__Vellore__e7dcb66c.pdf",
+      "local_path": "papers/UCCA231L__Digital_Marketing_For_Financial_Services/2025-2026__Fall__CAT-1__E1__Vellore__e7dcb66c.pdf",
+      "subject_raw": "Digital Marketing For Financial Services [UCCA231L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 160610,
+      "sha256": "d22b6993780d8a3ca336f5e7c45df7525fac98a966bb74b01d377038d5e84124",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777912141155-kf30t04bcy.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777912141155-kf30t04bcy.jpg"
+    },
+    {
+      "_id": "69f8d1e75994c0c1fa3c1223",
+      "filename": "2025-2026__Fall__CAT-2__E1__Vellore__fa3c1223.pdf",
+      "local_path": "papers/UCCA231L__Digital_Marketing_For_Financial_Services/2025-2026__Fall__CAT-2__E1__Vellore__fa3c1223.pdf",
+      "subject_raw": "Digital Marketing For Financial Services [UCCA231L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 509395,
+      "sha256": "e3f1990a5e8cfbebbc55066ff5e53fa7f0ea5f9b4936abc4e7a9a7ed16196a96",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777912158132-uzee3l7zgl.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777912158132-uzee3l7zgl.jpg"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "course_code": "TBIT310L",
+  "course_title": "Aquatic Biotechnology",
+  "course_folder": "TBIT310L__Aquatic_Biotechnology",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1348146,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Aquatic Biotechnology [TBIT310L]"
+  ],
+  "years": {
+    "2022-2023": 1,
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 2,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "E1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68f457afddfde3331238e335",
+      "filename": "2022-2023__Winter__CAT-2__E1__Vellore__1238e335.pdf",
+      "local_path": "papers/TBIT310L__Aquatic_Biotechnology/2022-2023__Winter__CAT-2__E1__Vellore__1238e335.pdf",
+      "subject_raw": "Aquatic Biotechnology [TBIT310L]",
+      "year": "2022-2023",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 506519,
+      "sha256": "04bf558b92e28c5c38396fa7b686a2fea301130198bdb02f5520029803b673f0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760448200378-8aju83bpk38.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760448200378-8aju83bpk38.jpg"
+    },
+    {
+      "_id": "68e109de80ae83ea8fdabe43",
+      "filename": "2025-2026__Fall__CAT-1__E1__Vellore__8fdabe43.pdf",
+      "local_path": "papers/TBIT310L__Aquatic_Biotechnology/2025-2026__Fall__CAT-1__E1__Vellore__8fdabe43.pdf",
+      "subject_raw": "Aquatic Biotechnology [TBIT310L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 211851,
+      "sha256": "1278a0df538b5ba375a29e8e6bd6d84a65af4fb638482ce3c84ac595d049c6fc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/qda1ghppnzegrihapk4b.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/qda1ghppnzegrihapk4b.jpg"
+    },
+    {
+      "_id": "6979fe04724632db4656f1ee",
+      "filename": "2025-2026__Fall__FAT__E1__Vellore__4656f1ee.pdf",
+      "local_path": "papers/TBIT310L__Aquatic_Biotechnology/2025-2026__Fall__FAT__E1__Vellore__4656f1ee.pdf",
+      "subject_raw": "Aquatic Biotechnology [TBIT310L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 629776,
+      "sha256": "d5db82a3128dbba3239e1cc1830953dccdf55916e89b46bc42d3efc2c7e0d0aa",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764961686813-x8hmt6umwa.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764961686813-x8hmt6umwa.jpg"
+    }
+  ]
+}

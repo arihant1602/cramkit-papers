@@ -1,0 +1,68 @@
+{
+  "course_code": "UBCA203L",
+  "course_title": "Programming in Java",
+  "course_folder": "UBCA203L__Programming_in_Java",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 675067,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Programming in Java [UBCA203L]"
+  ],
+  "years": {
+    "2025-2026": 1,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "D2": 1,
+    "E1": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "692bceebce33f93b23c3a0b2",
+      "filename": "2025-2026__Fall__FAT__D2__Vellore__23c3a0b2.pdf",
+      "local_path": "papers/UBCA203L__Programming_in_Java/2025-2026__Fall__FAT__D2__Vellore__23c3a0b2.pdf",
+      "subject_raw": "Programming in Java [UBCA203L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 290297,
+      "sha256": "25a59183c986b54f84e2d93e8f2cb8e678d28dab523f254a77248cd2c593cd17",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764418920552-in2b68eofvq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764418920552-in2b68eofvq.jpg"
+    },
+    {
+      "_id": "6ac23498cec216453ec4af37",
+      "filename": "2026-2027__Fall__CAT-2__E1__Vellore__3ec4af37.pdf",
+      "local_path": "papers/UBCA203L__Programming_in_Java/2026-2027__Fall__CAT-2__E1__Vellore__3ec4af37.pdf",
+      "subject_raw": "Programming in Java [UBCA203L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 384770,
+      "sha256": "561ec78a8a9284103ee54a77e5acb747342f4aa1c3c8b69d34b5ae83a0f0258e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791026229780-y1udrnw6dv.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791026229780-y1udrnw6dv.jpg"
+    }
+  ]
+}

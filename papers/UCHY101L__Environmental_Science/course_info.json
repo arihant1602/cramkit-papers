@@ -1,0 +1,123 @@
+{
+  "course_code": "UCHY101L",
+  "course_title": "Environmental Science",
+  "course_folder": "UCHY101L__Environmental_Science",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 4552707,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Environmental Science [UCHY101L]"
+  ],
+  "years": {
+    "2024-2025": 1,
+    "2025-2026": 4
+  },
+  "semesters": {
+    "Fall Semester": 5
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "D1": 3,
+    "E1": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "69e7be758a8ead2c7a2dddfb",
+      "filename": "2024-2025__Fall__FAT__D1__Vellore__7a2dddfb.pdf",
+      "local_path": "papers/UCHY101L__Environmental_Science/2024-2025__Fall__FAT__D1__Vellore__7a2dddfb.pdf",
+      "subject_raw": "Environmental Science [UCHY101L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 117109,
+      "sha256": "147fa6d1c6c6ff8435af7625c84127704813f67b3972ffccba412130a3780dd2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776795252894-u9k8yq0sqin.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776795252894-u9k8yq0sqin.jpg"
+    },
+    {
+      "_id": "69f8cbdc856b53fbe7dcb4ed",
+      "filename": "2025-2026__Fall__CAT-1__D1__Vellore__e7dcb4ed.pdf",
+      "local_path": "papers/UCHY101L__Environmental_Science/2025-2026__Fall__CAT-1__D1__Vellore__e7dcb4ed.pdf",
+      "subject_raw": "Environmental Science [UCHY101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 442402,
+      "sha256": "1b65cc4c17f4d12cb8f6e8f915eecc682c34e0276534d9221ec8012f67018405",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777912211146-5qmjm93qzr4.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777912211146-5qmjm93qzr4.jpg"
+    },
+    {
+      "_id": "69e4c4f10b1cc5833118967a",
+      "filename": "2025-2026__Fall__CAT-1__E1__Vellore__3118967a.pdf",
+      "local_path": "papers/UCHY101L__Environmental_Science/2025-2026__Fall__CAT-1__E1__Vellore__3118967a.pdf",
+      "subject_raw": "Environmental Science [UCHY101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3078067,
+      "sha256": "6ae6a8f31135462586204f4087eb370b993b5269dedf20ac651c785384682b9b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776495158580-1dodazbe2fq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776495158580-1dodazbe2fq.jpg"
+    },
+    {
+      "_id": "69d2b668afe2f251e4ce249b",
+      "filename": "2025-2026__Fall__CAT-2__D1__Vellore__e4ce249b.pdf",
+      "local_path": "papers/UCHY101L__Environmental_Science/2025-2026__Fall__CAT-2__D1__Vellore__e4ce249b.pdf",
+      "subject_raw": "Environmental Science [UCHY101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 197592,
+      "sha256": "2d13d086c32e7184252e79970c7ed6863cfee5b5bbdaf4c90880e4fd8bf9291c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1775430123720-vd9b6psxdb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1775430123720-vd9b6psxdb.jpg"
+    },
+    {
+      "_id": "69d2ba5a842cc213729e7d86",
+      "filename": "2025-2026__Fall__FAT__E1__Vellore__729e7d86.pdf",
+      "local_path": "papers/UCHY101L__Environmental_Science/2025-2026__Fall__FAT__E1__Vellore__729e7d86.pdf",
+      "subject_raw": "Environmental Science [UCHY101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 717537,
+      "sha256": "0dbd28f73cd622a847921b725ef6adf9b54a1c85acbebb35d3f332b02d3ca0a4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1775417945612-i82w736774.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1775417945612-i82w736774.jpg"
+    }
+  ]
+}

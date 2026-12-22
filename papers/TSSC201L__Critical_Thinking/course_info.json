@@ -1,0 +1,85 @@
+{
+  "course_code": "TSSC201L",
+  "course_title": "Critical Thinking",
+  "course_folder": "TSSC201L__Critical_Thinking",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1970111,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Critical Thinking [TSSC201L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6a7620b5ce3e9a246b72bec5",
+      "filename": "2025-2026__Winter__CAT-1__C1__Vellore__6b72bec5.pdf",
+      "local_path": "papers/TSSC201L__Critical_Thinking/2025-2026__Winter__CAT-1__C1__Vellore__6b72bec5.pdf",
+      "subject_raw": "Critical Thinking [TSSC201L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 580313,
+      "sha256": "f4bc44cd87379a16563c748abea8ee6c630651c0443f4b6f090c20384e207510",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1785157556198-s6kpz17bt08.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1785157556198-s6kpz17bt08.jpg"
+    },
+    {
+      "_id": "6a76a92bff56ba60d3992474",
+      "filename": "2025-2026__Winter__CAT-2__C1__Vellore__d3992474.pdf",
+      "local_path": "papers/TSSC201L__Critical_Thinking/2025-2026__Winter__CAT-2__C1__Vellore__d3992474.pdf",
+      "subject_raw": "Critical Thinking [TSSC201L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 607051,
+      "sha256": "e885fbae20f41002634c6e3b5301304b16d26b2e5d81d5b505b0730e8c6a72f8",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1785157588485-x7xwckka6e9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1785157588485-x7xwckka6e9.jpg"
+    },
+    {
+      "_id": "6a7621ace416950c956a209e",
+      "filename": "2025-2026__Winter__FAT__C1__Vellore__956a209e.pdf",
+      "local_path": "papers/TSSC201L__Critical_Thinking/2025-2026__Winter__FAT__C1__Vellore__956a209e.pdf",
+      "subject_raw": "Critical Thinking [TSSC201L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 782747,
+      "sha256": "47f9a5e3c59f1ba0e323a350473d4debe3bc2f222feeb873564af3334962e2d3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1785157613576-f07mta0qahk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1785157613576-f07mta0qahk.jpg"
+    }
+  ]
+}

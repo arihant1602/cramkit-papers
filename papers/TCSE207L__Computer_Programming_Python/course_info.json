@@ -1,0 +1,121 @@
+{
+  "course_code": "TCSE207L",
+  "course_title": "Computer Programming: Python",
+  "course_folder": "TCSE207L__Computer_Programming_Python",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 3520520,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Computer Programming: Python [TCSE207L]"
+  ],
+  "years": {
+    "2024-2025": 5
+  },
+  "semesters": {
+    "Fall Semester": 5
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "A1": 5
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6891dc99f6766a56a03f6046",
+      "filename": "2024-2025__Fall__CAT-1__A1__Vellore__a03f6046.pdf",
+      "local_path": "papers/TCSE207L__Computer_Programming_Python/2024-2025__Fall__CAT-1__A1__Vellore__a03f6046.pdf",
+      "subject_raw": "Computer Programming: Python [TCSE207L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 408089,
+      "sha256": "b892682fa96dba51dea0eb4e584c45000781b836f9f1cf15a3548dbd8990f530",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/nkvxexued2rks6xvmj2m.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/nkvxexued2rks6xvmj2m.jpg"
+    },
+    {
+      "_id": "68a1ba58bfcc85877fd423ce",
+      "filename": "2024-2025__Fall__CAT-1__A1__Vellore__7fd423ce.pdf",
+      "local_path": "papers/TCSE207L__Computer_Programming_Python/2024-2025__Fall__CAT-1__A1__Vellore__7fd423ce.pdf",
+      "subject_raw": "Computer Programming: Python [TCSE207L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 408089,
+      "sha256": "b892682fa96dba51dea0eb4e584c45000781b836f9f1cf15a3548dbd8990f530",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/imgqdnz8d2uiac6vay26.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/imgqdnz8d2uiac6vay26.jpg"
+    },
+    {
+      "_id": "6891dc74f6766a56a03f603f",
+      "filename": "2024-2025__Fall__CAT-2__A1__Vellore__a03f603f.pdf",
+      "local_path": "papers/TCSE207L__Computer_Programming_Python/2024-2025__Fall__CAT-2__A1__Vellore__a03f603f.pdf",
+      "subject_raw": "Computer Programming: Python [TCSE207L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 901312,
+      "sha256": "53fe0dfbbf6b2495a7b0b533217c52dd104cc3234a57a9b29c0ce1eb85370a0e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/acbkuajcqbbqlgj9yoc4.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/acbkuajcqbbqlgj9yoc4.jpg"
+    },
+    {
+      "_id": "6891dc6ff6766a56a03f603e",
+      "filename": "2024-2025__Fall__FAT__A1__Vellore__a03f603e.pdf",
+      "local_path": "papers/TCSE207L__Computer_Programming_Python/2024-2025__Fall__FAT__A1__Vellore__a03f603e.pdf",
+      "subject_raw": "Computer Programming: Python [TCSE207L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 901515,
+      "sha256": "7374fa80a020494747b5e38ce3183e4c7eb526d735e009ae0c824dc61daf1e84",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/uziag7rljzqird6yi6h0.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/uziag7rljzqird6yi6h0.jpg"
+    },
+    {
+      "_id": "6891dca4f6766a56a03f6048",
+      "filename": "2024-2025__Fall__FAT__A1__Vellore__a03f6048.pdf",
+      "local_path": "papers/TCSE207L__Computer_Programming_Python/2024-2025__Fall__FAT__A1__Vellore__a03f6048.pdf",
+      "subject_raw": "Computer Programming: Python [TCSE207L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 901515,
+      "sha256": "7374fa80a020494747b5e38ce3183e4c7eb526d735e009ae0c824dc61daf1e84",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ul2ml64awgfuwh2f8ids.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ul2ml64awgfuwh2f8ids.jpg"
+    }
+  ]
+}

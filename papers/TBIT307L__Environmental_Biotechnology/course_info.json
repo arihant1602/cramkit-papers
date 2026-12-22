@@ -1,0 +1,85 @@
+{
+  "course_code": "TBIT307L",
+  "course_title": "Environmental Biotechnology",
+  "course_folder": "TBIT307L__Environmental_Biotechnology",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1276033,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Environmental Biotechnology [TBIT307L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68a37c32c490ccf62dda700e",
+      "filename": "2025-2026__Fall__CAT-1__B1__Vellore__2dda700e.pdf",
+      "local_path": "papers/TBIT307L__Environmental_Biotechnology/2025-2026__Fall__CAT-1__B1__Vellore__2dda700e.pdf",
+      "subject_raw": "Environmental Biotechnology [TBIT307L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 235481,
+      "sha256": "10affb08d9734dd40c0fe44c410dcf47b0bceae595bce8962d2377d0cbc4c118",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/eoxhcrbusxjn0jz76rsn.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/eoxhcrbusxjn0jz76rsn.jpg"
+    },
+    {
+      "_id": "68e4b35ca6557b1cdc48a596",
+      "filename": "2025-2026__Fall__CAT-2__B1__Vellore__dc48a596.pdf",
+      "local_path": "papers/TBIT307L__Environmental_Biotechnology/2025-2026__Fall__CAT-2__B1__Vellore__dc48a596.pdf",
+      "subject_raw": "Environmental Biotechnology [TBIT307L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 333187,
+      "sha256": "9d71f0ec83e61fbbb236e6b67057f5f473b30aafa4da8d559bb4003b3b0dda13",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759816724697-d7zaukelx9i.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759816724697-d7zaukelx9i.jpg"
+    },
+    {
+      "_id": "6922dea1b14cc2affc6d3481",
+      "filename": "2025-2026__Fall__FAT__B1__Vellore__fc6d3481.pdf",
+      "local_path": "papers/TBIT307L__Environmental_Biotechnology/2025-2026__Fall__FAT__B1__Vellore__fc6d3481.pdf",
+      "subject_raw": "Environmental Biotechnology [TBIT307L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 707365,
+      "sha256": "039084ca2cfb800e104ab1303e4b0f13c27da2ca3bacc91740549e40ea29d0a4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763805624541-fe6ejapgpwn.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763805624541-fe6ejapgpwn.jpg"
+    }
+  ]
+}

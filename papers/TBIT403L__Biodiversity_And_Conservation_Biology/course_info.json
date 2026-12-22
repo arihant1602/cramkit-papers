@@ -1,0 +1,85 @@
+{
+  "course_code": "TBIT403L",
+  "course_title": "Biodiversity And Conservation Biology",
+  "course_folder": "TBIT403L__Biodiversity_And_Conservation_Biology",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1405327,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Biodiversity And Conservation Biology [TBIT403L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "D1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68e109a580ae83ea8fdabe33",
+      "filename": "2025-2026__Fall__CAT-1__D1__Vellore__8fdabe33.pdf",
+      "local_path": "papers/TBIT403L__Biodiversity_And_Conservation_Biology/2025-2026__Fall__CAT-1__D1__Vellore__8fdabe33.pdf",
+      "subject_raw": "Biodiversity And Conservation Biology [TBIT403L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 197508,
+      "sha256": "cb5f0f87f8f4c861e33d33bdb3b15e86a514c5644bb611114c06610bedbf7f98",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/p02gmlwz79fg0tj9zhab.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/p02gmlwz79fg0tj9zhab.jpg"
+    },
+    {
+      "_id": "68e760324cec01594e04864f",
+      "filename": "2025-2026__Fall__CAT-2__D1__Vellore__4e04864f.pdf",
+      "local_path": "papers/TBIT403L__Biodiversity_And_Conservation_Biology/2025-2026__Fall__CAT-2__D1__Vellore__4e04864f.pdf",
+      "subject_raw": "Biodiversity And Conservation Biology [TBIT403L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 560697,
+      "sha256": "433a357ba88bbd995d5c26cd1e43172035fb36e3e54e954f59c9221d633f46dc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759991789956-vhhodvnddmp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759991789956-vhhodvnddmp.jpg"
+    },
+    {
+      "_id": "6978c1824e4426ef13937f5e",
+      "filename": "2025-2026__Fall__FAT__D1__Vellore__13937f5e.pdf",
+      "local_path": "papers/TBIT403L__Biodiversity_And_Conservation_Biology/2025-2026__Fall__FAT__D1__Vellore__13937f5e.pdf",
+      "subject_raw": "Biodiversity And Conservation Biology [TBIT403L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 647122,
+      "sha256": "4879332500b063e0d80096cbafdc1c632e6dbab07d577036c0f39c1eeedf3892",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764961678252-upuidvxeqdi.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764961678252-upuidvxeqdi.jpg"
+    }
+  ]
+}

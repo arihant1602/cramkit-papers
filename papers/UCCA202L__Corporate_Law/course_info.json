@@ -1,0 +1,143 @@
+{
+  "course_code": "UCCA202L",
+  "course_title": "Corporate Law",
+  "course_folder": "UCCA202L__Corporate_Law",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 2744925,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Corporate Law [UCCA202L]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 2,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 6
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "B1": 2,
+    "C1": 3,
+    "D2": 1
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "6891c335f6766a56a03f5c20",
+      "filename": "2024-2025__Fall__CAT-1__B1__Vellore__a03f5c20.pdf",
+      "local_path": "papers/UCCA202L__Corporate_Law/2024-2025__Fall__CAT-1__B1__Vellore__a03f5c20.pdf",
+      "subject_raw": "Corporate Law [UCCA202L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 111673,
+      "sha256": "5cfc09881ea63625061358e43f7f809dffea55c68b4ab8a50d7a3ceae9ba4b34",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/qbgkmnocmyzpagnxmqbl.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/qbgkmnocmyzpagnxmqbl.jpg"
+    },
+    {
+      "_id": "6891bfd7f6766a56a03f5b8c",
+      "filename": "2024-2025__Fall__CAT-2__B1__Vellore__a03f5b8c.pdf",
+      "local_path": "papers/UCCA202L__Corporate_Law/2024-2025__Fall__CAT-2__B1__Vellore__a03f5b8c.pdf",
+      "subject_raw": "Corporate Law [UCCA202L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 105330,
+      "sha256": "afe8a90b9a4e5b9bceef52d9a146a10b070ab873f77180e4f5fcab136a53f8f2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ytbn1akrcnfrd3qpxtee.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ytbn1akrcnfrd3qpxtee.jpg"
+    },
+    {
+      "_id": "69e7bed98a8ead2c7a2dde23",
+      "filename": "2024-2025__Fall__FAT__C1__Vellore__7a2dde23.pdf",
+      "local_path": "papers/UCCA202L__Corporate_Law/2024-2025__Fall__FAT__C1__Vellore__7a2dde23.pdf",
+      "subject_raw": "Corporate Law [UCCA202L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 290570,
+      "sha256": "a517970324e196c279f311953fcd1c9543a25be589529163efba9996ceec9599",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776795353840-a8xjsmhy0x.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776795353840-a8xjsmhy0x.jpg"
+    },
+    {
+      "_id": "69f8d173fa33b843b8a15168",
+      "filename": "2025-2026__Fall__CAT-1__C1__Vellore__b8a15168.pdf",
+      "local_path": "papers/UCCA202L__Corporate_Law/2025-2026__Fall__CAT-1__C1__Vellore__b8a15168.pdf",
+      "subject_raw": "Corporate Law [UCCA202L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 425555,
+      "sha256": "5e3640ced7615646eb95f0aed7b34e93dc2a0d8beea55ca5868610fe4916de8e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777912181049-7kgm04150yy.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777912181049-7kgm04150yy.jpg"
+    },
+    {
+      "_id": "69f8cc30856b53fbe7dcb824",
+      "filename": "2025-2026__Fall__CAT-2__C1__Vellore__e7dcb824.pdf",
+      "local_path": "papers/UCCA202L__Corporate_Law/2025-2026__Fall__CAT-2__C1__Vellore__e7dcb824.pdf",
+      "subject_raw": "Corporate Law [UCCA202L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 536896,
+      "sha256": "fc871cc160c0fa16f711a580a02048d5a094057fcf5056d2e9985784829ea081",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777912102146-5cmpra7si1m.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777912102146-5cmpra7si1m.jpg"
+    },
+    {
+      "_id": "6b03f7918a0842de9e4d3bce",
+      "filename": "2026-2027__Fall__FAT__D2__Vellore__9e4d3bce.pdf",
+      "local_path": "papers/UCCA202L__Corporate_Law/2026-2027__Fall__FAT__D2__Vellore__9e4d3bce.pdf",
+      "subject_raw": "Corporate Law [UCCA202L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1274901,
+      "sha256": "58859b106caf4fdf201ccbfb6eaf643bae64ce101826958a9c5f2a373c6e4f29",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795414071883-ncuaaih5iad.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795414071883-ncuaaih5iad.jpg"
+    }
+  ]
+}

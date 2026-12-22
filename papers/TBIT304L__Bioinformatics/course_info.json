@@ -1,0 +1,85 @@
+{
+  "course_code": "TBIT304L",
+  "course_title": "Bioinformatics",
+  "course_folder": "TBIT304L__Bioinformatics",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1578266,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Bioinformatics [TBIT304L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "B2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69b65c1beece222583d1b987",
+      "filename": "2025-2026__Winter__CAT-1__B2__Vellore__83d1b987.pdf",
+      "local_path": "papers/TBIT304L__Bioinformatics/2025-2026__Winter__CAT-1__B2__Vellore__83d1b987.pdf",
+      "subject_raw": "Bioinformatics [TBIT304L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 411708,
+      "sha256": "d94837dbf71af98dcc8470b54bed00c4846c1aa8b20390a50ba0667f7e22b68c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773554695493-5uyx1kxdtk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773554695493-5uyx1kxdtk.jpg"
+    },
+    {
+      "_id": "69ba45c76cad57c0b0d7c968",
+      "filename": "2025-2026__Winter__CAT-2__B2__Vellore__b0d7c968.pdf",
+      "local_path": "papers/TBIT304L__Bioinformatics/2025-2026__Winter__CAT-2__B2__Vellore__b0d7c968.pdf",
+      "subject_raw": "Bioinformatics [TBIT304L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 513553,
+      "sha256": "476bea89536b2ef6f3d5c3c47f86f1f616877c74dc5a77092eee39f1cedc0839",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773744427256-i3ju34lz2z.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773744427256-i3ju34lz2z.jpg"
+    },
+    {
+      "_id": "6a0dbc052eb5a029e083fd49",
+      "filename": "2025-2026__Winter__FAT__B2__Vellore__e083fd49.pdf",
+      "local_path": "papers/TBIT304L__Bioinformatics/2025-2026__Winter__FAT__B2__Vellore__e083fd49.pdf",
+      "subject_raw": "Bioinformatics [TBIT304L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 653005,
+      "sha256": "b8c2139a64ff12364976a5f4760c0cfcfef6d1f44ae1a1e030c91bfc7915438e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778823867423-2gh9dleqyml.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778823867423-2gh9dleqyml.jpg"
+    }
+  ]
+}

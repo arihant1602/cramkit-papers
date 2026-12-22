@@ -1,0 +1,47 @@
+{
+  "course_code": "UACSA103",
+  "course_title": "Software Engineering",
+  "course_folder": "UACSA103__Software_Engineering",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 1066536,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Software Engineering [UACSA103]"
+  ],
+  "years": {
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "A1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "6a7ad1c6a940561be8028010",
+      "filename": "2026-2027__Fall__CAT-1__A1__Vellore__e8028010.pdf",
+      "local_path": "papers/UACSA103__Software_Engineering/2026-2027__Fall__CAT-1__A1__Vellore__e8028010.pdf",
+      "subject_raw": "Software Engineering [UACSA103]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1066536,
+      "sha256": "38a8c34b25c7844b8267ccaeec11fbbca5757bfc741938a9ad32129176a6a47f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786275319905-7x4vxdczjlp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786275319905-7x4vxdczjlp.jpg"
+    }
+  ]
+}

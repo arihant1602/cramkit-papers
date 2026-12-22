@@ -1,0 +1,66 @@
+{
+  "course_code": "TBIT303L",
+  "course_title": "Fundamentals of Biostatics",
+  "course_folder": "TBIT303L__Fundamentals_of_Biostatics",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 1512516,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Fundamentals of Biostatics [TBIT303L]"
+  ],
+  "years": {
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C2": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "69b65d8aeece222583d1b9b1",
+      "filename": "2025-2026__Winter__CAT-1__C2__Vellore__83d1b9b1.pdf",
+      "local_path": "papers/TBIT303L__Fundamentals_of_Biostatics/2025-2026__Winter__CAT-1__C2__Vellore__83d1b9b1.pdf",
+      "subject_raw": "Fundamentals of Biostatics [TBIT303L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 519258,
+      "sha256": "ce18cd6b659fee263ab74cdde995fd7ac97382d11c9420e5dcca721d844bb22a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773554778282-x8yoa9lt71d.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773554778282-x8yoa9lt71d.jpg"
+    },
+    {
+      "_id": "6a340ab001dfe44667df8ade",
+      "filename": "2025-2026__Winter__FAT__C2__Vellore__67df8ade.pdf",
+      "local_path": "papers/TBIT303L__Fundamentals_of_Biostatics/2025-2026__Winter__FAT__C2__Vellore__67df8ade.pdf",
+      "subject_raw": "Fundamentals of Biostatics [TBIT303L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 993258,
+      "sha256": "d8831729cae13338fde086e8472dc7915cbe569c8c6795a918f48ec787bc7dc4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778823823966-dbw4ayp31g.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778823823966-dbw4ayp31g.jpg"
+    }
+  ]
+}

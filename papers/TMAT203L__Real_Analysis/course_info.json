@@ -1,0 +1,47 @@
+{
+  "course_code": "TMAT203L",
+  "course_title": "Real Analysis",
+  "course_folder": "TMAT203L__Real_Analysis",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 206640,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Real Analysis [TMAT203L]"
+  ],
+  "years": {
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "A1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "6a7acfcfa33a9d0be042513a",
+      "filename": "2026-2027__Fall__CAT-1__A1__Vellore__e042513a.pdf",
+      "local_path": "papers/TMAT203L__Real_Analysis/2026-2027__Fall__CAT-1__A1__Vellore__e042513a.pdf",
+      "subject_raw": "Real Analysis [TMAT203L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 206640,
+      "sha256": "e9fad19b77adb4bdb9c4e9edd3978001911788ebda9981b1e0c1b8726604366b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786258672338-njx3a4116zf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786258672338-njx3a4116zf.jpg"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "course_code": "UBCA103L",
+  "course_title": "Software Engineering",
+  "course_folder": "UBCA103L__Software_Engineering",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 8443504,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Software Engineering [UBCA103L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69e4c57d1557de96cfec24af",
+      "filename": "2025-2026__Fall__CAT-1__A1__Vellore__cfec24af.pdf",
+      "local_path": "papers/UBCA103L__Software_Engineering/2025-2026__Fall__CAT-1__A1__Vellore__cfec24af.pdf",
+      "subject_raw": "Software Engineering [UBCA103L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4094525,
+      "sha256": "6e5e2f6f97e33ce771285e87fe64443b03fa695e734fbdb9487c10a8cfaea2af",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776494600863-6vz70cv4tao.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776494600863-6vz70cv4tao.jpg"
+    },
+    {
+      "_id": "68e55a6cd70265d4092557d9",
+      "filename": "2025-2026__Fall__CAT-2__A1__Vellore__092557d9.pdf",
+      "local_path": "papers/UBCA103L__Software_Engineering/2025-2026__Fall__CAT-2__A1__Vellore__092557d9.pdf",
+      "subject_raw": "Software Engineering [UBCA103L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 255089,
+      "sha256": "825a558f714461d164f79d5d64e0758243c72c1d16e8bfa6a28715df507fa81e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759857573170-wjnwe94dbg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759857573170-wjnwe94dbg.jpg"
+    },
+    {
+      "_id": "69e4c4510b1cc583311895d7",
+      "filename": "2025-2026__Fall__FAT__A1__Vellore__311895d7.pdf",
+      "local_path": "papers/UBCA103L__Software_Engineering/2025-2026__Fall__FAT__A1__Vellore__311895d7.pdf",
+      "subject_raw": "Software Engineering [UBCA103L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4093890,
+      "sha256": "4d1285494f139dac438f0ab31035fd19d16090fef0a10ffe52f500c4f675874a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776495556397-7l45nsizlmc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776495556397-7l45nsizlmc.jpg"
+    }
+  ]
+}

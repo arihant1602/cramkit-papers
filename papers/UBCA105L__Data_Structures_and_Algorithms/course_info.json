@@ -1,0 +1,47 @@
+{
+  "course_code": "UBCA105L",
+  "course_title": "Data Structures and Algorithms",
+  "course_folder": "UBCA105L__Data_Structures_and_Algorithms",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 1023357,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Data Structures and Algorithms [UBCA105L]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-2": 1
+  },
+  "slots": {
+    "A1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "69e73c8758c7899448e3fbf3",
+      "filename": "2025-2026__Winter__CAT-2__A1__Vellore__48e3fbf3.pdf",
+      "local_path": "papers/UBCA105L__Data_Structures_and_Algorithms/2025-2026__Winter__CAT-2__A1__Vellore__48e3fbf3.pdf",
+      "subject_raw": "Data Structures and Algorithms [UBCA105L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1023357,
+      "sha256": "6b8fbcce58136173fa006b1f4419846e9ce2f8c2439208fcc2718fb7523624b9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776677518285-asja9ooy0lw.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776677518285-asja9ooy0lw.jpg"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "course_code": "UCCA201L",
+  "course_title": "Corporate Accounting",
+  "course_folder": "UCCA201L__Corporate_Accounting",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 5881562,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Corporate Accounting [UCCA201L]"
+  ],
+  "years": {
+    "2025-2026": 2,
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 5
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 3
+  },
+  "slots": {
+    "A1": 3,
+    "B2": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "69f8ce575adc40101c0a06a0",
+      "filename": "2025-2026__Fall__CAT-2__A1__Vellore__1c0a06a0.pdf",
+      "local_path": "papers/UCCA201L__Corporate_Accounting/2025-2026__Fall__CAT-2__A1__Vellore__1c0a06a0.pdf",
+      "subject_raw": "Corporate Accounting [UCCA201L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 309560,
+      "sha256": "21dcd16abf1c77217ccc0ba6ad69d6b705a15dd598d958f07e878106073396e8",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777913431067-kbtd4skfn4.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777913431067-kbtd4skfn4.jpg"
+    },
+    {
+      "_id": "69e7be0c8a8ead2c7a2dddcd",
+      "filename": "2025-2026__Fall__FAT__A1__Vellore__7a2dddcd.pdf",
+      "local_path": "papers/UCCA201L__Corporate_Accounting/2025-2026__Fall__FAT__A1__Vellore__7a2dddcd.pdf",
+      "subject_raw": "Corporate Accounting [UCCA201L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 571634,
+      "sha256": "1a90669ac1affdf74b67e670b86a4d655f12c0cfe880616ddb69f0aac704ae61",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776795147795-1gd3makeoipi.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776795147795-1gd3makeoipi.jpg"
+    },
+    {
+      "_id": "6a7c76b4c32052ffaddb0912",
+      "filename": "2026-2027__Fall__CAT-1__B2__Vellore__addb0912.pdf",
+      "local_path": "papers/UCCA201L__Corporate_Accounting/2026-2027__Fall__CAT-1__B2__Vellore__addb0912.pdf",
+      "subject_raw": "Corporate Accounting [UCCA201L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1724409,
+      "sha256": "c2b341ab1b0687808f84284188e002b381516db823da2edc6f186d4b0756b9ab",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786455527580-2g5mzha8549.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786455527580-2g5mzha8549.jpg"
+    },
+    {
+      "_id": "6af9d92b87cba7471bc6f66d",
+      "filename": "2026-2027__Fall__FAT__A1__Vellore__1bc6f66d.pdf",
+      "local_path": "papers/UCCA201L__Corporate_Accounting/2026-2027__Fall__FAT__A1__Vellore__1bc6f66d.pdf",
+      "subject_raw": "Corporate Accounting [UCCA201L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 963395,
+      "sha256": "b876490d377a7ecbdedda5406e50161784026025a772e8a008691e586a7b7677",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794729750090-fjfqylhpzgd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794729750090-fjfqylhpzgd.jpg"
+    },
+    {
+      "_id": "6af9d8d3749982a98d07fbe3",
+      "filename": "2026-2027__Fall__FAT__B2__Vellore__8d07fbe3.pdf",
+      "local_path": "papers/UCCA201L__Corporate_Accounting/2026-2027__Fall__FAT__B2__Vellore__8d07fbe3.pdf",
+      "subject_raw": "Corporate Accounting [UCCA201L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2312564,
+      "sha256": "0371227f9dffe949932008bcbb87d84cb76045f9b101bb017dd48f1cb8e84211",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794729448607-1hkngze2i3x.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794729448607-1hkngze2i3x.jpg"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "course_code": "TMAT201L",
+  "course_title": "Probability And Statistics",
+  "course_folder": "TMAT201L__Probability_And_Statistics",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 5103884,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Probability And Statistics [TMAT201L]"
+  ],
+  "years": {
+    "2024-2025": 3,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3,
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "B1": 3,
+    "G1": 3
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "6891dc7ef6766a56a03f6041",
+      "filename": "2024-2025__Fall__CAT-1__G1__Vellore__a03f6041.pdf",
+      "local_path": "papers/TMAT201L__Probability_And_Statistics/2024-2025__Fall__CAT-1__G1__Vellore__a03f6041.pdf",
+      "subject_raw": "Probability And Statistics [TMAT201L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 422991,
+      "sha256": "5c956380fb9cf68bd84ded071effa3a2a6f9f6e9b815732899dae582d6690b1b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/xxmt8tun4o8nxpfkc90k.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/xxmt8tun4o8nxpfkc90k.jpg"
+    },
+    {
+      "_id": "6891dc7af6766a56a03f6040",
+      "filename": "2024-2025__Fall__CAT-2__G1__Vellore__a03f6040.pdf",
+      "local_path": "papers/TMAT201L__Probability_And_Statistics/2024-2025__Fall__CAT-2__G1__Vellore__a03f6040.pdf",
+      "subject_raw": "Probability And Statistics [TMAT201L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 643908,
+      "sha256": "c5888751f44becd6a1f5fcd22ccbe041dbc9200ff0b7729e8aa47e18b0d7726e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/dixbnqth7jkcabezfpre.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/dixbnqth7jkcabezfpre.jpg"
+    },
+    {
+      "_id": "6891dc60f6766a56a03f603b",
+      "filename": "2024-2025__Fall__FAT__G1__Vellore__a03f603b.pdf",
+      "local_path": "papers/TMAT201L__Probability_And_Statistics/2024-2025__Fall__FAT__G1__Vellore__a03f603b.pdf",
+      "subject_raw": "Probability And Statistics [TMAT201L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 671627,
+      "sha256": "2b052c656de8c615fd7ec494978c39597320d115eb86697ef304dd18056d8770",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/vp1kpvliyo3iy6ltggw9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/vp1kpvliyo3iy6ltggw9.jpg"
+    },
+    {
+      "_id": "6a7621e5ce3e9a246b72befe",
+      "filename": "2025-2026__Winter__CAT-1__B1__Vellore__6b72befe.pdf",
+      "local_path": "papers/TMAT201L__Probability_And_Statistics/2025-2026__Winter__CAT-1__B1__Vellore__6b72befe.pdf",
+      "subject_raw": "Probability And Statistics [TMAT201L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 893140,
+      "sha256": "ae67c1c9a81c50088d4ef5f22d52ede9200839b47b0bdbf55eda022be333fdf9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1785157644288-i7p6tbbc1cc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1785157644288-i7p6tbbc1cc.jpg"
+    },
+    {
+      "_id": "6a762219c4db399a5d271e0f",
+      "filename": "2025-2026__Winter__CAT-2__B1__Vellore__5d271e0f.pdf",
+      "local_path": "papers/TMAT201L__Probability_And_Statistics/2025-2026__Winter__CAT-2__B1__Vellore__5d271e0f.pdf",
+      "subject_raw": "Probability And Statistics [TMAT201L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1049401,
+      "sha256": "4ef11530b7e02320ea98cd3a6f3e60f207fbe6516e10fc5cac545d4bff4ae75f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1785157665527-ghjxfoz3jak.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1785157665527-ghjxfoz3jak.jpg"
+    },
+    {
+      "_id": "6a762246c4db399a5d271e29",
+      "filename": "2025-2026__Winter__FAT__B1__Vellore__5d271e29.pdf",
+      "local_path": "papers/TMAT201L__Probability_And_Statistics/2025-2026__Winter__FAT__B1__Vellore__5d271e29.pdf",
+      "subject_raw": "Probability And Statistics [TMAT201L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1422817,
+      "sha256": "a8ca330921bbd565c5c059a0694a5945f30a24d23e950e8abf35d0b4525d5954",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1785157689123-la37sojswt.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1785157689123-la37sojswt.jpg"
+    }
+  ]
+}

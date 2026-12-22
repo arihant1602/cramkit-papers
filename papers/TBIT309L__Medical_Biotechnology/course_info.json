@@ -1,0 +1,86 @@
+{
+  "course_code": "TBIT309L",
+  "course_title": "Medical Biotechnology",
+  "course_folder": "TBIT309L__Medical_Biotechnology",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 626629,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Medical Biotechnology [TBIT309L]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "G1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891dbc4f6766a56a03f601e",
+      "filename": "2024-2025__Winter__CAT-1__G1__Vellore__a03f601e.pdf",
+      "local_path": "papers/TBIT309L__Medical_Biotechnology/2024-2025__Winter__CAT-1__G1__Vellore__a03f601e.pdf",
+      "subject_raw": "Medical Biotechnology [TBIT309L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 205164,
+      "sha256": "c01742e18fd25741a830d603c906042a2a2999221049e7cedd89fd63802b3b12",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/bqv8r7xqzbxfcoqrxh5w.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/bqv8r7xqzbxfcoqrxh5w.jpg"
+    },
+    {
+      "_id": "6891dbd0f6766a56a03f6021",
+      "filename": "2024-2025__Winter__CAT-2__G1__Vellore__a03f6021.pdf",
+      "local_path": "papers/TBIT309L__Medical_Biotechnology/2024-2025__Winter__CAT-2__G1__Vellore__a03f6021.pdf",
+      "subject_raw": "Medical Biotechnology [TBIT309L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 165039,
+      "sha256": "1914066a8c8466f0d656d2036b4dc6fcf3cb5591d4b09e25ff35da979aa06b30",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/mqji1wly0ds3gzbqlwkv.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/mqji1wly0ds3gzbqlwkv.jpg"
+    },
+    {
+      "_id": "6891dc48f6766a56a03f6036",
+      "filename": "2025-2026__Winter__FAT__G1__Vellore__a03f6036.pdf",
+      "local_path": "papers/TBIT309L__Medical_Biotechnology/2025-2026__Winter__FAT__G1__Vellore__a03f6036.pdf",
+      "subject_raw": "Medical Biotechnology [TBIT309L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 256426,
+      "sha256": "e573b2728c60ad173f75976e7f6edea867f416a9983ae0409e45ef77fd121fbf",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/uy04btpnaraioivq9ith.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/uy04btpnaraioivq9ith.jpg"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "course_code": "UBCA102L",
+  "course_title": "Computer Organization and Architecture",
+  "course_folder": "UBCA102L__Computer_Organization_and_Architecture",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 4829192,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Computer Organization and Architecture [UBCA102L]"
+  ],
+  "years": {
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1
+  },
+  "slots": {
+    "C1": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "69e4c5268cd2df0a8007a69f",
+      "filename": "2025-2026__Fall__CAT-1__C1__Vellore__8007a69f.pdf",
+      "local_path": "papers/UBCA102L__Computer_Organization_and_Architecture/2025-2026__Fall__CAT-1__C1__Vellore__8007a69f.pdf",
+      "subject_raw": "Computer Organization and Architecture [UBCA102L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4613577,
+      "sha256": "0c4b14f886955d93a3ecf262b29c715a26b5ce3f4f426bc411c1344aaaff29e4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776494040219-gqc8ylx7wzi.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776494040219-gqc8ylx7wzi.jpg"
+    },
+    {
+      "_id": "68e55ab88ecd243cf83c9b1c",
+      "filename": "2025-2026__Fall__CAT-2__C1__Vellore__f83c9b1c.pdf",
+      "local_path": "papers/UBCA102L__Computer_Organization_and_Architecture/2025-2026__Fall__CAT-2__C1__Vellore__f83c9b1c.pdf",
+      "subject_raw": "Computer Organization and Architecture [UBCA102L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 215615,
+      "sha256": "51289f51ece8fe8a2deff41ee47a136d395594f2263fae1b317d2be5bbcb9efe",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759857604830-gl9vrtxiq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759857604830-gl9vrtxiq.jpg"
+    }
+  ]
+}

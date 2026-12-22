@@ -1,0 +1,85 @@
+{
+  "course_code": "UCCA204L",
+  "course_title": "Cost Accounting",
+  "course_folder": "UCCA204L__Cost_Accounting",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 4180434,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Cost Accounting [UCCA204L]"
+  ],
+  "years": {
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "B2": 1,
+    "C2": 2
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6af57b62ab711d28702bf414",
+      "filename": "2026-2027__Fall__CAT-2__C2__Vellore__702bf414.pdf",
+      "local_path": "papers/UCCA204L__Cost_Accounting/2026-2027__Fall__CAT-2__C2__Vellore__702bf414.pdf",
+      "subject_raw": "Cost Accounting [UCCA204L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1764551,
+      "sha256": "943df108523a6b38320f84913630262c69273b47418d545a5843d2bf3acf9271",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794470676154-c3889yun17.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794470676154-c3889yun17.jpg"
+    },
+    {
+      "_id": "6afc69dff8bd3e56376b3bda",
+      "filename": "2026-2027__Fall__FAT__B2__Vellore__376b3bda.pdf",
+      "local_path": "papers/UCCA204L__Cost_Accounting/2026-2027__Fall__FAT__B2__Vellore__376b3bda.pdf",
+      "subject_raw": "Cost Accounting [UCCA204L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 462746,
+      "sha256": "bac964bbbe76bfefb77f9526cec729eafccbe3768f8de8d3049e5afc518a5c5d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794921815449-ixoy2bhjhu.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794921815449-ixoy2bhjhu.jpg"
+    },
+    {
+      "_id": "6b01ada0240481458f685ee4",
+      "filename": "2026-2027__Fall__FAT__C2__Vellore__8f685ee4.pdf",
+      "local_path": "papers/UCCA204L__Cost_Accounting/2026-2027__Fall__FAT__C2__Vellore__8f685ee4.pdf",
+      "subject_raw": "Cost Accounting [UCCA204L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1953137,
+      "sha256": "4f55eebe68d951bad230c49b408795045cee1f620bb1a3cb43cbf07fe14a939c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795096731083-lidkldjq4e9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795096731083-lidkldjq4e9.jpg"
+    }
+  ]
+}

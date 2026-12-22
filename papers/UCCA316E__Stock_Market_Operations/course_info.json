@@ -1,0 +1,87 @@
+{
+  "course_code": "UCCA316E",
+  "course_title": "Stock Market Operations",
+  "course_folder": "UCCA316E__Stock_Market_Operations",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1212230,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Stock Market Operations [UCCA316E]"
+  ],
+  "years": {
+    "2024-2025": 1,
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 2,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1
+  },
+  "slots": {
+    "E1": 1,
+    "G1": 2
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891bde9f6766a56a03f5b37",
+      "filename": "2024-2025__Winter__CAT-1__E1__Vellore__a03f5b37.pdf",
+      "local_path": "papers/UCCA316E__Stock_Market_Operations/2024-2025__Winter__CAT-1__E1__Vellore__a03f5b37.pdf",
+      "subject_raw": "Stock Market Operations [UCCA316E]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 118616,
+      "sha256": "32ecac62106037645914115122832732d4f6193d41012a978c9311ef4f3a568a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/xp4bxoprvu8mbhacaymi.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/xp4bxoprvu8mbhacaymi.jpg"
+    },
+    {
+      "_id": "69f8cbb8856b53fbe7dcb365",
+      "filename": "2025-2026__Fall__CAT-1__G1__Vellore__e7dcb365.pdf",
+      "local_path": "papers/UCCA316E__Stock_Market_Operations/2025-2026__Fall__CAT-1__G1__Vellore__e7dcb365.pdf",
+      "subject_raw": "Stock Market Operations [UCCA316E]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 536100,
+      "sha256": "334db6ab984aa2e1e19a96f96367ac5ad29a411f4a36176eb7c990efaf253c34",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777912250208-c1z389f5k7s.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777912250208-c1z389f5k7s.jpg"
+    },
+    {
+      "_id": "69f8cb5d1c91ad370faae2f8",
+      "filename": "2025-2026__Fall__CAT-2__G1__Vellore__0faae2f8.pdf",
+      "local_path": "papers/UCCA316E__Stock_Market_Operations/2025-2026__Fall__CAT-2__G1__Vellore__0faae2f8.pdf",
+      "subject_raw": "Stock Market Operations [UCCA316E]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 557514,
+      "sha256": "bf8e9e3e9aa28f7002dea2460410f89a83a2a982268e4833e7de48b06ddab85e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777912272208-5ei9o7b0e0g.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777912272208-5ei9o7b0e0g.jpg"
+    }
+  ]
+}

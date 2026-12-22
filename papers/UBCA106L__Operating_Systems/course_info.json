@@ -1,0 +1,107 @@
+{
+  "course_code": "UBCA106L",
+  "course_title": "Operating Systems",
+  "course_folder": "UBCA106L__Operating_Systems",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 1070564,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Operating Systems [UBCA106L]"
+  ],
+  "years": {
+    "2025-2026": 1,
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 3,
+    "Weekend Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 2,
+    "A2": 1,
+    "C2": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "692bcfecce33f93b23c3a0ce",
+      "filename": "2025-2026__Fall__FAT__C2__Vellore__23c3a0ce.pdf",
+      "local_path": "papers/UBCA106L__Operating_Systems/2025-2026__Fall__FAT__C2__Vellore__23c3a0ce.pdf",
+      "subject_raw": "Operating Systems [UBCA106L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 144618,
+      "sha256": "cd570f30115e0823a0f2d9280b8e0258c827fd87823df74f5e9f214e781a4bc2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764418646243-njpbmxqohkh.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764418646243-njpbmxqohkh.jpg"
+    },
+    {
+      "_id": "6a7c12354010e21ad66deca6",
+      "filename": "2026-2027__Weekend__CAT-1__A1__Vellore__d66deca6.pdf",
+      "local_path": "papers/UBCA106L__Operating_Systems/2026-2027__Weekend__CAT-1__A1__Vellore__d66deca6.pdf",
+      "subject_raw": "Operating Systems [UBCA106L]",
+      "year": "2026-2027",
+      "semester": "Weekend Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 158647,
+      "sha256": "7ead71b1ef096359e85472751ccdbc1fc60ed46bd78eea4fdce0556eabcc82e8",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786370319189-ou2cjisskeh.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786370319189-ou2cjisskeh.jpg"
+    },
+    {
+      "_id": "6ac234770fa8f483682afb7e",
+      "filename": "2026-2027__Fall__CAT-2__A1__Vellore__682afb7e.pdf",
+      "local_path": "papers/UBCA106L__Operating_Systems/2026-2027__Fall__CAT-2__A1__Vellore__682afb7e.pdf",
+      "subject_raw": "Operating Systems [UBCA106L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 241747,
+      "sha256": "aba981e50c806b9017c965907c134bf7a029442a575ccf66b9ce1182f4a32f6a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791026030080-na0j546sj5o.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791026030080-na0j546sj5o.jpg"
+    },
+    {
+      "_id": "6af55d8c5e05bf28c32f9dcd",
+      "filename": "2026-2027__Fall__CAT-2__A2__Vellore__c32f9dcd.pdf",
+      "local_path": "papers/UBCA106L__Operating_Systems/2026-2027__Fall__CAT-2__A2__Vellore__c32f9dcd.pdf",
+      "subject_raw": "Operating Systems [UBCA106L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 525552,
+      "sha256": "fe7795b8c7aa3ae032afba44a204c65ba1158b54da19bec25918d2ca88a85cbc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794380292338-1g8127ry22w.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794380292338-1g8127ry22w.jpg"
+    }
+  ]
+}

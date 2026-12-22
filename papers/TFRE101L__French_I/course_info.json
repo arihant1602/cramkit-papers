@@ -1,0 +1,85 @@
+{
+  "course_code": "TFRE101L",
+  "course_title": "French I",
+  "course_folder": "TFRE101L__French_I",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2001832,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "French I [TFRE101L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "G1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68e10b52388df8e05376c438",
+      "filename": "2025-2026__Fall__CAT-1__G1__Vellore__5376c438.pdf",
+      "local_path": "papers/TFRE101L__French_I/2025-2026__Fall__CAT-1__G1__Vellore__5376c438.pdf",
+      "subject_raw": "French I [TFRE101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 271288,
+      "sha256": "0497d767b0505ae0917a4dd401c35939747dfccbef2d321e152123ebb80a241d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ppx8rauu0vr6pjy2iy8k.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ppx8rauu0vr6pjy2iy8k.jpg"
+    },
+    {
+      "_id": "68f457e3ddfde3331238e33f",
+      "filename": "2025-2026__Fall__CAT-2__G1__Vellore__1238e33f.pdf",
+      "local_path": "papers/TFRE101L__French_I/2025-2026__Fall__CAT-2__G1__Vellore__1238e33f.pdf",
+      "subject_raw": "French I [TFRE101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 903767,
+      "sha256": "3112afc1ff5435f0dfc838eeb7c6a9a405724a36f85f4b0e7cfc79721bb58a92",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760448440064-v5g8hetpkzb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760448440064-v5g8hetpkzb.jpg"
+    },
+    {
+      "_id": "6979fe1a724632db4656f201",
+      "filename": "2025-2026__Fall__FAT__G1__Vellore__4656f201.pdf",
+      "local_path": "papers/TFRE101L__French_I/2025-2026__Fall__FAT__G1__Vellore__4656f201.pdf",
+      "subject_raw": "French I [TFRE101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 826777,
+      "sha256": "a9dbe44cf5b84304e61de9c1a6b82647d85da1eb52502d02f39aa1e0b687109d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764961694551-ch75oy9rruv.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764961694551-ch75oy9rruv.jpg"
+    }
+  ]
+}

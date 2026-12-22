@@ -1,0 +1,66 @@
+{
+  "course_code": "UCCA132L",
+  "course_title": "Finance and Accounts for BPS",
+  "course_folder": "UCCA132L__Finance_and_Accounts_for_BPS",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 1530650,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Finance and Accounts for BPS [UCCA132L]"
+  ],
+  "years": {
+    "2026-2027": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A2": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6a8a8484a3bd3ef3a358d4bb",
+      "filename": "2026-2027__Fall__CAT-1__A2__Vellore__a358d4bb.pdf",
+      "local_path": "papers/UCCA132L__Finance_and_Accounts_for_BPS/2026-2027__Fall__CAT-1__A2__Vellore__a358d4bb.pdf",
+      "subject_raw": "Finance and Accounts for BPS [UCCA132L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 217383,
+      "sha256": "744aa964be39cf1330c8d1261ec5b1194b0beecdaf13ce57266ff85be463f4b9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1787236981900-toat6orvzvk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1787236981900-toat6orvzvk.jpg"
+    },
+    {
+      "_id": "6af875a318c95b35485fb87a",
+      "filename": "2026-2027__Fall__FAT__A2__Vellore__485fb87a.pdf",
+      "local_path": "papers/UCCA132L__Finance_and_Accounts_for_BPS/2026-2027__Fall__FAT__A2__Vellore__485fb87a.pdf",
+      "subject_raw": "Finance and Accounts for BPS [UCCA132L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1313267,
+      "sha256": "64e87256aca1ce0c20229249a01b2a1466b47a849c36b569ce3a636f936383e4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794633175130-utpy8hk5qnj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794633175130-utpy8hk5qnj.jpg"
+    }
+  ]
+}

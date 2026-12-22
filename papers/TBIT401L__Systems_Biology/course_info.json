@@ -1,0 +1,68 @@
+{
+  "course_code": "TBIT401L",
+  "course_title": "Systems Biology",
+  "course_folder": "TBIT401L__Systems_Biology",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 586070,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Systems Biology  [TBIT401L]"
+  ],
+  "years": {
+    "2025-2026": 1,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A2": 1,
+    "C2": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "691caf73a7e0a25a711d6826",
+      "filename": "2025-2026__Fall__FAT__A2__Vellore__711d6826.pdf",
+      "local_path": "papers/TBIT401L__Systems_Biology/2025-2026__Fall__FAT__A2__Vellore__711d6826.pdf",
+      "subject_raw": "Systems Biology  [TBIT401L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 227704,
+      "sha256": "d957e19f69d5c54cae9068268ab0673141549d6683081b9187a532bf86cb971a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763449322203-h2atuagoft.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763449322203-h2atuagoft.jpg"
+    },
+    {
+      "_id": "6a845f7ac248c05e577768c4",
+      "filename": "2026-2027__Fall__CAT-1__C2__Vellore__577768c4.pdf",
+      "local_path": "papers/TBIT401L__Systems_Biology/2026-2027__Fall__CAT-1__C2__Vellore__577768c4.pdf",
+      "subject_raw": "Systems Biology  [TBIT401L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 358366,
+      "sha256": "7ec141f056bce2b5ddda933dbbc0401bccc35b106db70c57f0e7c0e479b9d629",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786903499866-az8f89qdjon.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786903499866-az8f89qdjon.jpg"
+    }
+  ]
+}

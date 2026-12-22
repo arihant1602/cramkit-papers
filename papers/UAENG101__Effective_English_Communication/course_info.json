@@ -1,0 +1,47 @@
+{
+  "course_code": "UAENG101",
+  "course_title": "Effective English Communication",
+  "course_folder": "UAENG101__Effective_English_Communication",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 569091,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Effective English Communication [UAENG101]"
+  ],
+  "years": {
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Weekend Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "B1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "6a7c1b48ae2b333dfb5dcad1",
+      "filename": "2026-2027__Weekend__CAT-1__B1__Vellore__fb5dcad1.pdf",
+      "local_path": "papers/UAENG101__Effective_English_Communication/2026-2027__Weekend__CAT-1__B1__Vellore__fb5dcad1.pdf",
+      "subject_raw": "Effective English Communication [UAENG101]",
+      "year": "2026-2027",
+      "semester": "Weekend Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 569091,
+      "sha256": "8b25f7d232c2feb1d1fd5146829a9a62e6a8c088c3fa3b608e04901dd8b77092",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786414606811-lxh95ob7yri.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786414606811-lxh95ob7yri.jpg"
+    }
+  ]
+}

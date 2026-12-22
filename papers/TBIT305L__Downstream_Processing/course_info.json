@@ -1,0 +1,85 @@
+{
+  "course_code": "TBIT305L",
+  "course_title": "Downstream Processing",
+  "course_folder": "TBIT305L__Downstream_Processing",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1665667,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Downstream Processing [TBIT305L]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69b65bc01fa58792b05ada84",
+      "filename": "2025-2026__Winter__CAT-1__A2__Vellore__b05ada84.pdf",
+      "local_path": "papers/TBIT305L__Downstream_Processing/2025-2026__Winter__CAT-1__A2__Vellore__b05ada84.pdf",
+      "subject_raw": "Downstream Processing [TBIT305L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 581425,
+      "sha256": "2bff842f9ee5e9e880b0be99e9cbd75e44ef45e4a23b0889a47a7a73a0b74233",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773554685398-fz6vd84anj7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773554685398-fz6vd84anj7.jpg"
+    },
+    {
+      "_id": "69b65fe11fa58792b05adaa0",
+      "filename": "2025-2026__Winter__CAT-2__A2__Vellore__b05adaa0.pdf",
+      "local_path": "papers/TBIT305L__Downstream_Processing/2025-2026__Winter__CAT-2__A2__Vellore__b05adaa0.pdf",
+      "subject_raw": "Downstream Processing [TBIT305L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 491236,
+      "sha256": "cbe39751b4b293f754bee5971d61ecebe165ea88f999f1e0264ef4f9d8edcc11",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773555086707-umnzvk46irg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773555086707-umnzvk46irg.jpg"
+    },
+    {
+      "_id": "6a0dbbe400ff90219f2fd07e",
+      "filename": "2025-2026__Winter__FAT__A2__Vellore__9f2fd07e.pdf",
+      "local_path": "papers/TBIT305L__Downstream_Processing/2025-2026__Winter__FAT__A2__Vellore__9f2fd07e.pdf",
+      "subject_raw": "Downstream Processing [TBIT305L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 593006,
+      "sha256": "9b3c8032a14e802cba808ce7a3fbe0d268cac1e217e420e4dc454d366bfb2fbf",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778823853426-8fgth91nuff.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778823853426-8fgth91nuff.jpg"
+    }
+  ]
+}

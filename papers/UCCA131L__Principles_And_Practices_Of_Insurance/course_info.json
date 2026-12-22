@@ -1,0 +1,105 @@
+{
+  "course_code": "UCCA131L",
+  "course_title": "Principles And Practices Of Insurance",
+  "course_folder": "UCCA131L__Principles_And_Practices_Of_Insurance",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 1560465,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Principles And Practices Of Insurance [UCCA131L]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 1,
+    "B1": 3
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6891bc69f6766a56a03f5afd",
+      "filename": "2024-2025__Fall__CAT-1__A1__Vellore__a03f5afd.pdf",
+      "local_path": "papers/UCCA131L__Principles_And_Practices_Of_Insurance/2024-2025__Fall__CAT-1__A1__Vellore__a03f5afd.pdf",
+      "subject_raw": "Principles And Practices Of Insurance [UCCA131L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 139422,
+      "sha256": "508ca6bf1d48b895ad9e2c339402e87e027f8f24ffff1eb745a9695c40628f09",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/w9wsneoxch2voc8lf1ka.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/w9wsneoxch2voc8lf1ka.jpg"
+    },
+    {
+      "_id": "69e7bf33cbcf5abe84d332af",
+      "filename": "2024-2025__Fall__FAT__B1__Vellore__84d332af.pdf",
+      "local_path": "papers/UCCA131L__Principles_And_Practices_Of_Insurance/2024-2025__Fall__FAT__B1__Vellore__84d332af.pdf",
+      "subject_raw": "Principles And Practices Of Insurance [UCCA131L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 136017,
+      "sha256": "f2ae0e259688a0d177209012ded455d8e67a4287ccad5e129db13c6eb533b42f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776795443313-a2284p1um3m.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776795443313-a2284p1um3m.jpg"
+    },
+    {
+      "_id": "69f8d1b1fa33b843b8a15333",
+      "filename": "2025-2026__Fall__CAT-1__B1__Vellore__b8a15333.pdf",
+      "local_path": "papers/UCCA131L__Principles_And_Practices_Of_Insurance/2025-2026__Fall__CAT-1__B1__Vellore__b8a15333.pdf",
+      "subject_raw": "Principles And Practices Of Insurance [UCCA131L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 367362,
+      "sha256": "74d79b99b4fc7064a449a13fc7c4ed4e989545cb99d4866376ebc03904f60a03",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777912226283-6h29y7uzdye.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777912226283-6h29y7uzdye.jpg"
+    },
+    {
+      "_id": "69284db9e6553bc84c3f62f7",
+      "filename": "2025-2026__Fall__CAT-2__B1__Vellore__4c3f62f7.pdf",
+      "local_path": "papers/UCCA131L__Principles_And_Practices_Of_Insurance/2025-2026__Fall__CAT-2__B1__Vellore__4c3f62f7.pdf",
+      "subject_raw": "Principles And Practices Of Insurance [UCCA131L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 917664,
+      "sha256": "fea3f4aad47df32cb8b614d2a4ce885f7b564e1301e680c902e321bf261990ec",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764248962277-0qhwduk3v1j.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764248962277-0qhwduk3v1j.jpg"
+    }
+  ]
+}

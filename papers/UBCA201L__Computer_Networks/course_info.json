@@ -1,0 +1,68 @@
+{
+  "course_code": "UBCA201L",
+  "course_title": "Computer Networks",
+  "course_folder": "UBCA201L__Computer_Networks",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 662608,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Computer Networks [UBCA201L]"
+  ],
+  "years": {
+    "2025-2026": 1,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "D1": 1,
+    "E2": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "692bcf63ce33f93b23c3a0c0",
+      "filename": "2025-2026__Fall__FAT__E2__Vellore__23c3a0c0.pdf",
+      "local_path": "papers/UBCA201L__Computer_Networks/2025-2026__Fall__FAT__E2__Vellore__23c3a0c0.pdf",
+      "subject_raw": "Computer Networks [UBCA201L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 267453,
+      "sha256": "bde32f9bca8e8be94c056499c6ce552aa72bfe108cd071956eed54483aa76407",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764418780825-md2j64pbmih.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764418780825-md2j64pbmih.jpg"
+    },
+    {
+      "_id": "6a7d6ac5b30187a1b1284d33",
+      "filename": "2026-2027__Fall__CAT-1__D1__Vellore__b1284d33.pdf",
+      "local_path": "papers/UBCA201L__Computer_Networks/2026-2027__Fall__CAT-1__D1__Vellore__b1284d33.pdf",
+      "subject_raw": "Computer Networks [UBCA201L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 395155,
+      "sha256": "edc071aa89667711fec7b8bc09e76b29c35b6fa2894c7015bdc191febadbb5d8",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786530266265-86szfpaddew.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786530266265-86szfpaddew.jpg"
+    }
+  ]
+}
