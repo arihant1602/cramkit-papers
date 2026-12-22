@@ -1,0 +1,68 @@
+{
+  "course_code": "BCSE324L",
+  "course_title": "Foundations Of Blockchain Technology",
+  "course_folder": "BCSE324L__Foundations_Of_Blockchain_Technology",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 685245,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Foundations Of Blockchain Technology [BCSE324L]"
+  ],
+  "years": {
+    "2025-2026": 1,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A2": 1,
+    "F1": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6891d8ddf6766a56a03f5fa3",
+      "filename": "2025-2026__Fall__FAT__F1__Vellore__a03f5fa3.pdf",
+      "local_path": "papers/BCSE324L__Foundations_Of_Blockchain_Technology/2025-2026__Fall__FAT__F1__Vellore__a03f5fa3.pdf",
+      "subject_raw": "Foundations Of Blockchain Technology [BCSE324L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 251018,
+      "sha256": "27eaf46267a3612aea197087fec9fbee96017ec954e8b9f74926b1bd3726e922",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/upli89lmgf4h7fdvp0tz.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/upli89lmgf4h7fdvp0tz.jpg"
+    },
+    {
+      "_id": "6abcc9c816c3c76b3ba42c09",
+      "filename": "2026-2027__Fall__CAT-2__A2__Vellore__3ba42c09.pdf",
+      "local_path": "papers/BCSE324L__Foundations_Of_Blockchain_Technology/2026-2027__Fall__CAT-2__A2__Vellore__3ba42c09.pdf",
+      "subject_raw": "Foundations Of Blockchain Technology [BCSE324L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 434227,
+      "sha256": "32ef21bf0642f59202dacddc8b7e5dfc3170953f14f5644c5269d912627db185",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790757320074-fz7jg042yd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790757320074-fz7jg042yd.jpg"
+    }
+  ]
+}

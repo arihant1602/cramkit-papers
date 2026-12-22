@@ -1,0 +1,68 @@
+{
+  "course_code": "BCSE326L",
+  "course_title": "Blockchain Architecture Design",
+  "course_folder": "BCSE326L__Blockchain_Architecture_Design",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 1431006,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Blockchain Architecture Design [BCSE326L]"
+  ],
+  "years": {
+    "2025-2026": 1,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 1,
+    "C1": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "68a37acbfd5e297e07206961",
+      "filename": "2025-2026__Fall__CAT-1__A1__Vellore__07206961.pdf",
+      "local_path": "papers/BCSE326L__Blockchain_Architecture_Design/2025-2026__Fall__CAT-1__A1__Vellore__07206961.pdf",
+      "subject_raw": "Blockchain Architecture Design [BCSE326L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 167277,
+      "sha256": "6ead2f9f4c6caaa78a0e4e950a34c428dc6960518b29384cdf857f90e64165dd",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/hldr2z6nkbuueldttxos.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/hldr2z6nkbuueldttxos.jpg"
+    },
+    {
+      "_id": "6b03f6df17fd1da7ef2e0583",
+      "filename": "2026-2027__Fall__FAT__C1__Vellore__ef2e0583.pdf",
+      "local_path": "papers/BCSE326L__Blockchain_Architecture_Design/2026-2027__Fall__FAT__C1__Vellore__ef2e0583.pdf",
+      "subject_raw": "Blockchain Architecture Design [BCSE326L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1263729,
+      "sha256": "a50728a95ee640ecb8cc62fe32bdf831e62d5269e6bf621d530d0baeabc1866f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795356498232-b89nrxnwj3i.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795356498232-b89nrxnwj3i.jpg"
+    }
+  ]
+}
