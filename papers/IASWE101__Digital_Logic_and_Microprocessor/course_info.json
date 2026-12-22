@@ -1,0 +1,107 @@
+{
+  "course_code": "IASWE101",
+  "course_title": "Digital Logic and Microprocessor",
+  "course_folder": "IASWE101__Digital_Logic_and_Microprocessor",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 2943732,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Digital Logic and Microprocessor [IASWE101]"
+  ],
+  "years": {
+    "2025-2026": 3,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "E2": 1,
+    "G1": 2,
+    "G2": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6a038f625b051c3f4c76f80d",
+      "filename": "2025-2026__Winter__CAT-2__G1__Vellore__4c76f80d.pdf",
+      "local_path": "papers/IASWE101__Digital_Logic_and_Microprocessor/2025-2026__Winter__CAT-2__G1__Vellore__4c76f80d.pdf",
+      "subject_raw": "Digital Logic and Microprocessor [IASWE101]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 907044,
+      "sha256": "590b93c12792b26c88b955139268214206b7cb350f7113604726b0f239ac35ba",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778269285060-txp4kinc20a.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778269285060-txp4kinc20a.jpg"
+    },
+    {
+      "_id": "6a18502b2edb7ccb8aa4d6e4",
+      "filename": "2025-2026__Winter__CAT-2__G2__Vellore__8aa4d6e4.pdf",
+      "local_path": "papers/IASWE101__Digital_Logic_and_Microprocessor/2025-2026__Winter__CAT-2__G2__Vellore__8aa4d6e4.pdf",
+      "subject_raw": "Digital Logic and Microprocessor [IASWE101]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "G2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1084111,
+      "sha256": "e0b6c290470c16e5528643b512fcecce91c63e4ce132849f3fac1efb996b7e9e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778269263841-f0waxvow1u.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778269263841-f0waxvow1u.jpg"
+    },
+    {
+      "_id": "6a09765c232975f35668d6d3",
+      "filename": "2025-2026__Winter__FAT__G1__Vellore__5668d6d3.pdf",
+      "local_path": "papers/IASWE101__Digital_Logic_and_Microprocessor/2025-2026__Winter__FAT__G1__Vellore__5668d6d3.pdf",
+      "subject_raw": "Digital Logic and Microprocessor [IASWE101]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 744788,
+      "sha256": "4ea61b8cbf941c602973afa085aa66f38c4ceb038d06eb0a22e2ba4a84fac587",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778269312965-l78mj34h9q.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778269312965-l78mj34h9q.jpg"
+    },
+    {
+      "_id": "6a8a82b287e28cf2b431b1c8",
+      "filename": "2026-2027__Fall__CAT-1__E2__Vellore__b431b1c8.pdf",
+      "local_path": "papers/IASWE101__Digital_Logic_and_Microprocessor/2026-2027__Fall__CAT-1__E2__Vellore__b431b1c8.pdf",
+      "subject_raw": "Digital Logic and Microprocessor [IASWE101]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 207789,
+      "sha256": "a6c8548f4db201c31ec88720fe7b9c25ba0e0f9a09bcfeb10ba3cbd30bde5338",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1787152391049-xy10oid80l.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1787152391049-xy10oid80l.jpg"
+    }
+  ]
+}

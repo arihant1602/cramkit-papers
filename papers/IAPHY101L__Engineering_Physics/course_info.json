@@ -1,0 +1,141 @@
+{
+  "course_code": "IAPHY101L",
+  "course_title": "Engineering Physics",
+  "course_folder": "IAPHY101L__Engineering_Physics",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 6981067,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Engineering Physics [IAPHY101L]"
+  ],
+  "years": {
+    "2025-2026": 6
+  },
+  "semesters": {
+    "Fall Semester": 6
+  },
+  "exams": {
+    "CAT-1": 3,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 1,
+    "B2": 3,
+    "E2": 2
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "68a41ecea9beeed1036c419e",
+      "filename": "2025-2026__Fall__CAT-1__B2__Vellore__036c419e.pdf",
+      "local_path": "papers/IAPHY101L__Engineering_Physics/2025-2026__Fall__CAT-1__B2__Vellore__036c419e.pdf",
+      "subject_raw": "Engineering Physics [IAPHY101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4161721,
+      "sha256": "874af0a738e2b396be7d37971c83b3069ea606406d715066dd738f44450514c1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/vh9drkyiyj0p9wgax3ec.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/vh9drkyiyj0p9wgax3ec.jpg"
+    },
+    {
+      "_id": "68a71f93bdefee371c336f46",
+      "filename": "2025-2026__Fall__CAT-1__E2__Vellore__1c336f46.pdf",
+      "local_path": "papers/IAPHY101L__Engineering_Physics/2025-2026__Fall__CAT-1__E2__Vellore__1c336f46.pdf",
+      "subject_raw": "Engineering Physics [IAPHY101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1829913,
+      "sha256": "a0a0bb86a35e4af2213b2284780ba689839990b31e93dcc745755d4c2fffef2e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/hnzqr6z1eps92osz3rgo.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/hnzqr6z1eps92osz3rgo.jpg"
+    },
+    {
+      "_id": "695105ac1662a6bd78e9eff6",
+      "filename": "2025-2026__Fall__CAT-1__E2__Vellore_AK__78e9eff6.pdf",
+      "local_path": "papers/IAPHY101L__Engineering_Physics/2025-2026__Fall__CAT-1__E2__Vellore_AK__78e9eff6.pdf",
+      "subject_raw": "Engineering Physics [IAPHY101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 249082,
+      "sha256": "0788c515732ba5f8548cc06f78a301d5d7c41808005ae9f61f65619ef2a2ce6e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764856605949-5lq4urhgu8w.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764856605949-5lq4urhgu8w.jpg"
+    },
+    {
+      "_id": "68e68bd3f7be07a7c305e817",
+      "filename": "2025-2026__Fall__CAT-2__B1__Vellore__c305e817.pdf",
+      "local_path": "papers/IAPHY101L__Engineering_Physics/2025-2026__Fall__CAT-2__B1__Vellore__c305e817.pdf",
+      "subject_raw": "Engineering Physics [IAPHY101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 261192,
+      "sha256": "44c7e25f5679215c93f3662745cc6ecd790fe524ffd12a8f13df83f50533013d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759939414165-stwz4bkev1.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759939414165-stwz4bkev1.jpg"
+    },
+    {
+      "_id": "68e3cccf5672d643caa2d2bd",
+      "filename": "2025-2026__Fall__CAT-2__B2__Vellore__caa2d2bd.pdf",
+      "local_path": "papers/IAPHY101L__Engineering_Physics/2025-2026__Fall__CAT-2__B2__Vellore__caa2d2bd.pdf",
+      "subject_raw": "Engineering Physics [IAPHY101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 183974,
+      "sha256": "82235da1337f32620c94afe115011981f4deefde4f52af438e59ee507b0deb86",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759759369354-cj2cdcuj6nq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759759369354-cj2cdcuj6nq.jpg"
+    },
+    {
+      "_id": "6929ada472612e193b3b6547",
+      "filename": "2025-2026__Fall__FAT__B2__Vellore__3b3b6547.pdf",
+      "local_path": "papers/IAPHY101L__Engineering_Physics/2025-2026__Fall__FAT__B2__Vellore__3b3b6547.pdf",
+      "subject_raw": "Engineering Physics [IAPHY101L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 295185,
+      "sha256": "efa080198fd801b3ad4a04f12c38de6bea8bbfa89395e5431cd1262426da745f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764315206696-pdi6dbhutxc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764315206696-pdi6dbhutxc.jpg"
+    }
+  ]
+}

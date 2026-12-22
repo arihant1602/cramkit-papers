@@ -1,0 +1,143 @@
+{
+  "course_code": "IAEEE101",
+  "course_title": "Basic Electrical and Electronics Engineering",
+  "course_folder": "IAEEE101__Basic_Electrical_and_Electronics_Engineering",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 12700647,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Basic Electrical and Electronics Engineering [IAEEE101]"
+  ],
+  "years": {
+    "2025-2026": 2,
+    "2026-2027": 4
+  },
+  "semesters": {
+    "Fall Semester": 4,
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 3
+  },
+  "slots": {
+    "B1": 1,
+    "D2": 3,
+    "F1": 2
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "6a038e9b32484cce1028a3e0",
+      "filename": "2025-2026__Winter__CAT-1__F1__Vellore__1028a3e0.pdf",
+      "local_path": "papers/IAEEE101__Basic_Electrical_and_Electronics_Engineering/2025-2026__Winter__CAT-1__F1__Vellore__1028a3e0.pdf",
+      "subject_raw": "Basic Electrical and Electronics Engineering [IAEEE101]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1090589,
+      "sha256": "ff94d720b56b611888b06af52a15af1c2df14144de0e3c12cad59beb01734e7c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778269193561-1beyf3dn9if.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778269193561-1beyf3dn9if.jpg"
+    },
+    {
+      "_id": "6a038fa25b051c3f4c76fa28",
+      "filename": "2025-2026__Winter__FAT__F1__Vellore__4c76fa28.pdf",
+      "local_path": "papers/IAEEE101__Basic_Electrical_and_Electronics_Engineering/2025-2026__Winter__FAT__F1__Vellore__4c76fa28.pdf",
+      "subject_raw": "Basic Electrical and Electronics Engineering [IAEEE101]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 885908,
+      "sha256": "859b982c1f99c83024d83e3757798cf26cfbde28987fe2d0a4b52cb3f42a9c5b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778269224101-5xheimab64w.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778269224101-5xheimab64w.jpg"
+    },
+    {
+      "_id": "6b06baea05898b25723ad78c",
+      "filename": "2026-2027__Fall__CAT-1__D2__Vellore__723ad78c.pdf",
+      "local_path": "papers/IAEEE101__Basic_Electrical_and_Electronics_Engineering/2026-2027__Fall__CAT-1__D2__Vellore__723ad78c.pdf",
+      "subject_raw": "Basic Electrical and Electronics Engineering [IAEEE101]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3746660,
+      "sha256": "cd8ff1a54efd1f7d6b0d8041de40976cad01873bbedd97968998b40f5d062f33",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795535036675-wejps2qicrd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795535036675-wejps2qicrd.jpg"
+    },
+    {
+      "_id": "6b06ba7f05898b25723ad4e8",
+      "filename": "2026-2027__Fall__CAT-2__D2__Vellore__723ad4e8.pdf",
+      "local_path": "papers/IAEEE101__Basic_Electrical_and_Electronics_Engineering/2026-2027__Fall__CAT-2__D2__Vellore__723ad4e8.pdf",
+      "subject_raw": "Basic Electrical and Electronics Engineering [IAEEE101]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3395745,
+      "sha256": "687a5d6ba4c5e4a6e949c4db4f471b7ea2d53d8d5111989cbaf24bbd3b238541",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795534891035-3st4nlk70h6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795534891035-3st4nlk70h6.jpg"
+    },
+    {
+      "_id": "6b0f15f441432b0b13a86190",
+      "filename": "2026-2027__Fall__FAT__B1__Vellore__13a86190.pdf",
+      "local_path": "papers/IAEEE101__Basic_Electrical_and_Electronics_Engineering/2026-2027__Fall__FAT__B1__Vellore__13a86190.pdf",
+      "subject_raw": "Basic Electrical and Electronics Engineering [IAEEE101]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2995396,
+      "sha256": "304e95dabb17724d467fdfab022f1d09a292457519c3961601ed71b2aaa6ed25",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1796056599508-w6ow1qne2ur.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1796056599508-w6ow1qne2ur.jpg"
+    },
+    {
+      "_id": "6b06bc4905898b25723adc58",
+      "filename": "2026-2027__Fall__FAT__D2__Vellore__723adc58.pdf",
+      "local_path": "papers/IAEEE101__Basic_Electrical_and_Electronics_Engineering/2026-2027__Fall__FAT__D2__Vellore__723adc58.pdf",
+      "subject_raw": "Basic Electrical and Electronics Engineering [IAEEE101]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 586349,
+      "sha256": "88b4508db91fb91d64e04ae5d03f4aaff17d6f0bd87e2293fb5ca8d2a3140883",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795535228428-rr98304henf.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795535228428-rr98304henf.jpg"
+    }
+  ]
+}

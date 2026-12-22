@@ -1,0 +1,85 @@
+{
+  "course_code": "IASWE201",
+  "course_title": "Requirements Engineering and Management",
+  "course_folder": "IASWE201__Requirements_Engineering_and_Management",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 4031923,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Requirements Engineering and Management [IASWE201]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6a097610232975f35668d55e",
+      "filename": "2025-2026__Winter__CAT-1__C1__Vellore__5668d55e.pdf",
+      "local_path": "papers/IASWE201__Requirements_Engineering_and_Management/2025-2026__Winter__CAT-1__C1__Vellore__5668d55e.pdf",
+      "subject_raw": "Requirements Engineering and Management [IASWE201]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1159917,
+      "sha256": "6281d99434849e476d1f6a4594ed81836724fdd496271f5006e6a6afa49429c9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778268976852-vml4lifh03h.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778268976852-vml4lifh03h.jpg"
+    },
+    {
+      "_id": "6a0975f8232975f35668d32b",
+      "filename": "2025-2026__Winter__CAT-2__C1__Vellore__5668d32b.pdf",
+      "local_path": "papers/IASWE201__Requirements_Engineering_and_Management/2025-2026__Winter__CAT-2__C1__Vellore__5668d32b.pdf",
+      "subject_raw": "Requirements Engineering and Management [IASWE201]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1315575,
+      "sha256": "2664123211b1ac85992c2c27301d61c1cbf23f1f8ae3b597366133f43807c31f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778268919504-207q8zyyim6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778268919504-207q8zyyim6.jpg"
+    },
+    {
+      "_id": "6a0975de232975f35668d0f2",
+      "filename": "2025-2026__Winter__FAT__C1__Vellore__5668d0f2.pdf",
+      "local_path": "papers/IASWE201__Requirements_Engineering_and_Management/2025-2026__Winter__FAT__C1__Vellore__5668d0f2.pdf",
+      "subject_raw": "Requirements Engineering and Management [IASWE201]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1556431,
+      "sha256": "92c8ab15b6eae2f0c3775e7e2837544f57fec9ec4bf65ad60accdcff52eef738",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778268889808-dh30dezvka7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778268889808-dh30dezvka7.jpg"
+    }
+  ]
+}

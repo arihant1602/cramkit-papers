@@ -1,0 +1,140 @@
+{
+  "course_code": "IASWE203",
+  "course_title": "Computer Architecture And Organization",
+  "course_folder": "IASWE203__Computer_Architecture_And_Organization",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 2446506,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Computer Architecture And Organization [IASWE203]"
+  ],
+  "years": {
+    "2026-2027": 6
+  },
+  "semesters": {
+    "Fall Semester": 6
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "A1": 3,
+    "A2": 3
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "6af9aee931b50472cd42bba9",
+      "filename": "2026-2027__Fall__CAT-1__A1__Vellore__cd42bba9.pdf",
+      "local_path": "papers/IASWE203__Computer_Architecture_And_Organization/2026-2027__Fall__CAT-1__A1__Vellore__cd42bba9.pdf",
+      "subject_raw": "Computer Architecture And Organization [IASWE203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 172886,
+      "sha256": "dbc8c1e387975b584f823ce84e8feec6dd7fea7ffdcb121c5ba0df98e7762ef9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794672204031-cxktg832f34.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794672204031-cxktg832f34.jpg"
+    },
+    {
+      "_id": "6a78833072d57601dd3c8db8",
+      "filename": "2026-2027__Fall__CAT-1__A2__Vellore__dd3c8db8.pdf",
+      "local_path": "papers/IASWE203__Computer_Architecture_And_Organization/2026-2027__Fall__CAT-1__A2__Vellore__dd3c8db8.pdf",
+      "subject_raw": "Computer Architecture And Organization [IASWE203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 649212,
+      "sha256": "5939bf04e890a28900628d44ae6d4d77b5bd18c8d3743efbe06be35dbf33339e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786282799730-vmbk44539t.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786282799730-vmbk44539t.jpg"
+    },
+    {
+      "_id": "6af9aebe776f53d5825f944a",
+      "filename": "2026-2027__Fall__CAT-2__A1__Vellore__825f944a.pdf",
+      "local_path": "papers/IASWE203__Computer_Architecture_And_Organization/2026-2027__Fall__CAT-2__A1__Vellore__825f944a.pdf",
+      "subject_raw": "Computer Architecture And Organization [IASWE203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 199600,
+      "sha256": "c84ed4b11519be5de8f28c9d52a58fc606bd08e765708b9a5d021a09a04831f2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794672226069-a86u23x4b48.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794672226069-a86u23x4b48.jpg"
+    },
+    {
+      "_id": "6abb576862dcff521dc7ba30",
+      "filename": "2026-2027__Fall__CAT-2__A2__Vellore__1dc7ba30.pdf",
+      "local_path": "papers/IASWE203__Computer_Architecture_And_Organization/2026-2027__Fall__CAT-2__A2__Vellore__1dc7ba30.pdf",
+      "subject_raw": "Computer Architecture And Organization [IASWE203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 837289,
+      "sha256": "27701ab1f506cc97011ddd0821ca2b9e2aa5a29dfd9b546fcb57f6f1c5a0a810",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790959779351-m0708o71hm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790959779351-m0708o71hm.jpg"
+    },
+    {
+      "_id": "6af9ae91776f53d5825f9441",
+      "filename": "2026-2027__Fall__FAT__A1__Vellore__825f9441.pdf",
+      "local_path": "papers/IASWE203__Computer_Architecture_And_Organization/2026-2027__Fall__FAT__A1__Vellore__825f9441.pdf",
+      "subject_raw": "Computer Architecture And Organization [IASWE203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 244076,
+      "sha256": "9f1d11404abd6d61dcc24424da230df17525b7d22534867f95fad038249fb65f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794672249209-1pr7b0jr4mxi.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794672249209-1pr7b0jr4mxi.jpg"
+    },
+    {
+      "_id": "6af874ca18c95b35485fb60e",
+      "filename": "2026-2027__Fall__FAT__A2__Vellore__485fb60e.pdf",
+      "local_path": "papers/IASWE203__Computer_Architecture_And_Organization/2026-2027__Fall__FAT__A2__Vellore__485fb60e.pdf",
+      "subject_raw": "Computer Architecture And Organization [IASWE203]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 343443,
+      "sha256": "f57d1b40f04dc1ac8b01f7808ce3b1b53f89aa0a7886780ebe4d17b205789144",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794576782872-25fq8i5feqi.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794576782872-25fq8i5feqi.jpg"
+    }
+  ]
+}

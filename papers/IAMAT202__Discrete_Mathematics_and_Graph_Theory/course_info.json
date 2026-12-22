@@ -1,0 +1,66 @@
+{
+  "course_code": "IAMAT202",
+  "course_title": "Discrete Mathematics and Graph Theory",
+  "course_folder": "IAMAT202__Discrete_Mathematics_and_Graph_Theory",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 1016003,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    " Discrete Mathematics and Graph Theory [IAMAT202]"
+  ],
+  "years": {
+    "2025-2026": 2
+  },
+  "semesters": {
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A2": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "69ceabbe888958e38ff08f85",
+      "filename": "2025-2026__Winter__CAT-2__A2__Vellore_AK__8ff08f85.pdf",
+      "local_path": "papers/IAMAT202__Discrete_Mathematics_and_Graph_Theory/2025-2026__Winter__CAT-2__A2__Vellore_AK__8ff08f85.pdf",
+      "subject_raw": " Discrete Mathematics and Graph Theory [IAMAT202]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 272967,
+      "sha256": "4622fbf595612b20bb7046bfb2c5de404bd01583bb6f920ac9ea2938465961ec",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774356271975-w6xwc8g68j.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774356271975-w6xwc8g68j.jpg"
+    },
+    {
+      "_id": "69fb878bdc28f2d3d200a0c1",
+      "filename": "2025-2026__Winter__FAT__A2__Vellore__d200a0c1.pdf",
+      "local_path": "papers/IAMAT202__Discrete_Mathematics_and_Graph_Theory/2025-2026__Winter__FAT__A2__Vellore__d200a0c1.pdf",
+      "subject_raw": " Discrete Mathematics and Graph Theory [IAMAT202]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 743036,
+      "sha256": "0226f8f6c1bbb672f6c919c0658380a91c8e0bac749b6746a075f61b3e6826e8",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778091000985-wbbc8wiiopk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778091000985-wbbc8wiiopk.jpg"
+    }
+  ]
+}

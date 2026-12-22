@@ -1,0 +1,122 @@
+{
+  "course_code": "IASWE204",
+  "course_title": "Operating Systems",
+  "course_folder": "IASWE204__Operating_Systems",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 2464883,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Operating Systems [IASWE204]"
+  ],
+  "years": {
+    "2026-2027": 5
+  },
+  "semesters": {
+    "Fall Semester": 5
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "E1": 3,
+    "E2": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6af9af6831b50472cd42bbeb",
+      "filename": "2026-2027__Fall__CAT-1__E1__Vellore__cd42bbeb.pdf",
+      "local_path": "papers/IASWE204__Operating_Systems/2026-2027__Fall__CAT-1__E1__Vellore__cd42bbeb.pdf",
+      "subject_raw": "Operating Systems [IASWE204]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 267642,
+      "sha256": "13a22ed7f2e6571f723964bab0cb57b73dbbeeb1b4787b248981208b8743c92d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794672695592-knikcvsipk8.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794672695592-knikcvsipk8.jpg"
+    },
+    {
+      "_id": "6abfe1bbddc7408602053f71",
+      "filename": "2026-2027__Fall__CAT-1__E2__Vellore__02053f71.pdf",
+      "local_path": "papers/IASWE204__Operating_Systems/2026-2027__Fall__CAT-1__E2__Vellore__02053f71.pdf",
+      "subject_raw": "Operating Systems [IASWE204]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 766576,
+      "sha256": "92d03d3377dd52726b29e24d52135fa9241457fb1624d66b982ad6cfc1ffd6d1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790960059432-7kltcg8hmk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790960059432-7kltcg8hmk.jpg"
+    },
+    {
+      "_id": "6af9e1036844e780dbc65cf0",
+      "filename": "2026-2027__Fall__CAT-2__E1__Vellore__dbc65cf0.pdf",
+      "local_path": "papers/IASWE204__Operating_Systems/2026-2027__Fall__CAT-2__E1__Vellore__dbc65cf0.pdf",
+      "subject_raw": "Operating Systems [IASWE204]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 228580,
+      "sha256": "2843e473cf0e41eec45000dfe49672f7f081ed1094dde471f13126d4f7a8d757",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794672815368-roxnhkwha4g.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794672815368-roxnhkwha4g.jpg"
+    },
+    {
+      "_id": "6abfe16e1c580e4446b364b5",
+      "filename": "2026-2027__Fall__CAT-2__E2__Vellore__46b364b5.pdf",
+      "local_path": "papers/IASWE204__Operating_Systems/2026-2027__Fall__CAT-2__E2__Vellore__46b364b5.pdf",
+      "subject_raw": "Operating Systems [IASWE204]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 662014,
+      "sha256": "3cef89c7749453f837ae20da2b154314d95f9afc5cc24ed2e2e543d2d9f587a7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790959982791-7ch3nbgkjd4.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790959982791-7ch3nbgkjd4.jpg"
+    },
+    {
+      "_id": "6b06b63d05898b25723acbee",
+      "filename": "2026-2027__Fall__FAT__E1__Vellore__723acbee.pdf",
+      "local_path": "papers/IASWE204__Operating_Systems/2026-2027__Fall__FAT__E1__Vellore__723acbee.pdf",
+      "subject_raw": "Operating Systems [IASWE204]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 540071,
+      "sha256": "d8d92ce01f1ead6cd9dfe75d62745f0d9752a1b0e16c34802a85cee0b4f12036",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795437587087-r7djf2q9ytq.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795437587087-r7djf2q9ytq.jpg"
+    }
+  ]
+}

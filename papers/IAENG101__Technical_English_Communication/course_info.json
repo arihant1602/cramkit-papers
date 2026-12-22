@@ -1,0 +1,105 @@
+{
+  "course_code": "IAENG101",
+  "course_title": "Technical English Communication",
+  "course_folder": "IAENG101__Technical_English_Communication",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 4040095,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Technical English Communication [IAENG101]"
+  ],
+  "years": {
+    "2025-2026": 1,
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A2": 1,
+    "D1": 3
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "695105731662a6bd78e9efe0",
+      "filename": "2025-2026__Fall__CAT-1__A2__Vellore__78e9efe0.pdf",
+      "local_path": "papers/IAENG101__Technical_English_Communication/2025-2026__Fall__CAT-1__A2__Vellore__78e9efe0.pdf",
+      "subject_raw": "Technical English Communication [IAENG101]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 200765,
+      "sha256": "1d70f93699fec4f2fb4c489c9ba78213ebc13825295ed69b66af4a03660bd967",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764847485778-kdug51bp0z.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764847485778-kdug51bp0z.jpg"
+    },
+    {
+      "_id": "6b06b9d305898b25723ad204",
+      "filename": "2026-2027__Fall__CAT-1__D1__Vellore__723ad204.pdf",
+      "local_path": "papers/IAENG101__Technical_English_Communication/2026-2027__Fall__CAT-1__D1__Vellore__723ad204.pdf",
+      "subject_raw": "Technical English Communication [IAENG101]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3432205,
+      "sha256": "2a09e03871dca42921bc5189a75f939e7c35595c2540d3a92c092a31496ec046",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795530286805-8iqxs42i8ds.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795530286805-8iqxs42i8ds.jpg"
+    },
+    {
+      "_id": "6b06b9f505898b25723ad304",
+      "filename": "2026-2027__Fall__CAT-2__D1__Vellore__723ad304.pdf",
+      "local_path": "papers/IAENG101__Technical_English_Communication/2026-2027__Fall__CAT-2__D1__Vellore__723ad304.pdf",
+      "subject_raw": "Technical English Communication [IAENG101]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 196835,
+      "sha256": "6ca4cf01dde513ef8093c391723f2882cbda8986d034263e7421a079b10f7357",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795530484424-es9l63key4v.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795530484424-es9l63key4v.jpg"
+    },
+    {
+      "_id": "6b06ba0e05898b25723ad3f9",
+      "filename": "2026-2027__Fall__FAT__D1__Vellore__723ad3f9.pdf",
+      "local_path": "papers/IAENG101__Technical_English_Communication/2026-2027__Fall__FAT__D1__Vellore__723ad3f9.pdf",
+      "subject_raw": "Technical English Communication [IAENG101]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 210290,
+      "sha256": "a721346b8397ac228016ae183bb484246e6ca017d9ae3086b4c9ebd4d6bd78da",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795530539126-jmwc4fj0m2.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795530539126-jmwc4fj0m2.jpg"
+    }
+  ]
+}

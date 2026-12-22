@@ -1,0 +1,87 @@
+{
+  "course_code": "IEEE102L",
+  "course_title": "Basic Electrical And Electronics Engineering",
+  "course_folder": "IEEE102L__Basic_Electrical_And_Electronics_Engineering",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 4853950,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Basic Electrical And Electronics Engineering [IEEE102L]"
+  ],
+  "years": {
+    "2023-2024": 2,
+    "2024-2025": 1
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "D1": 1,
+    "D2": 2
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891d003f6766a56a03f5e1a",
+      "filename": "2023-2024__Winter__CAT-1__D2__Vellore_AK__a03f5e1a.pdf",
+      "local_path": "papers/IEEE102L__Basic_Electrical_And_Electronics_Engineering/2023-2024__Winter__CAT-1__D2__Vellore_AK__a03f5e1a.pdf",
+      "subject_raw": "Basic Electrical And Electronics Engineering [IEEE102L]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 1549095,
+      "sha256": "91ee8c2cfa0730e2e60c42b014e6346cec3a53ae93ebdcf9f8c737bacc993b75",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/n3vvzxq8adtiollzmqfu.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/n3vvzxq8adtiollzmqfu.jpg"
+    },
+    {
+      "_id": "6891c9b9f6766a56a03f5d1d",
+      "filename": "2023-2024__Winter__CAT-2__D2__Vellore__a03f5d1d.pdf",
+      "local_path": "papers/IEEE102L__Basic_Electrical_And_Electronics_Engineering/2023-2024__Winter__CAT-2__D2__Vellore__a03f5d1d.pdf",
+      "subject_raw": "Basic Electrical And Electronics Engineering [IEEE102L]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1620501,
+      "sha256": "cfe9a810c8f05740d68e9fff44527fa2fccad58c6c074c43eec7931cc34ff0d3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/utlqk90inwemhakwhjcj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/utlqk90inwemhakwhjcj.jpg"
+    },
+    {
+      "_id": "6891cf32f6766a56a03f5dfa",
+      "filename": "2024-2025__Winter__FAT__D1__Vellore__a03f5dfa.pdf",
+      "local_path": "papers/IEEE102L__Basic_Electrical_And_Electronics_Engineering/2024-2025__Winter__FAT__D1__Vellore__a03f5dfa.pdf",
+      "subject_raw": "Basic Electrical And Electronics Engineering [IEEE102L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1684354,
+      "sha256": "7c436c7222fef0e42268c039d98744f4406295ad101158ae8b2fcbe61207d930",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/n0ks1gw2aasmbbpogjol.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/n0ks1gw2aasmbbpogjol.jpg"
+    }
+  ]
+}

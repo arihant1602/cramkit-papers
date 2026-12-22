@@ -1,0 +1,104 @@
+{
+  "course_code": "IASWE202",
+  "course_title": "Data Structures and Algorithms",
+  "course_folder": "IASWE202__Data_Structures_and_Algorithms",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 1249294,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Data Structures and Algorithms [IASWE202]"
+  ],
+  "years": {
+    "2026-2027": 4
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "F1": 3,
+    "F2": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6af9d9c187cba7471bc6f7c9",
+      "filename": "2026-2027__Fall__CAT-1__F1__Vellore__1bc6f7c9.pdf",
+      "local_path": "papers/IASWE202__Data_Structures_and_Algorithms/2026-2027__Fall__CAT-1__F1__Vellore__1bc6f7c9.pdf",
+      "subject_raw": "Data Structures and Algorithms [IASWE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 122019,
+      "sha256": "774546d1ca46ae6a538a4ee180fd263e88ab634ded3ea2bb10e2d898f2c6ed68",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794672753069-flwc7cuxfrm.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794672753069-flwc7cuxfrm.jpg"
+    },
+    {
+      "_id": "6af9ae34d3140a8166101aba",
+      "filename": "2026-2027__Fall__CAT-2__F1__Vellore__66101aba.pdf",
+      "local_path": "papers/IASWE202__Data_Structures_and_Algorithms/2026-2027__Fall__CAT-2__F1__Vellore__66101aba.pdf",
+      "subject_raw": "Data Structures and Algorithms [IASWE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 174287,
+      "sha256": "bc79c342d0ebd8ad7421060fbf13fb122ea648470f5006e6f1e04b93747a30d9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794672670605-idwxeza6uei.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794672670605-idwxeza6uei.jpg"
+    },
+    {
+      "_id": "6ac23667d9d470945ee0bfbb",
+      "filename": "2026-2027__Fall__CAT-2__F2__Vellore__5ee0bfbb.pdf",
+      "local_path": "papers/IASWE202__Data_Structures_and_Algorithms/2026-2027__Fall__CAT-2__F2__Vellore__5ee0bfbb.pdf",
+      "subject_raw": "Data Structures and Algorithms [IASWE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 603017,
+      "sha256": "46c35b7bb17c0311267c0cdfb65e689fdfb0ea913b5fb02ee33cc4b87b89a353",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1791099765705-nya9v1w9sn.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1791099765705-nya9v1w9sn.jpg"
+    },
+    {
+      "_id": "6b07f007eb023ef428b1e91a",
+      "filename": "2026-2027__Fall__FAT__F1__Vellore__28b1e91a.pdf",
+      "local_path": "papers/IASWE202__Data_Structures_and_Algorithms/2026-2027__Fall__FAT__F1__Vellore__28b1e91a.pdf",
+      "subject_raw": "Data Structures and Algorithms [IASWE202]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 349971,
+      "sha256": "b784157ddffc0c91efd285e0ef4f36774fcc3e5a8d8484efe1e35f5665d18c5e",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795611134206-0ip3r6iw4mms.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795611134206-0ip3r6iw4mms.jpg"
+    }
+  ]
+}

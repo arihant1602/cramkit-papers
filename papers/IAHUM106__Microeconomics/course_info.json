@@ -1,0 +1,104 @@
+{
+  "course_code": "IAHUM106",
+  "course_title": "Microeconomics",
+  "course_folder": "IAHUM106__Microeconomics",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 4371649,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Microeconomics [IAHUM106]"
+  ],
+  "years": {
+    "2026-2027": 4
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 3,
+    "B2": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6af9e0d76844e780dbc65cd4",
+      "filename": "2026-2027__Fall__CAT-1__B1__Vellore__dbc65cd4.pdf",
+      "local_path": "papers/IAHUM106__Microeconomics/2026-2027__Fall__CAT-1__B1__Vellore__dbc65cd4.pdf",
+      "subject_raw": "Microeconomics [IAHUM106]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 81504,
+      "sha256": "dba7ac2a202a8a8cbe6da429fc04220ac91b3e987d1b420d42e5cc9e5f206fef",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794671871449-hped94bld7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794671871449-hped94bld7.jpg"
+    },
+    {
+      "_id": "6a82d58d48ff6dd780ca5fcd",
+      "filename": "2026-2027__Fall__CAT-1__B2__Vellore__80ca5fcd.pdf",
+      "local_path": "papers/IAHUM106__Microeconomics/2026-2027__Fall__CAT-1__B2__Vellore__80ca5fcd.pdf",
+      "subject_raw": "Microeconomics [IAHUM106]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3875565,
+      "sha256": "3e68e0bcf715b588f3ee0f7291cdf199d03f9b4c6ebac772605b77967fc27168",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786959245233-fab6xmfr2t9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786959245233-fab6xmfr2t9.jpg"
+    },
+    {
+      "_id": "6af9ae01776f53d5825f9417",
+      "filename": "2026-2027__Fall__CAT-2__B1__Vellore__825f9417.pdf",
+      "local_path": "papers/IAHUM106__Microeconomics/2026-2027__Fall__CAT-2__B1__Vellore__825f9417.pdf",
+      "subject_raw": "Microeconomics [IAHUM106]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 241647,
+      "sha256": "8f6cb199d7ca0a47adc2f4eab6cf4ebdc9f9535142488b0e7d2d787cdbe32f5a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794671757349-46kr1yf1v93.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794671757349-46kr1yf1v93.jpg"
+    },
+    {
+      "_id": "6af9af2a31b50472cd42bbcd",
+      "filename": "2026-2027__Fall__FAT__B1__Vellore__cd42bbcd.pdf",
+      "local_path": "papers/IAHUM106__Microeconomics/2026-2027__Fall__FAT__B1__Vellore__cd42bbcd.pdf",
+      "subject_raw": "Microeconomics [IAHUM106]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 172933,
+      "sha256": "108cbd284f89620f42e9ae94d22c19357111ab376c1fb6d3508fb999f353fb95",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794671944763-ihx3d8s4v9m.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794671944763-ihx3d8s4v9m.jpg"
+    }
+  ]
+}

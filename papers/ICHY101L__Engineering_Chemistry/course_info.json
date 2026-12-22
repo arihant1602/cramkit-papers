@@ -1,0 +1,86 @@
+{
+  "course_code": "ICHY101L",
+  "course_title": "Engineering Chemistry",
+  "course_folder": "ICHY101L__Engineering_Chemistry",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 6987224,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Engineering Chemistry [ICHY101L]"
+  ],
+  "years": {
+    "2023-2024": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 1,
+    "B2": 2
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891c6d1f6766a56a03f5cac",
+      "filename": "2023-2024__Fall__CAT-1__B2__Vellore__a03f5cac.pdf",
+      "local_path": "papers/ICHY101L__Engineering_Chemistry/2023-2024__Fall__CAT-1__B2__Vellore__a03f5cac.pdf",
+      "subject_raw": "Engineering Chemistry [ICHY101L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3699053,
+      "sha256": "8eba6b3056d6c21109cda87b33c362c6a14dbd3bb9083b97d6548e4105eb024b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ajfvf0xjtuw20jdnbkyi.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ajfvf0xjtuw20jdnbkyi.jpg"
+    },
+    {
+      "_id": "6891c882f6766a56a03f5cef",
+      "filename": "2023-2024__Fall__CAT-2__B2__Vellore_AK__a03f5cef.pdf",
+      "local_path": "papers/ICHY101L__Engineering_Chemistry/2023-2024__Fall__CAT-2__B2__Vellore_AK__a03f5cef.pdf",
+      "subject_raw": "Engineering Chemistry [ICHY101L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 1602597,
+      "sha256": "13918582099b30cad2ebc9caba729f0c8120c1d78f51f6c411f70e9482a59082",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/kcej2wfhxu6xbchnebk6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/kcej2wfhxu6xbchnebk6.jpg"
+    },
+    {
+      "_id": "6891cd33f6766a56a03f5daa",
+      "filename": "2023-2024__Fall__FAT__A1__Vellore__a03f5daa.pdf",
+      "local_path": "papers/ICHY101L__Engineering_Chemistry/2023-2024__Fall__FAT__A1__Vellore__a03f5daa.pdf",
+      "subject_raw": "Engineering Chemistry [ICHY101L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1685574,
+      "sha256": "0d20534629e53084e8c42252b94783a422ed0a8208126140d38f1192b6bd1e35",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/dv1zlzs8ctwwpm3qv4jc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/dv1zlzs8ctwwpm3qv4jc.jpg"
+    }
+  ]
+}
