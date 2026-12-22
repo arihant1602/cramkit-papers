@@ -1,0 +1,47 @@
+{
+  "course_code": "BCSE407L",
+  "course_title": "Computer Vision",
+  "course_folder": "BCSE407L__Computer_Vision",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 1469320,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Computer Vision [BCSE407L]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Fall Semester": 1
+  },
+  "exams": {
+    "FAT": 1
+  },
+  "slots": {
+    "D1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "692613b7b7e4cc0278d8be2c",
+      "filename": "2025-2026__Fall__FAT__D1__Vellore__78d8be2c.pdf",
+      "local_path": "papers/BCSE407L__Computer_Vision/2025-2026__Fall__FAT__D1__Vellore__78d8be2c.pdf",
+      "subject_raw": "Computer Vision [BCSE407L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1469320,
+      "sha256": "39201bb5fc423db12a895a23d7fbbce13d6e80e4419493035f70cda7de7c7bc9",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764094499069-2imaa4vgp21.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764094499069-2imaa4vgp21.jpg"
+    }
+  ]
+}

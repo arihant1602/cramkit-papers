@@ -1,0 +1,161 @@
+{
+  "course_code": "BCSE403L",
+  "course_title": "Digital Image Processing",
+  "course_folder": "BCSE403L__Digital_Image_Processing",
+  "paper_count": 7,
+  "downloaded_count": 7,
+  "total_size_bytes": 12869869,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Digital Image Processing [BCSE403L]"
+  ],
+  "years": {
+    "2025-2026": 6,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 2,
+    "Winter Semester": 5
+  },
+  "exams": {
+    "CAT-1": 2,
+    "CAT-2": 3,
+    "FAT": 2
+  },
+  "slots": {
+    "B2": 1,
+    "F1": 3,
+    "F2": 3
+  },
+  "campuses": {
+    "Vellore": 7
+  },
+  "papers": [
+    {
+      "_id": "69fb1c53d4914ba863b695f3",
+      "filename": "2025-2026__Winter__CAT-1__F1__Vellore__63b695f3.pdf",
+      "local_path": "papers/BCSE403L__Digital_Image_Processing/2025-2026__Winter__CAT-1__F1__Vellore__63b695f3.pdf",
+      "subject_raw": "Digital Image Processing [BCSE403L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 269810,
+      "sha256": "ffc20527c1638eea21a24e651d338b43c6284e25a8620391c6a85f906f1dc2fe",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778008793313-1dw1uftmbd2.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778008793313-1dw1uftmbd2.jpg"
+    },
+    {
+      "_id": "69fb20c6c3fdb93249f858b7",
+      "filename": "2025-2026__Fall__CAT-1__F2__Vellore__49f858b7.pdf",
+      "local_path": "papers/BCSE403L__Digital_Image_Processing/2025-2026__Fall__CAT-1__F2__Vellore__49f858b7.pdf",
+      "subject_raw": "Digital Image Processing [BCSE403L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 4313654,
+      "sha256": "6e4b5ad1987af4a19ae7cfaaeb5ce637ebf7dff54e44aa0824a80c13ef727a1b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777971719076-hi6tqhpaub.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777971719076-hi6tqhpaub.jpg"
+    },
+    {
+      "_id": "69cb7313f5d7743093ffb538",
+      "filename": "2025-2026__Winter__CAT-2__F1__Vellore__93ffb538.pdf",
+      "local_path": "papers/BCSE403L__Digital_Image_Processing/2025-2026__Winter__CAT-2__F1__Vellore__93ffb538.pdf",
+      "subject_raw": "Digital Image Processing [BCSE403L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1027658,
+      "sha256": "b0c8d3c4bc18ee2bdb9ad76ef2ea2a75451d0f9d7cb09d1b4fd270d514223585",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774197276334-nbsi9h5cvw.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774197276334-nbsi9h5cvw.jpg"
+    },
+    {
+      "_id": "69bf8df56824e8a044e1420f",
+      "filename": "2025-2026__Winter__CAT-2__F2__Vellore__44e1420f.pdf",
+      "local_path": "papers/BCSE403L__Digital_Image_Processing/2025-2026__Winter__CAT-2__F2__Vellore__44e1420f.pdf",
+      "subject_raw": "Digital Image Processing [BCSE403L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 363876,
+      "sha256": "7d3b5af3c8efdba85bbedd399b8c7275ba27785b96a600a85bc550db756642b8",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774161011752-pnfghr1z6fs.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774161011752-pnfghr1z6fs.jpg"
+    },
+    {
+      "_id": "69fb440fd4675df60b91db6b",
+      "filename": "2025-2026__Winter__FAT__F1__Vellore__0b91db6b.pdf",
+      "local_path": "papers/BCSE403L__Digital_Image_Processing/2025-2026__Winter__FAT__F1__Vellore__0b91db6b.pdf",
+      "subject_raw": "Digital Image Processing [BCSE403L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3378361,
+      "sha256": "3ce809f08312fc46b0a75a11811df88e9d96cd8a4439c04359177e9252b765a0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778074638929-gfent09y855.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778074638929-gfent09y855.jpg"
+    },
+    {
+      "_id": "6a0387fcc0d1ac5048d0cf33",
+      "filename": "2025-2026__Winter__FAT__F2__Vellore__48d0cf33.pdf",
+      "local_path": "papers/BCSE403L__Digital_Image_Processing/2025-2026__Winter__FAT__F2__Vellore__48d0cf33.pdf",
+      "subject_raw": "Digital Image Processing [BCSE403L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2683855,
+      "sha256": "ee34711ffa143205e948e6488c9c2e7aad1abaaa10e3e53671e4c0faaae4ac94",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778226748182-ood9txbeqhd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778226748182-ood9txbeqhd.jpg"
+    },
+    {
+      "_id": "6abcbfa6f856cd8eb574c9cc",
+      "filename": "2026-2027__Fall__CAT-2__B2__Vellore__b574c9cc.pdf",
+      "local_path": "papers/BCSE403L__Digital_Image_Processing/2026-2027__Fall__CAT-2__B2__Vellore__b574c9cc.pdf",
+      "subject_raw": "Digital Image Processing [BCSE403L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 832655,
+      "sha256": "f744071d13cec0ec226616532c0afc890a543c7dc6c51acb31eae85719acbea5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790754726125-x5ljxs9ich.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790754726125-x5ljxs9ich.jpg"
+    }
+  ]
+}

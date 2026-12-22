@@ -1,0 +1,161 @@
+{
+  "course_code": "BCSE402L",
+  "course_title": "Big Data Analytics",
+  "course_folder": "BCSE402L__Big_Data_Analytics",
+  "paper_count": 7,
+  "downloaded_count": 7,
+  "total_size_bytes": 6091473,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Big Data Analytics [BCSE402L]"
+  ],
+  "years": {
+    "2024-2025": 1,
+    "2025-2026": 2,
+    "2026-2027": 4
+  },
+  "semesters": {
+    "Fall Semester": 7
+  },
+  "exams": {
+    "CAT-1": 3,
+    "FAT": 4
+  },
+  "slots": {
+    "B2": 1,
+    "E1": 2,
+    "E2": 2,
+    "F2": 2
+  },
+  "campuses": {
+    "Vellore": 7
+  },
+  "papers": [
+    {
+      "_id": "6891c2aff6766a56a03f5c0a",
+      "filename": "2024-2025__Fall__FAT__B2__Vellore__a03f5c0a.pdf",
+      "local_path": "papers/BCSE402L__Big_Data_Analytics/2024-2025__Fall__FAT__B2__Vellore__a03f5c0a.pdf",
+      "subject_raw": "Big Data Analytics [BCSE402L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1273011,
+      "sha256": "959507b773ccc86cd2820b2fdbb1d21e3715f6c0caa55dc4791df5356e26e624",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ox7ylhknoerfs1o83dii.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ox7ylhknoerfs1o83dii.jpg"
+    },
+    {
+      "_id": "68a85516fb2dafc8a229f989",
+      "filename": "2025-2026__Fall__CAT-1__F2__Vellore__a229f989.pdf",
+      "local_path": "papers/BCSE402L__Big_Data_Analytics/2025-2026__Fall__CAT-1__F2__Vellore__a229f989.pdf",
+      "subject_raw": "Big Data Analytics [BCSE402L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3255426,
+      "sha256": "bfcbb395553ee797bef56dcf7704f5fedfc0fc6a9a13688118b734cb73370f08",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/sopq3uv2wgdnje9sfxbu.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/sopq3uv2wgdnje9sfxbu.jpg"
+    },
+    {
+      "_id": "692eeaf798954831d31a3193",
+      "filename": "2025-2026__Fall__FAT__F2__Vellore__d31a3193.pdf",
+      "local_path": "papers/BCSE402L__Big_Data_Analytics/2025-2026__Fall__FAT__F2__Vellore__d31a3193.pdf",
+      "subject_raw": "Big Data Analytics [BCSE402L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 279771,
+      "sha256": "611769ca5868f93d2a16bb14be3f0f79c595fc1df205c5931de7d7a3d7908dbc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764682422520-1h7ivax24df.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764682422520-1h7ivax24df.jpg"
+    },
+    {
+      "_id": "6a91ae5981a58d83c2c22ff7",
+      "filename": "2026-2027__Fall__CAT-1__E1__Vellore__c2c22ff7.pdf",
+      "local_path": "papers/BCSE402L__Big_Data_Analytics/2026-2027__Fall__CAT-1__E1__Vellore__c2c22ff7.pdf",
+      "subject_raw": "Big Data Analytics [BCSE402L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 215864,
+      "sha256": "8ae0aa7940eb0110b6e48517569b0b40ee122fdd308983d6e2e65185e2398cfd",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1787932248823-tflx3zoo2i.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1787932248823-tflx3zoo2i.jpg"
+    },
+    {
+      "_id": "6a91ae8481a58d83c2c23006",
+      "filename": "2026-2027__Fall__CAT-1__E2__Vellore__c2c23006.pdf",
+      "local_path": "papers/BCSE402L__Big_Data_Analytics/2026-2027__Fall__CAT-1__E2__Vellore__c2c23006.pdf",
+      "subject_raw": "Big Data Analytics [BCSE402L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 206738,
+      "sha256": "408dfc17791fc46cab265c1ed03d11629956bb0d268e8dbc9aa6a2e24b6b41fa",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1787932292722-vdhf9sj526o.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1787932292722-vdhf9sj526o.jpg"
+    },
+    {
+      "_id": "6b04809cb5c7adcb76259958",
+      "filename": "2026-2027__Fall__FAT__E1__Vellore__76259958.pdf",
+      "local_path": "papers/BCSE402L__Big_Data_Analytics/2026-2027__Fall__FAT__E1__Vellore__76259958.pdf",
+      "subject_raw": "Big Data Analytics [BCSE402L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 342485,
+      "sha256": "a772ee70b1a53934d4fdc79ebdb0e8bfd1e4bd52f81001c259c915826bad7c01",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795457180115-yv1i9szhvep.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795457180115-yv1i9szhvep.jpg"
+    },
+    {
+      "_id": "6b054cdfac12a7aeed436358",
+      "filename": "2026-2027__Fall__FAT__E2__Vellore__ed436358.pdf",
+      "local_path": "papers/BCSE402L__Big_Data_Analytics/2026-2027__Fall__FAT__E2__Vellore__ed436358.pdf",
+      "subject_raw": "Big Data Analytics [BCSE402L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 518178,
+      "sha256": "b0578d739cfa6eea9cc3fbda100baa25651f13acf059d071e6117cd1684753cc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795509471164-3kjq95trrxo.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795509471164-3kjq95trrxo.jpg"
+    }
+  ]
+}

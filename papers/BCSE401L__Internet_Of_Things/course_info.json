@@ -1,0 +1,85 @@
+{
+  "course_code": "BCSE401L",
+  "course_title": "Internet Of Things",
+  "course_folder": "BCSE401L__Internet_Of_Things",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 4587833,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Internet Of Things [BCSE401L]"
+  ],
+  "years": {
+    "2024-2025": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "C1": 2,
+    "C2": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891d246f6766a56a03f5e80",
+      "filename": "2024-2025__Fall__CAT-1__C1__Vellore__a03f5e80.pdf",
+      "local_path": "papers/BCSE401L__Internet_Of_Things/2024-2025__Fall__CAT-1__C1__Vellore__a03f5e80.pdf",
+      "subject_raw": "Internet Of Things [BCSE401L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1000957,
+      "sha256": "a508e2f690675d6558d1214371dadaf71224b25bf3a54fc702b3569964953045",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/psjlynspxw50rzhkm1vz.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/psjlynspxw50rzhkm1vz.jpg"
+    },
+    {
+      "_id": "6891c152f6766a56a03f5bcb",
+      "filename": "2024-2025__Fall__FAT__C1__Vellore__a03f5bcb.pdf",
+      "local_path": "papers/BCSE401L__Internet_Of_Things/2024-2025__Fall__FAT__C1__Vellore__a03f5bcb.pdf",
+      "subject_raw": "Internet Of Things [BCSE401L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 457857,
+      "sha256": "fcbb026f5905a678f624df356602859e1b7997bfef568a59f2c46f833b019089",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/oaut5kbzikdbadkdsmqv.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/oaut5kbzikdbadkdsmqv.jpg"
+    },
+    {
+      "_id": "6891bda1f6766a56a03f5b2d",
+      "filename": "2024-2025__Fall__FAT__C2__Vellore__a03f5b2d.pdf",
+      "local_path": "papers/BCSE401L__Internet_Of_Things/2024-2025__Fall__FAT__C2__Vellore__a03f5b2d.pdf",
+      "subject_raw": "Internet Of Things [BCSE401L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3129019,
+      "sha256": "45097f86cea166f2675bd4c5de6243052bdc2c56ea4e09987dc9c398eae4445b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/yl1omueqttoppplsnfhc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/yl1omueqttoppplsnfhc.jpg"
+    }
+  ]
+}
