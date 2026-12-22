@@ -1,0 +1,124 @@
+{
+  "course_code": "BCSE408L",
+  "course_title": "Cloud Computing",
+  "course_folder": "BCSE408L__Cloud_Computing",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 3184657,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Cloud Computing [BCSE408L]"
+  ],
+  "years": {
+    "2025-2026": 4,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 3,
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 2,
+    "FAT": 3
+  },
+  "slots": {
+    "B1": 2,
+    "C1": 1,
+    "D1": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "68a37bb5c490ccf62dda6fae",
+      "filename": "2025-2026__Fall__CAT-1__B1__Vellore__2dda6fae.pdf",
+      "local_path": "papers/BCSE408L__Cloud_Computing/2025-2026__Fall__CAT-1__B1__Vellore__2dda6fae.pdf",
+      "subject_raw": "Cloud Computing [BCSE408L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 74472,
+      "sha256": "d34ca3115c6220d246e3407b6400a42045b1b730c4b6953fddba10682c141b92",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ymetkgbiazdlrl7rrkhv.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ymetkgbiazdlrl7rrkhv.jpg"
+    },
+    {
+      "_id": "69c21c9fdfd053dd09066532",
+      "filename": "2025-2026__Winter__CAT-1__D1__Vellore_AK__09066532.pdf",
+      "local_path": "papers/BCSE408L__Cloud_Computing/2025-2026__Winter__CAT-1__D1__Vellore_AK__09066532.pdf",
+      "subject_raw": "Cloud Computing [BCSE408L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 188262,
+      "sha256": "65968b35490975b9e303a1fdb2fe13f1a5364b78e3288bf148d0abc15b58ae86",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773765626828-rlseme7wnp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773765626828-rlseme7wnp.jpg"
+    },
+    {
+      "_id": "6928495b4c7c5e9d71145bad",
+      "filename": "2025-2026__Fall__FAT__B1__Vellore__71145bad.pdf",
+      "local_path": "papers/BCSE408L__Cloud_Computing/2025-2026__Fall__FAT__B1__Vellore__71145bad.pdf",
+      "subject_raw": "Cloud Computing [BCSE408L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 951034,
+      "sha256": "cb7f133769f766bd83abce8c24e66bc06e2d2d1feadaa22f49fe4db69d98eca8",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764240122835-q9wpjg7i6e.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764240122835-q9wpjg7i6e.jpg"
+    },
+    {
+      "_id": "69f302124fe2d46a959dcdf5",
+      "filename": "2025-2026__Winter__FAT__D1__Vellore__959dcdf5.pdf",
+      "local_path": "papers/BCSE408L__Cloud_Computing/2025-2026__Winter__FAT__D1__Vellore__959dcdf5.pdf",
+      "subject_raw": "Cloud Computing [BCSE408L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1718661,
+      "sha256": "0ad6b2362e5e965b0e13cf2c51ccefcb21eaebc8cc77b366b4e7f89b181e1e58",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777533457912-esee03l32xs.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777533457912-esee03l32xs.jpg"
+    },
+    {
+      "_id": "6afdf09377c67ccd177a4f07",
+      "filename": "2026-2027__Fall__FAT__C1__Vellore__177a4f07.pdf",
+      "local_path": "papers/BCSE408L__Cloud_Computing/2026-2027__Fall__FAT__C1__Vellore__177a4f07.pdf",
+      "subject_raw": "Cloud Computing [BCSE408L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 252228,
+      "sha256": "df418a207146698d43d1aab38fe4edc4336e373582ce317e0676249b889735dc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795020114240-y1rzgxi8gng.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795020114240-y1rzgxi8gng.jpg"
+    }
+  ]
+}

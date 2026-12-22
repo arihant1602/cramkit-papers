@@ -1,0 +1,106 @@
+{
+  "course_code": "BCSE417L",
+  "course_title": "Machine Vision",
+  "course_folder": "BCSE417L__Machine_Vision",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 2371596,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Machine Vision [BCSE417L]"
+  ],
+  "years": {
+    "2024-2025": 1,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 4
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 2
+  },
+  "slots": {
+    "A2": 1,
+    "D1": 1,
+    "D2": 2
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6891d69ef6766a56a03f5f44",
+      "filename": "2024-2025__Winter__FAT__A2__Vellore__a03f5f44.pdf",
+      "local_path": "papers/BCSE417L__Machine_Vision/2024-2025__Winter__FAT__A2__Vellore__a03f5f44.pdf",
+      "subject_raw": "Machine Vision [BCSE417L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1269707,
+      "sha256": "63e56bd3719f751a577fb2c3ed299e565803702a65e7a767f8c3395fd288b563",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ejcqkm2hqungykndlmdy.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ejcqkm2hqungykndlmdy.jpg"
+    },
+    {
+      "_id": "69fb1c35d4914ba863b69443",
+      "filename": "2025-2026__Winter__CAT-1__D2__Vellore__63b69443.pdf",
+      "local_path": "papers/BCSE417L__Machine_Vision/2025-2026__Winter__CAT-1__D2__Vellore__63b69443.pdf",
+      "subject_raw": "Machine Vision [BCSE417L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 149627,
+      "sha256": "471277bbd55f7ba6aad49a369cc660f76a919babee99c23ae3f0ea1b305b4c73",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1778008916368-7a53aevzvuk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1778008916368-7a53aevzvuk.jpg"
+    },
+    {
+      "_id": "69ce12e05ce1946a26d7ec01",
+      "filename": "2025-2026__Winter__CAT-2__D2__Vellore__26d7ec01.pdf",
+      "local_path": "papers/BCSE417L__Machine_Vision/2025-2026__Winter__CAT-2__D2__Vellore__26d7ec01.pdf",
+      "subject_raw": "Machine Vision [BCSE417L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 463300,
+      "sha256": "5a664e7031eb0f8d74cca6c7ddf572a0cc9f258e17fd1265c948ce41d879ca74",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1774197374294-lwf5s7l2km.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1774197374294-lwf5s7l2km.jpg"
+    },
+    {
+      "_id": "69f4a8a2c76f0e4da26d8398",
+      "filename": "2025-2026__Winter__FAT__D1__Vellore__a26d8398.pdf",
+      "local_path": "papers/BCSE417L__Machine_Vision/2025-2026__Winter__FAT__D1__Vellore__a26d8398.pdf",
+      "subject_raw": "Machine Vision [BCSE417L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 488962,
+      "sha256": "0964e86fe637738719dea4be3454b13ae38b1a6386da3d619ab0b76e149ad86a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777627904226-g0oyiwx23vj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777627904226-g0oyiwx23vj.jpg"
+    }
+  ]
+}
