@@ -1,0 +1,124 @@
+{
+  "course_code": "BEEE302L",
+  "course_title": "Digital Signal Processing",
+  "course_folder": "BEEE302L__Digital_Signal_Processing",
+  "paper_count": 5,
+  "downloaded_count": 5,
+  "total_size_bytes": 1667736,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Digital Signal Processing [BEEE302L]"
+  ],
+  "years": {
+    "2021-2022": 2,
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 4,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "E1": 3,
+    "F1": 2
+  },
+  "campuses": {
+    "Vellore": 5
+  },
+  "papers": [
+    {
+      "_id": "6b01b1d0f0ea61917752aefa",
+      "filename": "2021-2022__Winter__CAT-2__F1__Vellore__7752aefa.pdf",
+      "local_path": "papers/BEEE302L__Digital_Signal_Processing/2021-2022__Winter__CAT-2__F1__Vellore__7752aefa.pdf",
+      "subject_raw": "Digital Signal Processing [BEEE302L]",
+      "year": "2021-2022",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 358761,
+      "sha256": "b72c24becd0e15a71dc1a7928b7ee37d0558823bd0f3d3eef830a183d17b8830",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795177351551-iuno3b0yw5d.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795177351551-iuno3b0yw5d.jpg"
+    },
+    {
+      "_id": "6b06b5cb05898b25723ac84e",
+      "filename": "2021-2022__Fall__FAT__F1__Vellore__723ac84e.pdf",
+      "local_path": "papers/BEEE302L__Digital_Signal_Processing/2021-2022__Fall__FAT__F1__Vellore__723ac84e.pdf",
+      "subject_raw": "Digital Signal Processing [BEEE302L]",
+      "year": "2021-2022",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 444676,
+      "sha256": "fd4dc15a1308ec86587fb020939a06d7c9293d5f34261b271e468e5d37b15c53",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795430122044-vvz1pw2ok69.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795430122044-vvz1pw2ok69.jpg"
+    },
+    {
+      "_id": "6a7d6e21b30187a1b1285026",
+      "filename": "2026-2027__Fall__CAT-1__E1__Vellore__b1285026.pdf",
+      "local_path": "papers/BEEE302L__Digital_Signal_Processing/2026-2027__Fall__CAT-1__E1__Vellore__b1285026.pdf",
+      "subject_raw": "Digital Signal Processing [BEEE302L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 189732,
+      "sha256": "e66ac3230553dc4de3e88f9434099481bf0c1aef8c3fc28f62c1ed66ba1762b8",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786600086125-fgxgksy77a.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786600086125-fgxgksy77a.jpg"
+    },
+    {
+      "_id": "6af3febd0c1755538ca3c620",
+      "filename": "2026-2027__Fall__CAT-2__E1__Vellore__8ca3c620.pdf",
+      "local_path": "papers/BEEE302L__Digital_Signal_Processing/2026-2027__Fall__CAT-2__E1__Vellore__8ca3c620.pdf",
+      "subject_raw": "Digital Signal Processing [BEEE302L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 298476,
+      "sha256": "ab30d04413c9e645ecfb9bb8d3059e8a5d098d88616613a9065e2009eb073b06",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1793726003126-40jximxhhs2.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1793726003126-40jximxhhs2.jpg"
+    },
+    {
+      "_id": "6b03f7b98a0842de9e4d3cb6",
+      "filename": "2026-2027__Fall__FAT__E1__Vellore__9e4d3cb6.pdf",
+      "local_path": "papers/BEEE302L__Digital_Signal_Processing/2026-2027__Fall__FAT__E1__Vellore__9e4d3cb6.pdf",
+      "subject_raw": "Digital Signal Processing [BEEE302L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 376091,
+      "sha256": "672c352fb5729ccf492c7b0528f88d21dd8ae99df9ff549493b24ab849fff76f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795418248634-ccr8h6snsga.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795418248634-ccr8h6snsga.jpg"
+    }
+  ]
+}

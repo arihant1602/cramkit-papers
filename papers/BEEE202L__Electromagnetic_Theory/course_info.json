@@ -1,0 +1,106 @@
+{
+  "course_code": "BEEE202L",
+  "course_title": "Electromagnetic Theory",
+  "course_folder": "BEEE202L__Electromagnetic_Theory",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 1750379,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Electromagnetic Theory [BEEE202L]"
+  ],
+  "years": {
+    "2023-2024": 2,
+    "2024-2025": 2
+  },
+  "semesters": {
+    "Fall Semester": 3,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-2": 1,
+    "FAT": 3
+  },
+  "slots": {
+    "A1": 1,
+    "D1": 2,
+    "D2": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6891c3f8f6766a56a03f5c40",
+      "filename": "2023-2024__Winter__FAT__A1__Vellore__a03f5c40.pdf",
+      "local_path": "papers/BEEE202L__Electromagnetic_Theory/2023-2024__Winter__FAT__A1__Vellore__a03f5c40.pdf",
+      "subject_raw": "Electromagnetic Theory [BEEE202L]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 194715,
+      "sha256": "dbd04b7d103cf322f9a43f0cac780b05006c7dcf724c32a436430360d1bf6419",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/kegovsuboubxjmeqydtd.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/kegovsuboubxjmeqydtd.jpg"
+    },
+    {
+      "_id": "6891c754f6766a56a03f5cc0",
+      "filename": "2023-2024__Fall__FAT__D2__Vellore__a03f5cc0.pdf",
+      "local_path": "papers/BEEE202L__Electromagnetic_Theory/2023-2024__Fall__FAT__D2__Vellore__a03f5cc0.pdf",
+      "subject_raw": "Electromagnetic Theory [BEEE202L]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 649280,
+      "sha256": "19e74069744843aac599bdd110d24f32d0a36a73875dd1d1e7504976b76dbaf7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/exi5znzo6sgmewhwrdmb.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/exi5znzo6sgmewhwrdmb.jpg"
+    },
+    {
+      "_id": "6891c2c0f6766a56a03f5c0d",
+      "filename": "2024-2025__Fall__CAT-2__D1__Vellore__a03f5c0d.pdf",
+      "local_path": "papers/BEEE202L__Electromagnetic_Theory/2024-2025__Fall__CAT-2__D1__Vellore__a03f5c0d.pdf",
+      "subject_raw": "Electromagnetic Theory [BEEE202L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 179480,
+      "sha256": "5d3167025c1ae75f0dcad5494a137512c126c084395c93a41726f56d936ad256",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/wyschmrx1p4t1uns4rg5.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/wyschmrx1p4t1uns4rg5.jpg"
+    },
+    {
+      "_id": "6891bee8f6766a56a03f5b61",
+      "filename": "2024-2025__Fall__FAT__D1__Vellore__a03f5b61.pdf",
+      "local_path": "papers/BEEE202L__Electromagnetic_Theory/2024-2025__Fall__FAT__D1__Vellore__a03f5b61.pdf",
+      "subject_raw": "Electromagnetic Theory [BEEE202L]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 726904,
+      "sha256": "87fab702d6aecd573cdbed730a4e7e1ae9f035aeed41d54792c656bd65e6d478",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/d8bblfcnapijokfinhi0.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/d8bblfcnapijokfinhi0.jpg"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "course_code": "BEEE301L",
+  "course_title": "Power Electronics",
+  "course_folder": "BEEE301L__Power_Electronics",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 815584,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Power Electronics [BEEE301L]"
+  ],
+  "years": {
+    "2026-2027": 2
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1
+  },
+  "slots": {
+    "D1": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6a7d69101bedb67491609226",
+      "filename": "2026-2027__Fall__CAT-1__D1__Vellore__91609226.pdf",
+      "local_path": "papers/BEEE301L__Power_Electronics/2026-2027__Fall__CAT-1__D1__Vellore__91609226.pdf",
+      "subject_raw": "Power Electronics [BEEE301L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 320768,
+      "sha256": "86115297fbe943892ff17b07a85217ed9c278b9faf98aed9baaa15778171277c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786514039124-ztmpgylsohn.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786514039124-ztmpgylsohn.jpg"
+    },
+    {
+      "_id": "6abfd163d9cdf51dd4323257",
+      "filename": "2026-2027__Fall__CAT-2__D1__Vellore__d4323257.pdf",
+      "local_path": "papers/BEEE301L__Power_Electronics/2026-2027__Fall__CAT-2__D1__Vellore__d4323257.pdf",
+      "subject_raw": "Power Electronics [BEEE301L]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 494816,
+      "sha256": "52c7168932a0fa1587a477c0491f28cba38d47ac0db749bc2b682c21dd3b431d",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1790764699190-cfhyxdfnebr.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1790764699190-cfhyxdfnebr.jpg"
+    }
+  ]
+}

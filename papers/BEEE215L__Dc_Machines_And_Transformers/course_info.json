@@ -1,0 +1,105 @@
+{
+  "course_code": "BEEE215L",
+  "course_title": "Dc Machines And Transformers",
+  "course_folder": "BEEE215L__Dc_Machines_And_Transformers",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 1314468,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Dc Machines And Transformers [BEEE215L]"
+  ],
+  "years": {
+    "2024-2025": 1,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 2,
+    "Winter Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 3
+  },
+  "slots": {
+    "B1": 1,
+    "G1": 3
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6891d4e0f6766a56a03f5efa",
+      "filename": "2024-2025__Winter__FAT__B1__Vellore__a03f5efa.pdf",
+      "local_path": "papers/BEEE215L__Dc_Machines_And_Transformers/2024-2025__Winter__FAT__B1__Vellore__a03f5efa.pdf",
+      "subject_raw": "Dc Machines And Transformers [BEEE215L]",
+      "year": "2024-2025",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 426098,
+      "sha256": "740362a99d4f7c69d4fd3cca233e52a16f8325f2d4a154d264b812edf73e6777",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/cxsv4gecbzzn7k0hssrs.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/cxsv4gecbzzn7k0hssrs.jpg"
+    },
+    {
+      "_id": "699f797563a8ceb32ea6bfca",
+      "filename": "2025-2026__Fall__CAT-1__G1__Vellore__2ea6bfca.pdf",
+      "local_path": "papers/BEEE215L__Dc_Machines_And_Transformers/2025-2026__Fall__CAT-1__G1__Vellore__2ea6bfca.pdf",
+      "subject_raw": "Dc Machines And Transformers [BEEE215L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 124882,
+      "sha256": "e0e6ea600000408fab4cccc6925474deec55c9c8b8f2363f051bffe9bc26cffc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1765116359068-0xs6dnuz96d.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1765116359068-0xs6dnuz96d.jpg"
+    },
+    {
+      "_id": "697a27f029e03349a15a50d9",
+      "filename": "2025-2026__Winter__FAT__G1__Vellore__a15a50d9.pdf",
+      "local_path": "papers/BEEE215L__Dc_Machines_And_Transformers/2025-2026__Winter__FAT__G1__Vellore__a15a50d9.pdf",
+      "subject_raw": "Dc Machines And Transformers [BEEE215L]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 178078,
+      "sha256": "7a8a008e788afac5478797a0280bcf7fc16166413fad52741677a726b15fc872",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1765115264004-xz3tam5t1fk.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1765115264004-xz3tam5t1fk.jpg"
+    },
+    {
+      "_id": "69e3b2b9c1b0d385e886e255",
+      "filename": "2025-2026__Fall__FAT__G1__Vellore__e886e255.pdf",
+      "local_path": "papers/BEEE215L__Dc_Machines_And_Transformers/2025-2026__Fall__FAT__G1__Vellore__e886e255.pdf",
+      "subject_raw": "Dc Machines And Transformers [BEEE215L]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "G1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 585410,
+      "sha256": "7341db4ef8c247c8f87f1ad5088642ed9ba53c989775533a6a32fd782750fa84",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776490688388-zvnscwyxdar.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776490688388-zvnscwyxdar.jpg"
+    }
+  ]
+}
