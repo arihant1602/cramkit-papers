@@ -1,0 +1,85 @@
+{
+  "course_code": "CBS3005",
+  "course_title": "Cloud, Microservices and Applications",
+  "course_folder": "CBS3005__Cloud_Microservices_and_Applications",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 7812205,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Cloud, Microservices and Applications [CBS3005]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "699d88e6b82188a3bfbfad71",
+      "filename": "2025-2026__Winter__CAT-1__C2__Vellore__bfbfad71.pdf",
+      "local_path": "papers/CBS3005__Cloud_Microservices_and_Applications/2025-2026__Winter__CAT-1__C2__Vellore__bfbfad71.pdf",
+      "subject_raw": "Cloud, Microservices and Applications [CBS3005]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2362654,
+      "sha256": "968349381bb6fe64536a2362fefd59fd439e686453011912b35f3ea8b6f24d5c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1770572314560-bvy3a7telja.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1770572314560-bvy3a7telja.jpg"
+    },
+    {
+      "_id": "69cbc865a07bbd856d7a4019",
+      "filename": "2025-2026__Winter__CAT-2__C2__Vellore__6d7a4019.pdf",
+      "local_path": "papers/CBS3005__Cloud_Microservices_and_Applications/2025-2026__Winter__CAT-2__C2__Vellore__6d7a4019.pdf",
+      "subject_raw": "Cloud, Microservices and Applications [CBS3005]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3159532,
+      "sha256": "b76160d93854b6cccac6f75fae63d0b4782318af1e9a904ccb7a7cf27ba1dff3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773986666898-a2romvaeq39.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773986666898-a2romvaeq39.jpg"
+    },
+    {
+      "_id": "69f236213683b7e06b7e002e",
+      "filename": "2025-2026__Winter__FAT__C2__Vellore__6b7e002e.pdf",
+      "local_path": "papers/CBS3005__Cloud_Microservices_and_Applications/2025-2026__Winter__FAT__C2__Vellore__6b7e002e.pdf",
+      "subject_raw": "Cloud, Microservices and Applications [CBS3005]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2290019,
+      "sha256": "17aa84da760e442cdc87e5e91143cd953773159732096c5d346afb640b57d79a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777361563461-luc1d4i56hg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777361563461-luc1d4i56hg.jpg"
+    }
+  ]
+}

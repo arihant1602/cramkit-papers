@@ -1,0 +1,85 @@
+{
+  "course_code": "CBS3012",
+  "course_title": "IT Project Management",
+  "course_folder": "CBS3012__IT_Project_Management",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 9507669,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "IT Project Management [CBS3012]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A2": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "699d8a1cd9c2642e1160cfff",
+      "filename": "2025-2026__Winter__CAT-1__A2__Vellore__1160cfff.pdf",
+      "local_path": "papers/CBS3012__IT_Project_Management/2025-2026__Winter__CAT-1__A2__Vellore__1160cfff.pdf",
+      "subject_raw": "IT Project Management [CBS3012]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2522460,
+      "sha256": "5db123a0549bfd720369ef6379d4bde4c626da7fbec33b980874a18efd6f17b6",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1770573180636-exgf74nkddn.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1770573180636-exgf74nkddn.jpg"
+    },
+    {
+      "_id": "69cb714b7bfbbad48c1c282a",
+      "filename": "2025-2026__Winter__CAT-2__A2__Vellore__8c1c282a.pdf",
+      "local_path": "papers/CBS3012__IT_Project_Management/2025-2026__Winter__CAT-2__A2__Vellore__8c1c282a.pdf",
+      "subject_raw": "IT Project Management [CBS3012]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3260964,
+      "sha256": "3b1bf79aa0306216746ff3798df7355dbde3ccfdea8f7b75c2643677841aee05",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1773986634039-tsf0l1njr9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1773986634039-tsf0l1njr9.jpg"
+    },
+    {
+      "_id": "69e9162de91ee3b8fc72448c",
+      "filename": "2025-2026__Winter__FAT__A2__Vellore__fc72448c.pdf",
+      "local_path": "papers/CBS3012__IT_Project_Management/2025-2026__Winter__FAT__A2__Vellore__fc72448c.pdf",
+      "subject_raw": "IT Project Management [CBS3012]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3724245,
+      "sha256": "3452045b3b844539d762c41cd41940b2180abc88eb700386182349f84d4e337b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1776843925741-d85143ararw.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1776843925741-d85143ararw.jpg"
+    }
+  ]
+}

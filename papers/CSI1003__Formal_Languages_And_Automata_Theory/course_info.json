@@ -1,0 +1,86 @@
+{
+  "course_code": "CSI1003",
+  "course_title": "Formal Languages And Automata Theory",
+  "course_folder": "CSI1003__Formal_Languages_And_Automata_Theory",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 4935753,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Formal Languages And Automata Theory [CSI1003]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "D1": 1,
+    "D2": 2
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68a5a84a89d93f3c5ba78f5e",
+      "filename": "2025-2026__Fall__CAT-1__D1__Vellore__5ba78f5e.pdf",
+      "local_path": "papers/CSI1003__Formal_Languages_And_Automata_Theory/2025-2026__Fall__CAT-1__D1__Vellore__5ba78f5e.pdf",
+      "subject_raw": "Formal Languages And Automata Theory [CSI1003]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "D1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 199821,
+      "sha256": "7a16899463ecb59113cf46bb1835720ce83c93a1d5975f7497378bf7b89595c2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/p6wmesxi2jlbciivsxq4.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/p6wmesxi2jlbciivsxq4.jpg"
+    },
+    {
+      "_id": "68e6032aa526b4cdfde74cd7",
+      "filename": "2025-2026__Fall__CAT-2__D2__Vellore__fde74cd7.pdf",
+      "local_path": "papers/CSI1003__Formal_Languages_And_Automata_Theory/2025-2026__Fall__CAT-2__D2__Vellore__fde74cd7.pdf",
+      "subject_raw": "Formal Languages And Automata Theory [CSI1003]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1343588,
+      "sha256": "7fb0ede6ed7edfedc1b19c21149682f09b5ae27d513847d1b02bdd72bddba6cb",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759904288499-6h3rbrs2azc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759904288499-6h3rbrs2azc.jpg"
+    },
+    {
+      "_id": "692741ca54f5c8b07ae903fa",
+      "filename": "2025-2026__Fall__FAT__D2__Vellore__7ae903fa.pdf",
+      "local_path": "papers/CSI1003__Formal_Languages_And_Automata_Theory/2025-2026__Fall__FAT__D2__Vellore__7ae903fa.pdf",
+      "subject_raw": "Formal Languages And Automata Theory [CSI1003]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "D2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3392344,
+      "sha256": "a3d8aa3e3e066e12fae0d13890dae9e5b12df3c09d265b8ad64ed1b7d44e2b73",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764180222226-1rryn80omke.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764180222226-1rryn80omke.jpg"
+    }
+  ]
+}

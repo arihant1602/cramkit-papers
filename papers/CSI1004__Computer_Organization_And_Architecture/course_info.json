@@ -1,0 +1,143 @@
+{
+  "course_code": "CSI1004",
+  "course_title": "Computer Organization And Architecture",
+  "course_folder": "CSI1004__Computer_Organization_And_Architecture",
+  "paper_count": 6,
+  "downloaded_count": 6,
+  "total_size_bytes": 5702147,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Computer Organization And Architecture [CSI1004]"
+  ],
+  "years": {
+    "2023-2024": 2,
+    "2025-2026": 4
+  },
+  "semesters": {
+    "Fall Semester": 6
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 2,
+    "FAT": 3
+  },
+  "slots": {
+    "A1": 2,
+    "A2": 2,
+    "F1": 1,
+    "F2": 1
+  },
+  "campuses": {
+    "Vellore": 6
+  },
+  "papers": [
+    {
+      "_id": "691c829d07e1f17c07a7d09d",
+      "filename": "2023-2024__Fall__FAT__F1__Vellore__07a7d09d.pdf",
+      "local_path": "papers/CSI1004__Computer_Organization_And_Architecture/2023-2024__Fall__FAT__F1__Vellore__07a7d09d.pdf",
+      "subject_raw": "Computer Organization And Architecture [CSI1004]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 403484,
+      "sha256": "6d9687685e44148560aa42aeb086967d9a949c1f3cd0cc94daf94c7abbfd809b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763462845688-9xqzdk7n2u.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763462845688-9xqzdk7n2u.jpg"
+    },
+    {
+      "_id": "691cad39a7e0a25a711d6818",
+      "filename": "2023-2024__Fall__FAT__F2__Vellore__711d6818.pdf",
+      "local_path": "papers/CSI1004__Computer_Organization_And_Architecture/2023-2024__Fall__FAT__F2__Vellore__711d6818.pdf",
+      "subject_raw": "Computer Organization And Architecture [CSI1004]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 514509,
+      "sha256": "ddcab04a1224f22863accc4072d986c7e650bf4d47c08f07f6d7d84cc2a1a9c2",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763462857820-r7p4qnizj7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763462857820-r7p4qnizj7.jpg"
+    },
+    {
+      "_id": "68eb5cb2775e5e45be5d760f",
+      "filename": "2025-2026__Fall__CAT-1__A2__Vellore_AK__be5d760f.pdf",
+      "local_path": "papers/CSI1004__Computer_Organization_And_Architecture/2025-2026__Fall__CAT-1__A2__Vellore_AK__be5d760f.pdf",
+      "subject_raw": "Computer Organization And Architecture [CSI1004]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 1291958,
+      "sha256": "49ba5178e417fef6639dc9c1625dcb93463af1f4e7f40f6c99f5f259002ef209",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760253725195-biqn1rd0wo.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760253725195-biqn1rd0wo.jpg"
+    },
+    {
+      "_id": "691962b56083db43fe7ba161",
+      "filename": "2025-2026__Fall__CAT-2__A1__Vellore__fe7ba161.pdf",
+      "local_path": "papers/CSI1004__Computer_Organization_And_Architecture/2025-2026__Fall__CAT-2__A1__Vellore__fe7ba161.pdf",
+      "subject_raw": "Computer Organization And Architecture [CSI1004]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1352450,
+      "sha256": "6b96fd7c6728fd002f88728cf560f062c3853148ee12c0dcf02adfc550d88d09",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763271263497-gckucddo9bg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763271263497-gckucddo9bg.jpg"
+    },
+    {
+      "_id": "691963521cc9c290a75c4ce0",
+      "filename": "2025-2026__Fall__CAT-2__A2__Vellore__a75c4ce0.pdf",
+      "local_path": "papers/CSI1004__Computer_Organization_And_Architecture/2025-2026__Fall__CAT-2__A2__Vellore__a75c4ce0.pdf",
+      "subject_raw": "Computer Organization And Architecture [CSI1004]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "A2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 786193,
+      "sha256": "62f7bfe4163b3d19d0db08615b41b4b7942ce401505458f93e775bca75e8ccb4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763271486547-n1wefhlfuz.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763271486547-n1wefhlfuz.jpg"
+    },
+    {
+      "_id": "691db301c87dacca86213e9b",
+      "filename": "2025-2026__Fall__FAT__A1__Vellore__86213e9b.pdf",
+      "local_path": "papers/CSI1004__Computer_Organization_And_Architecture/2025-2026__Fall__FAT__A1__Vellore__86213e9b.pdf",
+      "subject_raw": "Computer Organization And Architecture [CSI1004]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1353553,
+      "sha256": "9d33e950c56a7ce4d827481e684e2998c8f88d8161b6f1b7e8713a9958cdc7d4",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763540138957-gf4mqehwtlh.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763540138957-gf4mqehwtlh.jpg"
+    }
+  ]
+}

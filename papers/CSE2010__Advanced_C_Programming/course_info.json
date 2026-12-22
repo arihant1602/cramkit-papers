@@ -1,0 +1,86 @@
+{
+  "course_code": "CSE2010",
+  "course_title": "Advanced C Programming",
+  "course_folder": "CSE2010__Advanced_C_Programming",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 1465319,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Advanced C Programming [CSE2010]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "C1": 1,
+    "C2": 2
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "68a71f42bdefee371c336eda",
+      "filename": "2025-2026__Fall__CAT-1__C2__Vellore__1c336eda.pdf",
+      "local_path": "papers/CSE2010__Advanced_C_Programming/2025-2026__Fall__CAT-1__C2__Vellore__1c336eda.pdf",
+      "subject_raw": "Advanced C Programming [CSE2010]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 519939,
+      "sha256": "dcb465fb7a09772ac6ca66a9b4c67c8998477545e724c663f86fce1d7433485a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/mbndwct5rmkc15exmohr.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/mbndwct5rmkc15exmohr.jpg"
+    },
+    {
+      "_id": "68e4a8f7f2b3fbbb2b540012",
+      "filename": "2025-2026__Fall__CAT-2__C2__Vellore__2b540012.pdf",
+      "local_path": "papers/CSE2010__Advanced_C_Programming/2025-2026__Fall__CAT-2__C2__Vellore__2b540012.pdf",
+      "subject_raw": "Advanced C Programming [CSE2010]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 659655,
+      "sha256": "db36e0fb05d649a81faa8e460c84f3ca7e3db18a368039604f31bd49a5b8137c",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759815783025-pa02xce418.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759815783025-pa02xce418.jpg"
+    },
+    {
+      "_id": "6922dbaf616de0f5329f94e3",
+      "filename": "2025-2026__Fall__FAT__C1__Vellore__329f94e3.pdf",
+      "local_path": "papers/CSE2010__Advanced_C_Programming/2025-2026__Fall__FAT__C1__Vellore__329f94e3.pdf",
+      "subject_raw": "Advanced C Programming [CSE2010]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 285725,
+      "sha256": "1ffd14172aa823d6e8131f52bd91acb4b749625a7bfcb8bc392a54963559c59a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1763711356900-2nhglkhgqr.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1763711356900-2nhglkhgqr.jpg"
+    }
+  ]
+}

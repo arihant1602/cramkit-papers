@@ -1,0 +1,85 @@
+{
+  "course_code": "CBS3009",
+  "course_title": "Advanced Social, Text and Media Analytics",
+  "course_folder": "CBS3009__Advanced_Social_Text_and_Media_Analytics",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 7142595,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Advanced Social, Text and Media Analytics [CBS3009]"
+  ],
+  "years": {
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "E1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6a7eca6a54f37e9cda858973",
+      "filename": "2026-2027__Fall__CAT-1__E1__Vellore__da858973.pdf",
+      "local_path": "papers/CBS3009__Advanced_Social_Text_and_Media_Analytics/2026-2027__Fall__CAT-1__E1__Vellore__da858973.pdf",
+      "subject_raw": "Advanced Social, Text and Media Analytics [CBS3009]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 2211980,
+      "sha256": "0806b7af0c962019b54c4f8d45fbfc4b7d7ec3760673e20257c2d107ebdd4100",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1786606267746-ry3i0l5pbdr.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1786606267746-ry3i0l5pbdr.jpg"
+    },
+    {
+      "_id": "6afdee6a77c67ccd177a4d19",
+      "filename": "2026-2027__Fall__CAT-2__E1__Vellore__177a4d19.pdf",
+      "local_path": "papers/CBS3009__Advanced_Social_Text_and_Media_Analytics/2026-2027__Fall__CAT-2__E1__Vellore__177a4d19.pdf",
+      "subject_raw": "Advanced Social, Text and Media Analytics [CBS3009]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1555270,
+      "sha256": "c604fdd963ac93015996ffff5c730547c6927fefe24b680e14858fabeefe15a0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794987333304-rc09kl8fdad.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794987333304-rc09kl8fdad.jpg"
+    },
+    {
+      "_id": "6b03f8008a0842de9e4d3d81",
+      "filename": "2026-2027__Fall__FAT__E1__Vellore__9e4d3d81.pdf",
+      "local_path": "papers/CBS3009__Advanced_Social_Text_and_Media_Analytics/2026-2027__Fall__FAT__E1__Vellore__9e4d3d81.pdf",
+      "subject_raw": "Advanced Social, Text and Media Analytics [CBS3009]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3375345,
+      "sha256": "8f4d261a52271ad0e29346e88fac670a354c6d11112b43e7cc4a31888d20edf1",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795419655141-ila7k4073u.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795419655141-ila7k4073u.jpg"
+    }
+  ]
+}

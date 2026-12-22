@@ -1,0 +1,85 @@
+{
+  "course_code": "CSI1007",
+  "course_title": "Software Engineering Principles",
+  "course_folder": "CSI1007__Software_Engineering_Principles",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 2285174,
+  "answer_key_count": 1,
+  "raw_subjects": [
+    "Software Engineering Principles [CSI1007]"
+  ],
+  "years": {
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Winter Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "69cea9c8f5d7a25bbf1039f3",
+      "filename": "2025-2026__Winter__CAT-1__B1__Vellore_AK__bf1039f3.pdf",
+      "local_path": "papers/CSI1007__Software_Engineering_Principles/2025-2026__Winter__CAT-1__B1__Vellore_AK__bf1039f3.pdf",
+      "subject_raw": "Software Engineering Principles [CSI1007]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": true,
+      "download_status": "ok",
+      "size_bytes": 351030,
+      "sha256": "803a44f1e002a74186ed217d3481e5dd69f7506917c0c146748b3e3d8c516a35",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1775114943096-rqbpsjyttgp.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1775114943096-rqbpsjyttgp.jpg"
+    },
+    {
+      "_id": "69cea998f5d7a25bbf1039da",
+      "filename": "2025-2026__Winter__CAT-2__B1__Vellore__bf1039da.pdf",
+      "local_path": "papers/CSI1007__Software_Engineering_Principles/2025-2026__Winter__CAT-2__B1__Vellore__bf1039da.pdf",
+      "subject_raw": "Software Engineering Principles [CSI1007]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-2",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 503947,
+      "sha256": "c781ef00ed9e5be22fc4ba4b9b3d2968a3a940c85ac0e28a8de1bdf4552f8957",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1775114937863-bq7ru5l4d96.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1775114937863-bq7ru5l4d96.jpg"
+    },
+    {
+      "_id": "69ecd7c411de5a2b79474c3b",
+      "filename": "2025-2026__Winter__FAT__B1__Vellore__79474c3b.pdf",
+      "local_path": "papers/CSI1007__Software_Engineering_Principles/2025-2026__Winter__FAT__B1__Vellore__79474c3b.pdf",
+      "subject_raw": "Software Engineering Principles [CSI1007]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "FAT",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1430197,
+      "sha256": "60d21d5bf76c771250891884c95a4c5a837e350e836809eb8840ad50ddd16209",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777129279236-dwbc1y4bxc7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777129279236-dwbc1y4bxc7.jpg"
+    }
+  ]
+}

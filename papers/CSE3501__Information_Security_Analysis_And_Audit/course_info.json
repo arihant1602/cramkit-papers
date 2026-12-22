@@ -1,0 +1,86 @@
+{
+  "course_code": "CSE3501",
+  "course_title": "Information Security Analysis And Audit",
+  "course_folder": "CSE3501__Information_Security_Analysis_And_Audit",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 4005831,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Information Security Analysis And Audit [CSE3501]"
+  ],
+  "years": {
+    "2024-2025": 2,
+    "2026-2027": 1
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 2,
+    "FAT": 1
+  },
+  "slots": {
+    "E2": 2,
+    "F1": 1
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6891cb64f6766a56a03f5d5f",
+      "filename": "2024-2025__Fall__CAT-1__E2__Vellore__a03f5d5f.pdf",
+      "local_path": "papers/CSE3501__Information_Security_Analysis_And_Audit/2024-2025__Fall__CAT-1__E2__Vellore__a03f5d5f.pdf",
+      "subject_raw": "Information Security Analysis And Audit [CSE3501]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 660553,
+      "sha256": "8130d129afa00ca683435ad8c1f56e01fdadcd8155a9b8194e358828969ef208",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/w7nsekgw45nqzs94cjrg.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/w7nsekgw45nqzs94cjrg.jpg"
+    },
+    {
+      "_id": "6891ca48f6766a56a03f5d2e",
+      "filename": "2024-2025__Fall__FAT__E2__Vellore__a03f5d2e.pdf",
+      "local_path": "papers/CSE3501__Information_Security_Analysis_And_Audit/2024-2025__Fall__FAT__E2__Vellore__a03f5d2e.pdf",
+      "subject_raw": "Information Security Analysis And Audit [CSE3501]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1608525,
+      "sha256": "7f119473357a376ed6175dfe8042de62c525548cacbbda623c35220789e3259b",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/ct3krztdl6lbj7wyza8s.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/ct3krztdl6lbj7wyza8s.jpg"
+    },
+    {
+      "_id": "6ab7bf950817999ef0dc5659",
+      "filename": "2026-2027__Fall__CAT-1__F1__Vellore__f0dc5659.pdf",
+      "local_path": "papers/CSE3501__Information_Security_Analysis_And_Audit/2026-2027__Fall__CAT-1__F1__Vellore__f0dc5659.pdf",
+      "subject_raw": "Information Security Analysis And Audit [CSE3501]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1736753,
+      "sha256": "1c3d243fbfc85afe88a6e45d8c8f282233319b1ddfdb6a0ea545d98fd96e62ef",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1788532049825-yrf79qo0wvc.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1788532049825-yrf79qo0wvc.jpg"
+    }
+  ]
+}

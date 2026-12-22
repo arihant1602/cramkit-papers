@@ -1,0 +1,105 @@
+{
+  "course_code": "CSI1002",
+  "course_title": "Operating System Principles",
+  "course_folder": "CSI1002__Operating_System_Principles",
+  "paper_count": 4,
+  "downloaded_count": 4,
+  "total_size_bytes": 2781128,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Operating System Principles [CSI1002]"
+  ],
+  "years": {
+    "2024-2025": 1,
+    "2025-2026": 3
+  },
+  "semesters": {
+    "Fall Semester": 4
+  },
+  "exams": {
+    "CAT-2": 2,
+    "FAT": 2
+  },
+  "slots": {
+    "C2": 1,
+    "E1": 2,
+    "E2": 1
+  },
+  "campuses": {
+    "Vellore": 4
+  },
+  "papers": [
+    {
+      "_id": "6891bc94f6766a56a03f5b05",
+      "filename": "2024-2025__Fall__FAT__C2__Vellore__a03f5b05.pdf",
+      "local_path": "papers/CSI1002__Operating_System_Principles/2024-2025__Fall__FAT__C2__Vellore__a03f5b05.pdf",
+      "subject_raw": "Operating System Principles [CSI1002]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "C2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 292794,
+      "sha256": "343d2b3b56722627c5e4e31bd849ee4ed6bb7c7d31c343e1b49e73beac97fa88",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/cx6bx0zunibstpgbe6o2.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/cx6bx0zunibstpgbe6o2.jpg"
+    },
+    {
+      "_id": "68e7d668a0f9ec3e9f9d1377",
+      "filename": "2025-2026__Fall__CAT-2__E1__Vellore__9f9d1377.pdf",
+      "local_path": "papers/CSI1002__Operating_System_Principles/2025-2026__Fall__CAT-2__E1__Vellore__9f9d1377.pdf",
+      "subject_raw": "Operating System Principles [CSI1002]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1103282,
+      "sha256": "57bb04132759df0ed7cdca41647a9038e26d805eca716b4d43092063247f16e7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1760023948485-w15f2a6w1q9.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1760023948485-w15f2a6w1q9.jpg"
+    },
+    {
+      "_id": "68e75e847f441a95f3fab5cd",
+      "filename": "2025-2026__Fall__CAT-2__E2__Vellore__f3fab5cd.pdf",
+      "local_path": "papers/CSI1002__Operating_System_Principles/2025-2026__Fall__CAT-2__E2__Vellore__f3fab5cd.pdf",
+      "subject_raw": "Operating System Principles [CSI1002]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "E2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 349513,
+      "sha256": "955affc1fed36c3acc744d3390eff3f1c7e1469399424135ef14962667394565",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1759989885812-5v9ohbphkl6.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1759989885812-5v9ohbphkl6.jpg"
+    },
+    {
+      "_id": "69284a3c07dfdf3c2851faec",
+      "filename": "2025-2026__Fall__FAT__E1__Vellore__2851faec.pdf",
+      "local_path": "papers/CSI1002__Operating_System_Principles/2025-2026__Fall__FAT__E1__Vellore__2851faec.pdf",
+      "subject_raw": "Operating System Principles [CSI1002]",
+      "year": "2025-2026",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "E1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1035539,
+      "sha256": "497a071955bbc0a02d1486da8fa1eadc750cb6bed04b66aca30a6aaf8c921fd0",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1764227240866-bs2r2qea8wi.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/1764227240866-bs2r2qea8wi.jpg"
+    }
+  ]
+}

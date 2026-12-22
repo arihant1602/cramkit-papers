@@ -1,0 +1,68 @@
+{
+  "course_code": "CS12002",
+  "course_title": "Data Structures And Algorithm Analysis",
+  "course_folder": "CS12002__Data_Structures_And_Algorithm_Analysis",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 1771796,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Data Structures And Algorithm Analysis [CS12002]"
+  ],
+  "years": {
+    "2023-2024": 1,
+    "2024-2025": 1
+  },
+  "semesters": {
+    "Fall Semester": 1,
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "A1": 2
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "6891d49df6766a56a03f5eec",
+      "filename": "2023-2024__Winter__CAT-1__A1__Vellore__a03f5eec.pdf",
+      "local_path": "papers/CS12002__Data_Structures_And_Algorithm_Analysis/2023-2024__Winter__CAT-1__A1__Vellore__a03f5eec.pdf",
+      "subject_raw": "Data Structures And Algorithm Analysis [CS12002]",
+      "year": "2023-2024",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 117044,
+      "sha256": "b4af00f54ccf7b06f948f0b26307d940c77953e98f7bc611d890be5d34672af3",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/fhux9ekn6cafqyx4nzq3.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/fhux9ekn6cafqyx4nzq3.jpg"
+    },
+    {
+      "_id": "6891cf96f6766a56a03f5e09",
+      "filename": "2024-2025__Fall__FAT__A1__Vellore__a03f5e09.pdf",
+      "local_path": "papers/CS12002__Data_Structures_And_Algorithm_Analysis/2024-2025__Fall__FAT__A1__Vellore__a03f5e09.pdf",
+      "subject_raw": "Data Structures And Algorithm Analysis [CS12002]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "A1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1654752,
+      "sha256": "53c72f7b5711cedaf6370dc8075552bb45d9bb0bb4c16b195e13d123463b1dc5",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/htmtgtsndkjf6lt6f477.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/htmtgtsndkjf6lt6f477.jpg"
+    }
+  ]
+}

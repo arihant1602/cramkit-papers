@@ -1,0 +1,47 @@
+{
+  "course_code": "CSI2001",
+  "course_title": "Digital Logic and Computer Design",
+  "course_folder": "CSI2001__Digital_Logic_and_Computer_Design",
+  "paper_count": 1,
+  "downloaded_count": 1,
+  "total_size_bytes": 359418,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Digital Logic and Computer Design [CSI2001]"
+  ],
+  "years": {
+    "2025-2026": 1
+  },
+  "semesters": {
+    "Winter Semester": 1
+  },
+  "exams": {
+    "CAT-1": 1
+  },
+  "slots": {
+    "B1": 1
+  },
+  "campuses": {
+    "Vellore": 1
+  },
+  "papers": [
+    {
+      "_id": "69ecd4f0f7d6c6c8ef2ffc5b",
+      "filename": "2025-2026__Winter__CAT-1__B1__Vellore__ef2ffc5b.pdf",
+      "local_path": "papers/CSI2001__Digital_Logic_and_Computer_Design/2025-2026__Winter__CAT-1__B1__Vellore__ef2ffc5b.pdf",
+      "subject_raw": "Digital Logic and Computer Design [CSI2001]",
+      "year": "2025-2026",
+      "semester": "Winter Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 359418,
+      "sha256": "afceb7dfcce67342c8ac4e79dc97a0a13bb27748635cac93243064d6164d7a4a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1777111460576-xmdoyvi8xob.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1777111460576-xmdoyvi8xob.jpg"
+    }
+  ]
+}

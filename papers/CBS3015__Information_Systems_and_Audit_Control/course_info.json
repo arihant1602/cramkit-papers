@@ -1,0 +1,85 @@
+{
+  "course_code": "CBS3015",
+  "course_title": "Information Systems and Audit Control",
+  "course_folder": "CBS3015__Information_Systems_and_Audit_Control",
+  "paper_count": 3,
+  "downloaded_count": 3,
+  "total_size_bytes": 6805130,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Information Systems and Audit Control [CBS3015]"
+  ],
+  "years": {
+    "2026-2027": 3
+  },
+  "semesters": {
+    "Fall Semester": 3
+  },
+  "exams": {
+    "CAT-1": 1,
+    "CAT-2": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "F1": 3
+  },
+  "campuses": {
+    "Vellore": 3
+  },
+  "papers": [
+    {
+      "_id": "6afdeedd77c67ccd177a4d90",
+      "filename": "2026-2027__Fall__CAT-1__F1__Vellore__177a4d90.pdf",
+      "local_path": "papers/CBS3015__Information_Systems_and_Audit_Control/2026-2027__Fall__CAT-1__F1__Vellore__177a4d90.pdf",
+      "subject_raw": "Information Systems and Audit Control [CBS3015]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1646516,
+      "sha256": "bf57cb8065dd14e3fba538cf440509ac655c14603494c022d138cc53fdb677e7",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794987427810-jsraz4j534o.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794987427810-jsraz4j534o.jpg"
+    },
+    {
+      "_id": "6afdefb677c67ccd177a4de9",
+      "filename": "2026-2027__Fall__CAT-2__F1__Vellore__177a4de9.pdf",
+      "local_path": "papers/CBS3015__Information_Systems_and_Audit_Control/2026-2027__Fall__CAT-2__F1__Vellore__177a4de9.pdf",
+      "subject_raw": "Information Systems and Audit Control [CBS3015]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "CAT-2",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 1630492,
+      "sha256": "b599fad6447442c1d84e2e6dafcebb8929a96b4af3c7de6572fc9bcdfa14a3fc",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1794987439821-mf9cuozuqml.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1794987439821-mf9cuozuqml.jpg"
+    },
+    {
+      "_id": "6b06bdc405898b25723ae154",
+      "filename": "2026-2027__Fall__FAT__F1__Vellore__723ae154.pdf",
+      "local_path": "papers/CBS3015__Information_Systems_and_Audit_Control/2026-2027__Fall__FAT__F1__Vellore__723ae154.pdf",
+      "subject_raw": "Information Systems and Audit Control [CBS3015]",
+      "year": "2026-2027",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "F1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 3528122,
+      "sha256": "e05335a99a8ed4ff108f840314dbc3213fb942418039ced984d335c385fe61cd",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/1795593383719-3pc628s9k7.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/1795593383719-3pc628s9k7.jpg"
+    }
+  ]
+}

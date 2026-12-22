@@ -1,0 +1,68 @@
+{
+  "course_code": "CSE3013",
+  "course_title": "Artificial Intelligence",
+  "course_folder": "CSE3013__Artificial_Intelligence",
+  "paper_count": 2,
+  "downloaded_count": 2,
+  "total_size_bytes": 1103796,
+  "answer_key_count": 0,
+  "raw_subjects": [
+    "Artificial Intelligence [CSE3013]"
+  ],
+  "years": {
+    "2023-2024": 1,
+    "2024-2025": 1
+  },
+  "semesters": {
+    "Fall Semester": 2
+  },
+  "exams": {
+    "CAT-1": 1,
+    "FAT": 1
+  },
+  "slots": {
+    "B1": 1,
+    "B2": 1
+  },
+  "campuses": {
+    "Vellore": 2
+  },
+  "papers": [
+    {
+      "_id": "68a47a03335d2ef700d09807",
+      "filename": "2023-2024__Fall__FAT__B2__Vellore__00d09807.pdf",
+      "local_path": "papers/CSE3013__Artificial_Intelligence/2023-2024__Fall__FAT__B2__Vellore__00d09807.pdf",
+      "subject_raw": "Artificial Intelligence [CSE3013]",
+      "year": "2023-2024",
+      "semester": "Fall Semester",
+      "exam": "FAT",
+      "slot": "B2",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 879590,
+      "sha256": "2db1538a3fd4159400462225dd949f2798a1077ac9fa6a468c0d09b957b2215f",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/i1irvyayvkakz8pnn07c.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/i1irvyayvkakz8pnn07c.jpg"
+    },
+    {
+      "_id": "68a4da38991f450b79fcb7c5",
+      "filename": "2024-2025__Fall__CAT-1__B1__Vellore__79fcb7c5.pdf",
+      "local_path": "papers/CSE3013__Artificial_Intelligence/2024-2025__Fall__CAT-1__B1__Vellore__79fcb7c5.pdf",
+      "subject_raw": "Artificial Intelligence [CSE3013]",
+      "year": "2024-2025",
+      "semester": "Fall Semester",
+      "exam": "CAT-1",
+      "slot": "B1",
+      "campus": "Vellore",
+      "answer_key_included": false,
+      "download_status": "ok",
+      "size_bytes": 224206,
+      "sha256": "00e8baab083d9aa0a0257238e7728dcd54c9c4d002f0df920f62e9c0d8e7fc6a",
+      "detected_format": "pdf",
+      "file_url": "https://storage.googleapis.com/papers-codechefvit-prod/papers/https://res.cloudinary.com/dtorpaj1c/image/upload/paper/lr1wba6qcbojjebcpvrj.pdf",
+      "thumbnail_url": "https://storage.googleapis.com/papers-codechefvit-prod/thumbnails/https://res.cloudinary.com/dtorpaj1c/image/upload/paper/lr1wba6qcbojjebcpvrj.jpg"
+    }
+  ]
+}
